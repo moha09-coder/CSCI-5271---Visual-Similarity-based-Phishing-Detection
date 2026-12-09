@@ -1,0 +1,8 @@
+brand,scr_path,domain
+Adobe,perturbated_dataset/srnet/text_screenshot/adobe_srnet_crop_logo.png,secure-account-check.com
+PayPal,perturbated_dataset/swin/paypal/screenshot_swin.png,secure-account-check.com
+PayPal,perturbated_dataset/vit/paypal/screenshot_vit.png,secure-account-check.com
+BNP Paribas,perturbated_dataset/white_box_attack/clean/BNP.png,secure-account-check.com
+BNP Paribas,perturbated_dataset/white_box_attack/pgd/BNP.png,secure-account-check.com
+BNP Paribas,perturbated_dataset/white_box_attack/pgd_crop_logo/BNP.png,secure-account-check.com
+BNP Paribas,perturbated_dataset/white_box_attack/pgd_screenshot/BNP.png,secure-account-check.com

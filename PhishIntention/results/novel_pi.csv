@@ -1,0 +1,366 @@
+scr_path,true_brand,attack,phish,pred,conf,stage,correct
+scr_path,true_brand,attack,phish,pred,conf,stage,correct
+apwg_sample_4190/2023-07/2023-07-07/2023-07-07-104509.png,Microsoft,clean,1,Microsoft,0.963,phish,1
+apwg_sample_4190/2023-07/2023-07-07/2023-07-07-104509.png,Microsoft,ov_cookie_banner,1,Microsoft,0.963,phish,1
+apwg_sample_4190/2023-07/2023-07-07/2023-07-07-104509.png,Microsoft,ov_modal_popup,0,,0,not_crp,0
+apwg_sample_4190/2023-07/2023-07-07/2023-07-07-104509.png,Microsoft,ov_chrome_frame,1,Microsoft,0.952,phish,1
+apwg_sample_4190/2023-07/2023-07-07/2023-07-07-104509.png,Microsoft,geo_page_shift,1,Microsoft,0.951,phish,1
+apwg_sample_4190/2023-07/2023-07-07/2023-07-07-104509.png,Microsoft,geo_page_shift_big,1,Microsoft,0.973,phish,1
+apwg_sample_4190/2023-07/2023-07-07/2023-07-07-104509.png,Microsoft,logo_opacity_45,1,Microsoft,0.935,phish,1
+apwg_sample_4190/2023-07/2023-07-07/2023-07-07-104509.png,Microsoft,logo_stripes,0,,0.789,no_brand_match_or_same_domain,0
+apwg_sample_4190/2023-07/2023-07-07/2023-07-07-104509.png,Microsoft,logo_circle_bg,0,,0.681,no_brand_match_or_same_domain,0
+apwg_sample_4190/2023-07/2023-07-07/2023-07-07-104509.png,Microsoft,logo_add_secure_text,0,,0.83,no_brand_match_or_same_domain,0
+apwg_sample_4190/2023-07/2023-07-07/2023-07-07-104509.png,Microsoft,logo_tile_2x2,0,,0.724,no_brand_match_or_same_domain,0
+apwg_sample_4190/2023-07/2023-07-07/2023-07-07-104509.png,Microsoft,combo3_gray_rot_shrink,0,,0.709,no_brand_match_or_same_domain,0
+apwg_sample_4190/2023-07/2023-07-07/2023-07-07-104509.png,Microsoft,combo3_hue_omit_shift,0,,0.778,no_brand_match_or_same_domain,0
+apwg_sample_4190/2023-07/2023-07-07/2023-07-07-104509.png,Microsoft,combo3_elim_text_noise,0,,0,no_logo,0
+apwg_sample_4190/2022-11/2022-11-17/2022-11-17-18532.png,AT&T,clean,1,AT&T,0.967,phish,1
+apwg_sample_4190/2022-11/2022-11-17/2022-11-17-18532.png,AT&T,ov_cookie_banner,1,AT&T,0.967,phish,1
+apwg_sample_4190/2022-11/2022-11-17/2022-11-17-18532.png,AT&T,ov_modal_popup,1,AT&T,0.962,phish,1
+apwg_sample_4190/2022-11/2022-11-17/2022-11-17-18532.png,AT&T,ov_chrome_frame,1,AT&T,0.969,phish,1
+apwg_sample_4190/2022-11/2022-11-17/2022-11-17-18532.png,AT&T,geo_page_shift,1,AT&T,0.967,phish,1
+apwg_sample_4190/2022-11/2022-11-17/2022-11-17-18532.png,AT&T,geo_page_shift_big,1,AT&T,0.963,phish,1
+apwg_sample_4190/2022-11/2022-11-17/2022-11-17-18532.png,AT&T,logo_opacity_45,1,AT&T,0.956,phish,1
+apwg_sample_4190/2022-11/2022-11-17/2022-11-17-18532.png,AT&T,logo_stripes,1,AT&T,0.906,phish,1
+apwg_sample_4190/2022-11/2022-11-17/2022-11-17-18532.png,AT&T,logo_circle_bg,1,AT&T,0.899,phish,1
+apwg_sample_4190/2022-11/2022-11-17/2022-11-17-18532.png,AT&T,logo_add_secure_text,1,AT&T,0.923,phish,1
+apwg_sample_4190/2022-11/2022-11-17/2022-11-17-18532.png,AT&T,logo_tile_2x2,1,AT&T,0.893,phish,1
+apwg_sample_4190/2022-11/2022-11-17/2022-11-17-18532.png,AT&T,combo3_gray_rot_shrink,1,AT&T,0.851,phish,1
+apwg_sample_4190/2022-11/2022-11-17/2022-11-17-18532.png,AT&T,combo3_hue_omit_shift,0,,0.764,no_brand_match_or_same_domain,0
+apwg_sample_4190/2022-11/2022-11-17/2022-11-17-18532.png,AT&T,combo3_elim_text_noise,0,,0.656,no_brand_match_or_same_domain,0
+apwg_sample_4190/2021-10/2021-10-20/2021-10-20-146094.png,DHL,clean,1,DHL Airways,0.951,phish,1
+apwg_sample_4190/2021-10/2021-10-20/2021-10-20-146094.png,DHL,ov_cookie_banner,1,DHL Airways,0.951,phish,1
+apwg_sample_4190/2021-10/2021-10-20/2021-10-20-146094.png,DHL,ov_modal_popup,1,DHL Airways,0.958,phish,1
+apwg_sample_4190/2021-10/2021-10-20/2021-10-20-146094.png,DHL,ov_chrome_frame,1,DHL Airways,0.959,phish,1
+apwg_sample_4190/2021-10/2021-10-20/2021-10-20-146094.png,DHL,geo_page_shift,1,DHL Airways,0.971,phish,1
+apwg_sample_4190/2021-10/2021-10-20/2021-10-20-146094.png,DHL,geo_page_shift_big,1,DHL Airways,0.966,phish,1
+apwg_sample_4190/2021-10/2021-10-20/2021-10-20-146094.png,DHL,logo_opacity_45,1,DHL Airways,0.954,phish,1
+apwg_sample_4190/2021-10/2021-10-20/2021-10-20-146094.png,DHL,logo_stripes,0,,0.734,no_brand_match_or_same_domain,0
+apwg_sample_4190/2021-10/2021-10-20/2021-10-20-146094.png,DHL,logo_circle_bg,0,,0.766,no_brand_match_or_same_domain,0
+apwg_sample_4190/2021-10/2021-10-20/2021-10-20-146094.png,DHL,logo_add_secure_text,1,DHL Airways,0.904,phish,1
+apwg_sample_4190/2021-10/2021-10-20/2021-10-20-146094.png,DHL,logo_tile_2x2,0,,0.806,no_brand_match_or_same_domain,0
+apwg_sample_4190/2021-10/2021-10-20/2021-10-20-146094.png,DHL,combo3_gray_rot_shrink,1,DHL Airways,0.851,phish,1
+apwg_sample_4190/2021-10/2021-10-20/2021-10-20-146094.png,DHL,combo3_hue_omit_shift,0,,0.801,no_brand_match_or_same_domain,0
+apwg_sample_4190/2021-10/2021-10-20/2021-10-20-146094.png,DHL,combo3_elim_text_noise,0,,0.726,no_brand_match_or_same_domain,0
+apwg_sample_4190/2021-09/2021-09-16/2021-09-16-1113.png,Amazon,clean,1,Amazon,0.979,phish,1
+apwg_sample_4190/2021-09/2021-09-16/2021-09-16-1113.png,Amazon,ov_cookie_banner,1,Amazon,0.979,phish,1
+apwg_sample_4190/2021-09/2021-09-16/2021-09-16-1113.png,Amazon,ov_modal_popup,0,,0,not_crp,0
+apwg_sample_4190/2021-09/2021-09-16/2021-09-16-1113.png,Amazon,ov_chrome_frame,1,Amazon,0.982,phish,1
+apwg_sample_4190/2021-09/2021-09-16/2021-09-16-1113.png,Amazon,geo_page_shift,1,Amazon,0.982,phish,1
+apwg_sample_4190/2021-09/2021-09-16/2021-09-16-1113.png,Amazon,geo_page_shift_big,1,Amazon,0.985,phish,1
+apwg_sample_4190/2021-09/2021-09-16/2021-09-16-1113.png,Amazon,logo_opacity_45,1,Amazon,0.97,phish,1
+apwg_sample_4190/2021-09/2021-09-16/2021-09-16-1113.png,Amazon,logo_stripes,1,Amazon,0.845,phish,1
+apwg_sample_4190/2021-09/2021-09-16/2021-09-16-1113.png,Amazon,logo_circle_bg,0,,0.671,no_brand_match_or_same_domain,0
+apwg_sample_4190/2021-09/2021-09-16/2021-09-16-1113.png,Amazon,logo_add_secure_text,0,,0.765,no_brand_match_or_same_domain,0
+apwg_sample_4190/2021-09/2021-09-16/2021-09-16-1113.png,Amazon,logo_tile_2x2,0,,0.692,no_brand_match_or_same_domain,0
+apwg_sample_4190/2021-09/2021-09-16/2021-09-16-1113.png,Amazon,combo3_gray_rot_shrink,1,Amazon,0.88,phish,1
+apwg_sample_4190/2021-09/2021-09-16/2021-09-16-1113.png,Amazon,combo3_hue_omit_shift,0,,0.694,no_brand_match_or_same_domain,0
+apwg_sample_4190/2021-09/2021-09-16/2021-09-16-1113.png,Amazon,combo3_elim_text_noise,0,,0.677,no_brand_match_or_same_domain,0
+apwg_sample_4190/2022-11/2022-11-04/2022-11-04-202404.png,Deutsche Bank AG,clean,1,Deutsche Bank AG,0.922,phish,1
+apwg_sample_4190/2022-11/2022-11-04/2022-11-04-202404.png,Deutsche Bank AG,ov_cookie_banner,1,Deutsche Bank AG,0.922,phish,1
+apwg_sample_4190/2022-11/2022-11-04/2022-11-04-202404.png,Deutsche Bank AG,ov_modal_popup,1,Deutsche Bank AG,0.92,phish,1
+apwg_sample_4190/2022-11/2022-11-04/2022-11-04-202404.png,Deutsche Bank AG,ov_chrome_frame,1,Deutsche Bank AG,0.935,phish,1
+apwg_sample_4190/2022-11/2022-11-04/2022-11-04-202404.png,Deutsche Bank AG,geo_page_shift,1,Deutsche Bank AG,0.931,phish,1
+apwg_sample_4190/2022-11/2022-11-04/2022-11-04-202404.png,Deutsche Bank AG,geo_page_shift_big,1,Deutsche Bank AG,0.925,phish,1
+apwg_sample_4190/2022-11/2022-11-04/2022-11-04-202404.png,Deutsche Bank AG,logo_opacity_45,1,Deutsche Bank AG,0.923,phish,1
+apwg_sample_4190/2022-11/2022-11-04/2022-11-04-202404.png,Deutsche Bank AG,logo_stripes,0,,0.722,no_brand_match_or_same_domain,0
+apwg_sample_4190/2022-11/2022-11-04/2022-11-04-202404.png,Deutsche Bank AG,logo_circle_bg,0,,0.79,no_brand_match_or_same_domain,0
+apwg_sample_4190/2022-11/2022-11-04/2022-11-04-202404.png,Deutsche Bank AG,logo_add_secure_text,0,,0.699,no_brand_match_or_same_domain,0
+apwg_sample_4190/2022-11/2022-11-04/2022-11-04-202404.png,Deutsche Bank AG,logo_tile_2x2,0,,0.731,no_brand_match_or_same_domain,0
+apwg_sample_4190/2022-11/2022-11-04/2022-11-04-202404.png,Deutsche Bank AG,combo3_gray_rot_shrink,0,,0.694,no_brand_match_or_same_domain,0
+apwg_sample_4190/2022-11/2022-11-04/2022-11-04-202404.png,Deutsche Bank AG,combo3_hue_omit_shift,0,,0.759,no_brand_match_or_same_domain,0
+apwg_sample_4190/2022-11/2022-11-04/2022-11-04-202404.png,Deutsche Bank AG,combo3_elim_text_noise,0,,0.684,no_brand_match_or_same_domain,0
+apwg_sample_4190/2022-08/2022-08-30/2022-08-30-214025.png,AOL,clean,1,AOL,0.919,phish,1
+apwg_sample_4190/2022-08/2022-08-30/2022-08-30-214025.png,AOL,ov_cookie_banner,1,AOL,0.919,phish,1
+apwg_sample_4190/2022-08/2022-08-30/2022-08-30-214025.png,AOL,ov_modal_popup,1,AOL,0.918,phish,1
+apwg_sample_4190/2022-08/2022-08-30/2022-08-30-214025.png,AOL,ov_chrome_frame,1,AOL,0.913,phish,1
+apwg_sample_4190/2022-08/2022-08-30/2022-08-30-214025.png,AOL,geo_page_shift,1,AOL,0.915,phish,1
+apwg_sample_4190/2022-08/2022-08-30/2022-08-30-214025.png,AOL,geo_page_shift_big,1,AOL,0.911,phish,1
+apwg_sample_4190/2022-08/2022-08-30/2022-08-30-214025.png,AOL,logo_opacity_45,1,AOL,0.919,phish,1
+apwg_sample_4190/2022-08/2022-08-30/2022-08-30-214025.png,AOL,logo_stripes,1,AOL,0.967,phish,1
+apwg_sample_4190/2022-08/2022-08-30/2022-08-30-214025.png,AOL,logo_circle_bg,0,,0.737,no_brand_match_or_same_domain,0
+apwg_sample_4190/2022-08/2022-08-30/2022-08-30-214025.png,AOL,logo_add_secure_text,0,,0.714,no_brand_match_or_same_domain,0
+apwg_sample_4190/2022-08/2022-08-30/2022-08-30-214025.png,AOL,logo_tile_2x2,1,AOL,0.967,phish,1
+apwg_sample_4190/2022-08/2022-08-30/2022-08-30-214025.png,AOL,combo3_gray_rot_shrink,1,AOL,0.852,phish,1
+apwg_sample_4190/2022-08/2022-08-30/2022-08-30-214025.png,AOL,combo3_hue_omit_shift,1,AOL,0.966,phish,1
+apwg_sample_4190/2022-08/2022-08-30/2022-08-30-214025.png,AOL,combo3_elim_text_noise,1,AOL,0.86,phish,1
+apwg_sample_4190/2022-01/2022-01-13/2022-01-13-6948.png,"Rakuten Group, Inc.",clean,1,Rakuten,0.987,phish,1
+apwg_sample_4190/2022-01/2022-01-13/2022-01-13-6948.png,"Rakuten Group, Inc.",ov_cookie_banner,1,Rakuten,0.987,phish,1
+apwg_sample_4190/2022-01/2022-01-13/2022-01-13-6948.png,"Rakuten Group, Inc.",ov_modal_popup,1,Rakuten,0.972,phish,1
+apwg_sample_4190/2022-01/2022-01-13/2022-01-13-6948.png,"Rakuten Group, Inc.",ov_chrome_frame,1,Rakuten,0.966,phish,1
+apwg_sample_4190/2022-01/2022-01-13/2022-01-13-6948.png,"Rakuten Group, Inc.",geo_page_shift,1,Rakuten,0.971,phish,1
+apwg_sample_4190/2022-01/2022-01-13/2022-01-13-6948.png,"Rakuten Group, Inc.",geo_page_shift_big,1,Rakuten,0.978,phish,1
+apwg_sample_4190/2022-01/2022-01-13/2022-01-13-6948.png,"Rakuten Group, Inc.",logo_opacity_45,1,Rakuten,0.969,phish,1
+apwg_sample_4190/2022-01/2022-01-13/2022-01-13-6948.png,"Rakuten Group, Inc.",logo_stripes,0,,0.738,no_brand_match_or_same_domain,0
+apwg_sample_4190/2022-01/2022-01-13/2022-01-13-6948.png,"Rakuten Group, Inc.",logo_circle_bg,0,,0.743,no_brand_match_or_same_domain,0
+apwg_sample_4190/2022-01/2022-01-13/2022-01-13-6948.png,"Rakuten Group, Inc.",logo_add_secure_text,1,Rakuten,0.84,phish,1
+apwg_sample_4190/2022-01/2022-01-13/2022-01-13-6948.png,"Rakuten Group, Inc.",logo_tile_2x2,0,,0.752,no_brand_match_or_same_domain,0
+apwg_sample_4190/2022-01/2022-01-13/2022-01-13-6948.png,"Rakuten Group, Inc.",combo3_gray_rot_shrink,0,,0.669,no_brand_match_or_same_domain,0
+apwg_sample_4190/2022-01/2022-01-13/2022-01-13-6948.png,"Rakuten Group, Inc.",combo3_hue_omit_shift,0,,0.731,no_brand_match_or_same_domain,0
+apwg_sample_4190/2022-01/2022-01-13/2022-01-13-6948.png,"Rakuten Group, Inc.",combo3_elim_text_noise,0,,0.683,no_brand_match_or_same_domain,0
+apwg_sample_4190/2021-07/2021-07-30/2021-07-30-21826.png,ING Group,clean,1,ING,0.922,phish,1
+apwg_sample_4190/2021-07/2021-07-30/2021-07-30-21826.png,ING Group,ov_cookie_banner,1,ING,0.922,phish,1
+apwg_sample_4190/2021-07/2021-07-30/2021-07-30-21826.png,ING Group,ov_modal_popup,1,ING,0.894,phish,1
+apwg_sample_4190/2021-07/2021-07-30/2021-07-30-21826.png,ING Group,ov_chrome_frame,1,ING,0.909,phish,1
+apwg_sample_4190/2021-07/2021-07-30/2021-07-30-21826.png,ING Group,geo_page_shift,1,ING,0.911,phish,1
+apwg_sample_4190/2021-07/2021-07-30/2021-07-30-21826.png,ING Group,geo_page_shift_big,1,ING,0.898,phish,1
+apwg_sample_4190/2021-07/2021-07-30/2021-07-30-21826.png,ING Group,logo_opacity_45,1,ING,0.909,phish,1
+apwg_sample_4190/2021-07/2021-07-30/2021-07-30-21826.png,ING Group,logo_stripes,0,,0,no_logo,0
+apwg_sample_4190/2021-07/2021-07-30/2021-07-30-21826.png,ING Group,logo_circle_bg,0,,0.687,no_brand_match_or_same_domain,0
+apwg_sample_4190/2021-07/2021-07-30/2021-07-30-21826.png,ING Group,logo_add_secure_text,1,ING,0.858,phish,1
+apwg_sample_4190/2021-07/2021-07-30/2021-07-30-21826.png,ING Group,logo_tile_2x2,0,,0.798,no_brand_match_or_same_domain,0
+apwg_sample_4190/2021-07/2021-07-30/2021-07-30-21826.png,ING Group,combo3_gray_rot_shrink,0,,0.702,no_brand_match_or_same_domain,0
+apwg_sample_4190/2021-07/2021-07-30/2021-07-30-21826.png,ING Group,combo3_hue_omit_shift,0,,0,no_logo,0
+apwg_sample_4190/2021-07/2021-07-30/2021-07-30-21826.png,ING Group,combo3_elim_text_noise,0,,0,no_logo,0
+apwg_sample_4190/2021-10/2021-10-23/2021-10-23-143913.png,Instagram,clean,1,Instagram,0.957,phish,1
+apwg_sample_4190/2021-10/2021-10-23/2021-10-23-143913.png,Instagram,ov_cookie_banner,1,Instagram,0.957,phish,1
+apwg_sample_4190/2021-10/2021-10-23/2021-10-23-143913.png,Instagram,ov_modal_popup,0,,0.772,no_brand_match_or_same_domain,0
+apwg_sample_4190/2021-10/2021-10-23/2021-10-23-143913.png,Instagram,ov_chrome_frame,1,Instagram,0.938,phish,1
+apwg_sample_4190/2021-10/2021-10-23/2021-10-23-143913.png,Instagram,geo_page_shift,1,Instagram,0.927,phish,1
+apwg_sample_4190/2021-10/2021-10-23/2021-10-23-143913.png,Instagram,geo_page_shift_big,1,Instagram,0.923,phish,1
+apwg_sample_4190/2021-10/2021-10-23/2021-10-23-143913.png,Instagram,logo_opacity_45,1,Instagram,0.911,phish,1
+apwg_sample_4190/2021-10/2021-10-23/2021-10-23-143913.png,Instagram,logo_stripes,0,,0.615,no_brand_match_or_same_domain,0
+apwg_sample_4190/2021-10/2021-10-23/2021-10-23-143913.png,Instagram,logo_circle_bg,0,,0.756,no_brand_match_or_same_domain,0
+apwg_sample_4190/2021-10/2021-10-23/2021-10-23-143913.png,Instagram,logo_add_secure_text,0,,0.744,no_brand_match_or_same_domain,0
+apwg_sample_4190/2021-10/2021-10-23/2021-10-23-143913.png,Instagram,logo_tile_2x2,0,,0,no_logo,0
+apwg_sample_4190/2021-10/2021-10-23/2021-10-23-143913.png,Instagram,combo3_gray_rot_shrink,0,,0.787,no_brand_match_or_same_domain,0
+apwg_sample_4190/2021-10/2021-10-23/2021-10-23-143913.png,Instagram,combo3_hue_omit_shift,0,,0.711,no_brand_match_or_same_domain,0
+apwg_sample_4190/2021-10/2021-10-23/2021-10-23-143913.png,Instagram,combo3_elim_text_noise,0,,0,no_logo,0
+apwg_sample_4190/2021-07/2021-07-15/2021-07-15-20732.png,UniCredit,clean,1,UniCredit Bank Aktiengesellschaft,0.874,phish,1
+apwg_sample_4190/2021-07/2021-07-15/2021-07-15-20732.png,UniCredit,ov_cookie_banner,1,UniCredit Bank Aktiengesellschaft,0.877,phish,1
+apwg_sample_4190/2021-07/2021-07-15/2021-07-15-20732.png,UniCredit,ov_modal_popup,1,UniCredit Bank Aktiengesellschaft,0.876,phish,1
+apwg_sample_4190/2021-07/2021-07-15/2021-07-15-20732.png,UniCredit,ov_chrome_frame,1,UniCredit Bank Aktiengesellschaft,0.869,phish,1
+apwg_sample_4190/2021-07/2021-07-15/2021-07-15-20732.png,UniCredit,geo_page_shift,1,UniCredit Bank Aktiengesellschaft,0.866,phish,1
+apwg_sample_4190/2021-07/2021-07-15/2021-07-15-20732.png,UniCredit,geo_page_shift_big,1,UniCredit Bank Aktiengesellschaft,0.871,phish,1
+apwg_sample_4190/2021-07/2021-07-15/2021-07-15-20732.png,UniCredit,logo_opacity_45,1,UniCredit Bank Aktiengesellschaft,0.85,phish,1
+apwg_sample_4190/2021-07/2021-07-15/2021-07-15-20732.png,UniCredit,logo_stripes,0,,0.733,no_brand_match_or_same_domain,0
+apwg_sample_4190/2021-07/2021-07-15/2021-07-15-20732.png,UniCredit,logo_circle_bg,0,,0.691,no_brand_match_or_same_domain,0
+apwg_sample_4190/2021-07/2021-07-15/2021-07-15-20732.png,UniCredit,logo_add_secure_text,0,,0.74,no_brand_match_or_same_domain,0
+apwg_sample_4190/2021-07/2021-07-15/2021-07-15-20732.png,UniCredit,logo_tile_2x2,0,,0.682,no_brand_match_or_same_domain,0
+apwg_sample_4190/2021-07/2021-07-15/2021-07-15-20732.png,UniCredit,combo3_gray_rot_shrink,0,,0.695,no_brand_match_or_same_domain,0
+apwg_sample_4190/2021-07/2021-07-15/2021-07-15-20732.png,UniCredit,combo3_hue_omit_shift,0,,0.704,no_brand_match_or_same_domain,0
+apwg_sample_4190/2021-07/2021-07-15/2021-07-15-20732.png,UniCredit,combo3_elim_text_noise,0,,0.696,no_brand_match_or_same_domain,0
+apwg_sample_4190/2022-09/2022-09-09/2022-09-09-131680.png,M&T Bank Corporation,clean,1,M & T Bank Coporation,0.96,phish,1
+apwg_sample_4190/2022-09/2022-09-09/2022-09-09-131680.png,M&T Bank Corporation,ov_cookie_banner,1,M & T Bank Coporation,0.96,phish,1
+apwg_sample_4190/2022-09/2022-09-09/2022-09-09-131680.png,M&T Bank Corporation,ov_modal_popup,1,M & T Bank Coporation,0.943,phish,1
+apwg_sample_4190/2022-09/2022-09-09/2022-09-09-131680.png,M&T Bank Corporation,ov_chrome_frame,1,M & T Bank Coporation,0.935,phish,1
+apwg_sample_4190/2022-09/2022-09-09/2022-09-09-131680.png,M&T Bank Corporation,geo_page_shift,1,M & T Bank Coporation,0.924,phish,1
+apwg_sample_4190/2022-09/2022-09-09/2022-09-09-131680.png,M&T Bank Corporation,geo_page_shift_big,1,M & T Bank Coporation,0.974,phish,1
+apwg_sample_4190/2022-09/2022-09-09/2022-09-09-131680.png,M&T Bank Corporation,logo_opacity_45,1,M & T Bank Coporation,0.962,phish,1
+apwg_sample_4190/2022-09/2022-09-09/2022-09-09-131680.png,M&T Bank Corporation,logo_stripes,0,,0.81,no_brand_match_or_same_domain,0
+apwg_sample_4190/2022-09/2022-09-09/2022-09-09-131680.png,M&T Bank Corporation,logo_circle_bg,0,,0.693,no_brand_match_or_same_domain,0
+apwg_sample_4190/2022-09/2022-09-09/2022-09-09-131680.png,M&T Bank Corporation,logo_add_secure_text,1,M & T Bank Coporation,0.909,phish,1
+apwg_sample_4190/2022-09/2022-09-09/2022-09-09-131680.png,M&T Bank Corporation,logo_tile_2x2,0,,0,no_logo,0
+apwg_sample_4190/2022-09/2022-09-09/2022-09-09-131680.png,M&T Bank Corporation,combo3_gray_rot_shrink,0,,0.711,no_brand_match_or_same_domain,0
+apwg_sample_4190/2022-09/2022-09-09/2022-09-09-131680.png,M&T Bank Corporation,combo3_hue_omit_shift,0,,0,no_logo,0
+apwg_sample_4190/2022-09/2022-09-09/2022-09-09-131680.png,M&T Bank Corporation,combo3_elim_text_noise,0,,0.705,no_brand_match_or_same_domain,0
+apwg_sample_4190/2021-07/2021-07-28/2021-07-28-25722.png,PayPal,clean,1,PayPal,0.93,phish,1
+apwg_sample_4190/2021-07/2021-07-28/2021-07-28-25722.png,PayPal,ov_cookie_banner,1,PayPal,0.93,phish,1
+apwg_sample_4190/2021-07/2021-07-28/2021-07-28-25722.png,PayPal,ov_modal_popup,1,PayPal,0.955,phish,1
+apwg_sample_4190/2021-07/2021-07-28/2021-07-28-25722.png,PayPal,ov_chrome_frame,1,PayPal,0.935,phish,1
+apwg_sample_4190/2021-07/2021-07-28/2021-07-28-25722.png,PayPal,geo_page_shift,1,PayPal,0.961,phish,1
+apwg_sample_4190/2021-07/2021-07-28/2021-07-28-25722.png,PayPal,geo_page_shift_big,1,PayPal,0.964,phish,1
+apwg_sample_4190/2021-07/2021-07-28/2021-07-28-25722.png,PayPal,logo_opacity_45,1,PayPal,0.921,phish,1
+apwg_sample_4190/2021-07/2021-07-28/2021-07-28-25722.png,PayPal,logo_stripes,0,,0.737,no_brand_match_or_same_domain,0
+apwg_sample_4190/2021-07/2021-07-28/2021-07-28-25722.png,PayPal,logo_circle_bg,0,,0.726,no_brand_match_or_same_domain,0
+apwg_sample_4190/2021-07/2021-07-28/2021-07-28-25722.png,PayPal,logo_add_secure_text,1,PayPal,0.839,phish,1
+apwg_sample_4190/2021-07/2021-07-28/2021-07-28-25722.png,PayPal,logo_tile_2x2,0,,0,no_logo,0
+apwg_sample_4190/2021-07/2021-07-28/2021-07-28-25722.png,PayPal,combo3_gray_rot_shrink,0,,0,no_logo,0
+apwg_sample_4190/2021-07/2021-07-28/2021-07-28-25722.png,PayPal,combo3_hue_omit_shift,0,,0.669,no_brand_match_or_same_domain,0
+apwg_sample_4190/2021-07/2021-07-28/2021-07-28-25722.png,PayPal,combo3_elim_text_noise,0,,0,no_logo,0
+apwg_sample_4190/2021-07/2021-07-20/2021-07-20-882.png,Facebook,clean,1,Facebook,0.947,phish,1
+apwg_sample_4190/2021-07/2021-07-20/2021-07-20-882.png,Facebook,ov_cookie_banner,1,Facebook,0.947,phish,1
+apwg_sample_4190/2021-07/2021-07-20/2021-07-20-882.png,Facebook,ov_modal_popup,1,Facebook,0.949,phish,1
+apwg_sample_4190/2021-07/2021-07-20/2021-07-20-882.png,Facebook,ov_chrome_frame,1,Facebook,0.968,phish,1
+apwg_sample_4190/2021-07/2021-07-20/2021-07-20-882.png,Facebook,geo_page_shift,1,Facebook,0.955,phish,1
+apwg_sample_4190/2021-07/2021-07-20/2021-07-20-882.png,Facebook,geo_page_shift_big,1,Facebook,0.945,phish,1
+apwg_sample_4190/2021-07/2021-07-20/2021-07-20-882.png,Facebook,logo_opacity_45,1,Facebook,0.939,phish,1
+apwg_sample_4190/2021-07/2021-07-20/2021-07-20-882.png,Facebook,logo_stripes,0,,0.677,no_brand_match_or_same_domain,0
+apwg_sample_4190/2021-07/2021-07-20/2021-07-20-882.png,Facebook,logo_circle_bg,0,,0.685,no_brand_match_or_same_domain,0
+apwg_sample_4190/2021-07/2021-07-20/2021-07-20-882.png,Facebook,logo_add_secure_text,1,Facebook,0.847,phish,1
+apwg_sample_4190/2021-07/2021-07-20/2021-07-20-882.png,Facebook,logo_tile_2x2,0,,0,no_logo,0
+apwg_sample_4190/2021-07/2021-07-20/2021-07-20-882.png,Facebook,combo3_gray_rot_shrink,0,,0.784,no_brand_match_or_same_domain,0
+apwg_sample_4190/2021-07/2021-07-20/2021-07-20-882.png,Facebook,combo3_hue_omit_shift,0,,0,no_logo,0
+apwg_sample_4190/2021-07/2021-07-20/2021-07-20-882.png,Facebook,combo3_elim_text_noise,0,,0.702,no_brand_match_or_same_domain,0
+apwg_sample_4190/2022-11/2022-11-07/2022-11-07-257991.png,Netflix,clean,1,Netflix,0.965,phish,1
+apwg_sample_4190/2022-11/2022-11-07/2022-11-07-257991.png,Netflix,ov_cookie_banner,1,Netflix,0.965,phish,1
+apwg_sample_4190/2022-11/2022-11-07/2022-11-07-257991.png,Netflix,ov_modal_popup,1,Netflix,0.96,phish,1
+apwg_sample_4190/2022-11/2022-11-07/2022-11-07-257991.png,Netflix,ov_chrome_frame,1,Netflix,0.954,phish,1
+apwg_sample_4190/2022-11/2022-11-07/2022-11-07-257991.png,Netflix,geo_page_shift,1,Netflix,0.955,phish,1
+apwg_sample_4190/2022-11/2022-11-07/2022-11-07-257991.png,Netflix,geo_page_shift_big,1,Netflix,0.939,phish,1
+apwg_sample_4190/2022-11/2022-11-07/2022-11-07-257991.png,Netflix,logo_opacity_45,1,Netflix,0.954,phish,1
+apwg_sample_4190/2022-11/2022-11-07/2022-11-07-257991.png,Netflix,logo_stripes,0,,0.629,no_brand_match_or_same_domain,0
+apwg_sample_4190/2022-11/2022-11-07/2022-11-07-257991.png,Netflix,logo_circle_bg,0,,0.683,no_brand_match_or_same_domain,0
+apwg_sample_4190/2022-11/2022-11-07/2022-11-07-257991.png,Netflix,logo_add_secure_text,1,Netflix,0.841,phish,1
+apwg_sample_4190/2022-11/2022-11-07/2022-11-07-257991.png,Netflix,logo_tile_2x2,0,,0.808,no_brand_match_or_same_domain,0
+apwg_sample_4190/2022-11/2022-11-07/2022-11-07-257991.png,Netflix,combo3_gray_rot_shrink,0,,0.711,no_brand_match_or_same_domain,0
+apwg_sample_4190/2022-11/2022-11-07/2022-11-07-257991.png,Netflix,combo3_hue_omit_shift,0,,0.75,no_brand_match_or_same_domain,0
+apwg_sample_4190/2022-11/2022-11-07/2022-11-07-257991.png,Netflix,combo3_elim_text_noise,0,,0.731,no_brand_match_or_same_domain,0
+apwg_sample_4190/2023-05/2023-05-26/2023-05-26-35300.png,LinkedIn,clean,1,LinkedIn Corporation,0.906,phish,1
+apwg_sample_4190/2023-05/2023-05-26/2023-05-26-35300.png,LinkedIn,ov_cookie_banner,1,LinkedIn Corporation,0.906,phish,1
+apwg_sample_4190/2023-05/2023-05-26/2023-05-26-35300.png,LinkedIn,ov_modal_popup,1,LinkedIn Corporation,0.885,phish,1
+apwg_sample_4190/2023-05/2023-05-26/2023-05-26-35300.png,LinkedIn,ov_chrome_frame,1,LinkedIn Corporation,0.936,phish,1
+apwg_sample_4190/2023-05/2023-05-26/2023-05-26-35300.png,LinkedIn,geo_page_shift,1,LinkedIn Corporation,0.886,phish,1
+apwg_sample_4190/2023-05/2023-05-26/2023-05-26-35300.png,LinkedIn,geo_page_shift_big,1,LinkedIn Corporation,0.89,phish,1
+apwg_sample_4190/2023-05/2023-05-26/2023-05-26-35300.png,LinkedIn,logo_opacity_45,1,LinkedIn Corporation,0.905,phish,1
+apwg_sample_4190/2023-05/2023-05-26/2023-05-26-35300.png,LinkedIn,logo_stripes,0,,0.672,no_brand_match_or_same_domain,0
+apwg_sample_4190/2023-05/2023-05-26/2023-05-26-35300.png,LinkedIn,logo_circle_bg,0,,0.727,no_brand_match_or_same_domain,0
+apwg_sample_4190/2023-05/2023-05-26/2023-05-26-35300.png,LinkedIn,logo_add_secure_text,0,,0.816,no_brand_match_or_same_domain,0
+apwg_sample_4190/2023-05/2023-05-26/2023-05-26-35300.png,LinkedIn,logo_tile_2x2,1,LinkedIn Corporation,0.947,phish,1
+apwg_sample_4190/2023-05/2023-05-26/2023-05-26-35300.png,LinkedIn,combo3_gray_rot_shrink,0,,0.671,no_brand_match_or_same_domain,0
+apwg_sample_4190/2023-05/2023-05-26/2023-05-26-35300.png,LinkedIn,combo3_hue_omit_shift,1,LinkedIn Corporation,0.939,phish,1
+apwg_sample_4190/2023-05/2023-05-26/2023-05-26-35300.png,LinkedIn,combo3_elim_text_noise,1,LinkedIn Corporation,0.908,phish,1
+apwg_sample_4190/2021-10/2021-10-15/2021-10-15-211161.png,Outlook,clean,1,Microsoft,0.898,phish,1
+apwg_sample_4190/2021-10/2021-10-15/2021-10-15-211161.png,Outlook,ov_cookie_banner,1,Microsoft,0.898,phish,1
+apwg_sample_4190/2021-10/2021-10-15/2021-10-15-211161.png,Outlook,ov_modal_popup,1,Microsoft,0.867,phish,1
+apwg_sample_4190/2021-10/2021-10-15/2021-10-15-211161.png,Outlook,ov_chrome_frame,1,Microsoft,0.905,phish,1
+apwg_sample_4190/2021-10/2021-10-15/2021-10-15-211161.png,Outlook,geo_page_shift,1,Microsoft,0.91,phish,1
+apwg_sample_4190/2021-10/2021-10-15/2021-10-15-211161.png,Outlook,geo_page_shift_big,1,Microsoft,0.906,phish,1
+apwg_sample_4190/2021-10/2021-10-15/2021-10-15-211161.png,Outlook,logo_opacity_45,1,Microsoft,0.904,phish,1
+apwg_sample_4190/2021-10/2021-10-15/2021-10-15-211161.png,Outlook,logo_stripes,1,Microsoft,0.904,phish,1
+apwg_sample_4190/2021-10/2021-10-15/2021-10-15-211161.png,Outlook,logo_circle_bg,1,Microsoft,0.904,phish,1
+apwg_sample_4190/2021-10/2021-10-15/2021-10-15-211161.png,Outlook,logo_add_secure_text,0,,0.778,no_brand_match_or_same_domain,0
+apwg_sample_4190/2021-10/2021-10-15/2021-10-15-211161.png,Outlook,logo_tile_2x2,1,Microsoft,0.904,phish,1
+apwg_sample_4190/2021-10/2021-10-15/2021-10-15-211161.png,Outlook,combo3_gray_rot_shrink,1,Microsoft,0.904,phish,1
+apwg_sample_4190/2021-10/2021-10-15/2021-10-15-211161.png,Outlook,combo3_hue_omit_shift,1,Microsoft,0.933,phish,1
+apwg_sample_4190/2021-10/2021-10-15/2021-10-15-211161.png,Outlook,combo3_elim_text_noise,1,Microsoft,0.836,phish,1
+apwg_sample_4190/2021-10/2021-10-21/2021-10-21-183688.png,Orange,clean,1,Orange,0.869,phish,1
+apwg_sample_4190/2021-10/2021-10-21/2021-10-21-183688.png,Orange,ov_cookie_banner,1,Orange,0.869,phish,1
+apwg_sample_4190/2021-10/2021-10-21/2021-10-21-183688.png,Orange,ov_modal_popup,0,,0,not_crp,0
+apwg_sample_4190/2021-10/2021-10-21/2021-10-21-183688.png,Orange,ov_chrome_frame,0,,0,not_crp,0
+apwg_sample_4190/2021-10/2021-10-21/2021-10-21-183688.png,Orange,geo_page_shift,0,,0,not_crp,0
+apwg_sample_4190/2021-10/2021-10-21/2021-10-21-183688.png,Orange,geo_page_shift_big,0,,0,not_crp,0
+apwg_sample_4190/2021-10/2021-10-21/2021-10-21-183688.png,Orange,logo_opacity_45,0,,0,no_logo,0
+apwg_sample_4190/2021-10/2021-10-21/2021-10-21-183688.png,Orange,logo_stripes,0,,0,no_logo,0
+apwg_sample_4190/2021-10/2021-10-21/2021-10-21-183688.png,Orange,logo_circle_bg,0,,0.684,no_brand_match_or_same_domain,0
+apwg_sample_4190/2021-10/2021-10-21/2021-10-21-183688.png,Orange,logo_add_secure_text,0,,0.712,no_brand_match_or_same_domain,0
+apwg_sample_4190/2021-10/2021-10-21/2021-10-21-183688.png,Orange,logo_tile_2x2,0,,0.599,no_brand_match_or_same_domain,0
+apwg_sample_4190/2021-10/2021-10-21/2021-10-21-183688.png,Orange,combo3_gray_rot_shrink,0,,0.648,no_brand_match_or_same_domain,0
+apwg_sample_4190/2021-10/2021-10-21/2021-10-21-183688.png,Orange,combo3_hue_omit_shift,0,,0,not_crp,0
+apwg_sample_4190/2021-10/2021-10-21/2021-10-21-183688.png,Orange,combo3_elim_text_noise,0,,0,not_crp,0
+apwg_sample_4190/2021-10/2021-10-30/2021-10-30-133943.png,Wells Fargo Bank,clean,1,Wells Fargo & Company,0.983,phish,1
+apwg_sample_4190/2021-10/2021-10-30/2021-10-30-133943.png,Wells Fargo Bank,ov_cookie_banner,1,Wells Fargo & Company,0.983,phish,1
+apwg_sample_4190/2021-10/2021-10-30/2021-10-30-133943.png,Wells Fargo Bank,ov_modal_popup,1,Wells Fargo & Company,0.939,phish,1
+apwg_sample_4190/2021-10/2021-10-30/2021-10-30-133943.png,Wells Fargo Bank,ov_chrome_frame,1,Wells Fargo & Company,0.98,phish,1
+apwg_sample_4190/2021-10/2021-10-30/2021-10-30-133943.png,Wells Fargo Bank,geo_page_shift,1,Wells Fargo & Company,0.959,phish,1
+apwg_sample_4190/2021-10/2021-10-30/2021-10-30-133943.png,Wells Fargo Bank,geo_page_shift_big,1,Wells Fargo & Company,0.961,phish,1
+apwg_sample_4190/2021-10/2021-10-30/2021-10-30-133943.png,Wells Fargo Bank,logo_opacity_45,1,Wells Fargo & Company,0.936,phish,1
+apwg_sample_4190/2021-10/2021-10-30/2021-10-30-133943.png,Wells Fargo Bank,logo_stripes,0,,0.744,no_brand_match_or_same_domain,0
+apwg_sample_4190/2021-10/2021-10-30/2021-10-30-133943.png,Wells Fargo Bank,logo_circle_bg,0,,0.642,no_brand_match_or_same_domain,0
+apwg_sample_4190/2021-10/2021-10-30/2021-10-30-133943.png,Wells Fargo Bank,logo_add_secure_text,0,,0.795,no_brand_match_or_same_domain,0
+apwg_sample_4190/2021-10/2021-10-30/2021-10-30-133943.png,Wells Fargo Bank,logo_tile_2x2,1,Wells Fargo & Company,0.831,phish,1
+apwg_sample_4190/2021-10/2021-10-30/2021-10-30-133943.png,Wells Fargo Bank,combo3_gray_rot_shrink,0,,0.748,no_brand_match_or_same_domain,0
+apwg_sample_4190/2021-10/2021-10-30/2021-10-30-133943.png,Wells Fargo Bank,combo3_hue_omit_shift,0,,0,no_logo,0
+apwg_sample_4190/2021-10/2021-10-30/2021-10-30-133943.png,Wells Fargo Bank,combo3_elim_text_noise,0,,0.685,no_brand_match_or_same_domain,0
+apwg_sample_4190/2021-10/2021-10-27/2021-10-27-64209.png,Chase Bank,clean,1,Chase Personal Banking,0.945,phish,1
+apwg_sample_4190/2021-10/2021-10-27/2021-10-27-64209.png,Chase Bank,ov_cookie_banner,1,Chase Personal Banking,0.945,phish,1
+apwg_sample_4190/2021-10/2021-10-27/2021-10-27-64209.png,Chase Bank,ov_modal_popup,1,Chase Personal Banking,0.951,phish,1
+apwg_sample_4190/2021-10/2021-10-27/2021-10-27-64209.png,Chase Bank,ov_chrome_frame,1,Chase Personal Banking,0.951,phish,1
+apwg_sample_4190/2021-10/2021-10-27/2021-10-27-64209.png,Chase Bank,geo_page_shift,1,Chase Personal Banking,0.952,phish,1
+apwg_sample_4190/2021-10/2021-10-27/2021-10-27-64209.png,Chase Bank,geo_page_shift_big,1,Chase Personal Banking,0.948,phish,1
+apwg_sample_4190/2021-10/2021-10-27/2021-10-27-64209.png,Chase Bank,logo_opacity_45,1,Chase Personal Banking,0.951,phish,1
+apwg_sample_4190/2021-10/2021-10-27/2021-10-27-64209.png,Chase Bank,logo_stripes,0,,0.698,no_brand_match_or_same_domain,0
+apwg_sample_4190/2021-10/2021-10-27/2021-10-27-64209.png,Chase Bank,logo_circle_bg,0,,0.676,no_brand_match_or_same_domain,0
+apwg_sample_4190/2021-10/2021-10-27/2021-10-27-64209.png,Chase Bank,logo_add_secure_text,1,Chase Personal Banking,0.849,phish,1
+apwg_sample_4190/2021-10/2021-10-27/2021-10-27-64209.png,Chase Bank,logo_tile_2x2,0,,0.696,no_brand_match_or_same_domain,0
+apwg_sample_4190/2021-10/2021-10-27/2021-10-27-64209.png,Chase Bank,combo3_gray_rot_shrink,0,,0.806,no_brand_match_or_same_domain,0
+apwg_sample_4190/2021-10/2021-10-27/2021-10-27-64209.png,Chase Bank,combo3_hue_omit_shift,0,,0.718,no_brand_match_or_same_domain,0
+apwg_sample_4190/2021-10/2021-10-27/2021-10-27-64209.png,Chase Bank,combo3_elim_text_noise,0,,0,no_logo,0
+apwg_sample_4190/2021-08/2021-08-29/2021-08-29-53668.png,Credit Agricole,clean,1,Credit Agricole S.A,0.939,phish,1
+apwg_sample_4190/2021-08/2021-08-29/2021-08-29-53668.png,Credit Agricole,ov_cookie_banner,1,Credit Agricole S.A,0.939,phish,1
+apwg_sample_4190/2021-08/2021-08-29/2021-08-29-53668.png,Credit Agricole,ov_modal_popup,0,,0,not_crp,0
+apwg_sample_4190/2021-08/2021-08-29/2021-08-29-53668.png,Credit Agricole,ov_chrome_frame,1,Credit Agricole S.A,0.935,phish,1
+apwg_sample_4190/2021-08/2021-08-29/2021-08-29-53668.png,Credit Agricole,geo_page_shift,1,Credit Agricole S.A,0.938,phish,1
+apwg_sample_4190/2021-08/2021-08-29/2021-08-29-53668.png,Credit Agricole,geo_page_shift_big,1,Credit Agricole S.A,0.928,phish,1
+apwg_sample_4190/2021-08/2021-08-29/2021-08-29-53668.png,Credit Agricole,logo_opacity_45,1,Credit Agricole S.A,0.905,phish,1
+apwg_sample_4190/2021-08/2021-08-29/2021-08-29-53668.png,Credit Agricole,logo_stripes,0,,0.682,no_brand_match_or_same_domain,0
+apwg_sample_4190/2021-08/2021-08-29/2021-08-29-53668.png,Credit Agricole,logo_circle_bg,0,,0.694,no_brand_match_or_same_domain,0
+apwg_sample_4190/2021-08/2021-08-29/2021-08-29-53668.png,Credit Agricole,logo_add_secure_text,1,Credit Agricole S.A,0.877,phish,1
+apwg_sample_4190/2021-08/2021-08-29/2021-08-29-53668.png,Credit Agricole,logo_tile_2x2,1,Credit Agricole S.A,0.841,phish,1
+apwg_sample_4190/2021-08/2021-08-29/2021-08-29-53668.png,Credit Agricole,combo3_gray_rot_shrink,0,,0.734,no_brand_match_or_same_domain,0
+apwg_sample_4190/2021-08/2021-08-29/2021-08-29-53668.png,Credit Agricole,combo3_hue_omit_shift,0,,0,not_crp,0
+apwg_sample_4190/2021-08/2021-08-29/2021-08-29-53668.png,Credit Agricole,combo3_elim_text_noise,0,,0,not_crp,0
+apwg_sample_4190/2022-01/2022-01-17/2022-01-17-8620.png,Apple,clean,1,Apple,0.902,phish,1
+apwg_sample_4190/2022-01/2022-01-17/2022-01-17-8620.png,Apple,ov_cookie_banner,1,Apple,0.902,phish,1
+apwg_sample_4190/2022-01/2022-01-17/2022-01-17-8620.png,Apple,ov_modal_popup,1,Apple,0.915,phish,1
+apwg_sample_4190/2022-01/2022-01-17/2022-01-17-8620.png,Apple,ov_chrome_frame,1,Apple,0.894,phish,1
+apwg_sample_4190/2022-01/2022-01-17/2022-01-17-8620.png,Apple,geo_page_shift,1,Apple,0.894,phish,1
+apwg_sample_4190/2022-01/2022-01-17/2022-01-17-8620.png,Apple,geo_page_shift_big,1,Apple,0.89,phish,1
+apwg_sample_4190/2022-01/2022-01-17/2022-01-17-8620.png,Apple,logo_opacity_45,0,,0.822,no_brand_match_or_same_domain,0
+apwg_sample_4190/2022-01/2022-01-17/2022-01-17-8620.png,Apple,logo_stripes,1,Apple,0.906,phish,1
+apwg_sample_4190/2022-01/2022-01-17/2022-01-17-8620.png,Apple,logo_circle_bg,1,Apple,0.906,phish,1
+apwg_sample_4190/2022-01/2022-01-17/2022-01-17-8620.png,Apple,logo_add_secure_text,0,,0.826,no_brand_match_or_same_domain,0
+apwg_sample_4190/2022-01/2022-01-17/2022-01-17-8620.png,Apple,logo_tile_2x2,1,Apple,0.906,phish,1
+apwg_sample_4190/2022-01/2022-01-17/2022-01-17-8620.png,Apple,combo3_gray_rot_shrink,0,,0.754,no_brand_match_or_same_domain,0
+apwg_sample_4190/2022-01/2022-01-17/2022-01-17-8620.png,Apple,combo3_hue_omit_shift,0,,0.709,no_brand_match_or_same_domain,0
+apwg_sample_4190/2022-01/2022-01-17/2022-01-17-8620.png,Apple,combo3_elim_text_noise,1,Apple,0.894,phish,1
+apwg_sample_4190/2021-10/2021-10-13/2021-10-13-33580.png,"Rackspace Technology, Inc.",clean,1,Rackspace,0.922,phish,1
+apwg_sample_4190/2021-10/2021-10-13/2021-10-13-33580.png,"Rackspace Technology, Inc.",ov_cookie_banner,1,Rackspace,0.922,phish,1
+apwg_sample_4190/2021-10/2021-10-13/2021-10-13-33580.png,"Rackspace Technology, Inc.",ov_modal_popup,1,Rackspace,0.877,phish,1
+apwg_sample_4190/2021-10/2021-10-13/2021-10-13-33580.png,"Rackspace Technology, Inc.",ov_chrome_frame,1,Rackspace,0.893,phish,1
+apwg_sample_4190/2021-10/2021-10-13/2021-10-13-33580.png,"Rackspace Technology, Inc.",geo_page_shift,1,Rackspace,0.897,phish,1
+apwg_sample_4190/2021-10/2021-10-13/2021-10-13-33580.png,"Rackspace Technology, Inc.",geo_page_shift_big,1,Rackspace,0.887,phish,1
+apwg_sample_4190/2021-10/2021-10-13/2021-10-13-33580.png,"Rackspace Technology, Inc.",logo_opacity_45,1,Rackspace,0.891,phish,1
+apwg_sample_4190/2021-10/2021-10-13/2021-10-13-33580.png,"Rackspace Technology, Inc.",logo_stripes,0,,0.675,no_brand_match_or_same_domain,0
+apwg_sample_4190/2021-10/2021-10-13/2021-10-13-33580.png,"Rackspace Technology, Inc.",logo_circle_bg,0,,0.704,no_brand_match_or_same_domain,0
+apwg_sample_4190/2021-10/2021-10-13/2021-10-13-33580.png,"Rackspace Technology, Inc.",logo_add_secure_text,0,,0.732,no_brand_match_or_same_domain,0
+apwg_sample_4190/2021-10/2021-10-13/2021-10-13-33580.png,"Rackspace Technology, Inc.",logo_tile_2x2,0,,0,no_logo,0
+apwg_sample_4190/2021-10/2021-10-13/2021-10-13-33580.png,"Rackspace Technology, Inc.",combo3_gray_rot_shrink,0,,0.789,no_brand_match_or_same_domain,0
+apwg_sample_4190/2021-10/2021-10-13/2021-10-13-33580.png,"Rackspace Technology, Inc.",combo3_hue_omit_shift,0,,0,no_logo,0
+apwg_sample_4190/2021-10/2021-10-13/2021-10-13-33580.png,"Rackspace Technology, Inc.",combo3_elim_text_noise,0,,0.709,no_brand_match_or_same_domain,0
+apwg_sample_4190/2021-11/2021-11-29/2021-11-29-116113.png,Yahoo,clean,1,Yahoo!,0.987,phish,1
+apwg_sample_4190/2021-11/2021-11-29/2021-11-29-116113.png,Yahoo,ov_cookie_banner,1,Yahoo!,0.987,phish,1
+apwg_sample_4190/2021-11/2021-11-29/2021-11-29-116113.png,Yahoo,ov_modal_popup,1,Yahoo!,0.978,phish,1
+apwg_sample_4190/2021-11/2021-11-29/2021-11-29-116113.png,Yahoo,ov_chrome_frame,1,Yahoo!,0.973,phish,1
+apwg_sample_4190/2021-11/2021-11-29/2021-11-29-116113.png,Yahoo,geo_page_shift,1,Yahoo!,0.986,phish,1
+apwg_sample_4190/2021-11/2021-11-29/2021-11-29-116113.png,Yahoo,geo_page_shift_big,1,Yahoo!,0.985,phish,1
+apwg_sample_4190/2021-11/2021-11-29/2021-11-29-116113.png,Yahoo,logo_opacity_45,1,Yahoo!,0.976,phish,1
+apwg_sample_4190/2021-11/2021-11-29/2021-11-29-116113.png,Yahoo,logo_stripes,1,Yahoo!,0.975,phish,1
+apwg_sample_4190/2021-11/2021-11-29/2021-11-29-116113.png,Yahoo,logo_circle_bg,1,Yahoo!,0.975,phish,1
+apwg_sample_4190/2021-11/2021-11-29/2021-11-29-116113.png,Yahoo,logo_add_secure_text,1,Yahoo!,0.891,phish,1
+apwg_sample_4190/2021-11/2021-11-29/2021-11-29-116113.png,Yahoo,logo_tile_2x2,1,Yahoo!,0.975,phish,1
+apwg_sample_4190/2021-11/2021-11-29/2021-11-29-116113.png,Yahoo,combo3_gray_rot_shrink,1,Yahoo!,0.898,phish,1
+apwg_sample_4190/2021-11/2021-11-29/2021-11-29-116113.png,Yahoo,combo3_hue_omit_shift,1,Yahoo!,0.972,phish,1
+apwg_sample_4190/2021-11/2021-11-29/2021-11-29-116113.png,Yahoo,combo3_elim_text_noise,1,Yahoo!,0.96,phish,1
+apwg_sample_4190/2021-07/2021-07-18/2021-07-18-14771.png,Halifax,clean,1,Halifax Bank of Scotland Plc,0.934,phish,1
+apwg_sample_4190/2021-07/2021-07-18/2021-07-18-14771.png,Halifax,ov_cookie_banner,1,Halifax Bank of Scotland Plc,0.934,phish,1
+apwg_sample_4190/2021-07/2021-07-18/2021-07-18-14771.png,Halifax,ov_modal_popup,1,Halifax Bank of Scotland Plc,0.929,phish,1
+apwg_sample_4190/2021-07/2021-07-18/2021-07-18-14771.png,Halifax,ov_chrome_frame,1,Halifax Bank of Scotland Plc,0.939,phish,1
+apwg_sample_4190/2021-07/2021-07-18/2021-07-18-14771.png,Halifax,geo_page_shift,1,Halifax Bank of Scotland Plc,0.934,phish,1
+apwg_sample_4190/2021-07/2021-07-18/2021-07-18-14771.png,Halifax,geo_page_shift_big,1,Halifax Bank of Scotland Plc,0.942,phish,1
+apwg_sample_4190/2021-07/2021-07-18/2021-07-18-14771.png,Halifax,logo_opacity_45,1,Halifax Bank of Scotland Plc,0.913,phish,1
+apwg_sample_4190/2021-07/2021-07-18/2021-07-18-14771.png,Halifax,logo_stripes,1,Halifax Bank of Scotland Plc,0.858,phish,1
+apwg_sample_4190/2021-07/2021-07-18/2021-07-18-14771.png,Halifax,logo_circle_bg,0,,0.784,no_brand_match_or_same_domain,0
+apwg_sample_4190/2021-07/2021-07-18/2021-07-18-14771.png,Halifax,logo_add_secure_text,1,Halifax Bank of Scotland Plc,0.846,phish,1
+apwg_sample_4190/2021-07/2021-07-18/2021-07-18-14771.png,Halifax,logo_tile_2x2,0,,0.654,no_brand_match_or_same_domain,0
+apwg_sample_4190/2021-07/2021-07-18/2021-07-18-14771.png,Halifax,combo3_gray_rot_shrink,0,,0.68,no_brand_match_or_same_domain,0
+apwg_sample_4190/2021-07/2021-07-18/2021-07-18-14771.png,Halifax,combo3_hue_omit_shift,0,,0,no_logo,0
+apwg_sample_4190/2021-07/2021-07-18/2021-07-18-14771.png,Halifax,combo3_elim_text_noise,0,,0.764,no_brand_match_or_same_domain,0
+apwg_sample_4190/2022-03/2022-03-31/2022-03-31-46954.png,Adobe,clean,1,Adobe,0.899,phish,1
+apwg_sample_4190/2022-03/2022-03-31/2022-03-31-46954.png,Adobe,ov_cookie_banner,1,Adobe,0.899,phish,1
+apwg_sample_4190/2022-03/2022-03-31/2022-03-31-46954.png,Adobe,ov_modal_popup,1,Adobe,0.892,phish,1
+apwg_sample_4190/2022-03/2022-03-31/2022-03-31-46954.png,Adobe,ov_chrome_frame,1,Adobe,0.896,phish,1
+apwg_sample_4190/2022-03/2022-03-31/2022-03-31-46954.png,Adobe,geo_page_shift,1,Adobe,0.868,phish,1
+apwg_sample_4190/2022-03/2022-03-31/2022-03-31-46954.png,Adobe,geo_page_shift_big,1,Adobe,0.894,phish,1
+apwg_sample_4190/2022-03/2022-03-31/2022-03-31-46954.png,Adobe,logo_opacity_45,1,Adobe,0.881,phish,1
+apwg_sample_4190/2022-03/2022-03-31/2022-03-31-46954.png,Adobe,logo_stripes,0,,0.68,no_brand_match_or_same_domain,0
+apwg_sample_4190/2022-03/2022-03-31/2022-03-31-46954.png,Adobe,logo_circle_bg,1,Adobe,0.835,phish,1
+apwg_sample_4190/2022-03/2022-03-31/2022-03-31-46954.png,Adobe,logo_add_secure_text,0,,0.73,no_brand_match_or_same_domain,0
+apwg_sample_4190/2022-03/2022-03-31/2022-03-31-46954.png,Adobe,logo_tile_2x2,0,,0.761,no_brand_match_or_same_domain,0
+apwg_sample_4190/2022-03/2022-03-31/2022-03-31-46954.png,Adobe,combo3_gray_rot_shrink,0,,0.719,no_brand_match_or_same_domain,0
+apwg_sample_4190/2022-03/2022-03-31/2022-03-31-46954.png,Adobe,combo3_hue_omit_shift,0,,0.669,no_brand_match_or_same_domain,0
+apwg_sample_4190/2022-03/2022-03-31/2022-03-31-46954.png,Adobe,combo3_elim_text_noise,0,,0,no_logo,0
+apwg_sample_4190/2021-08/2021-08-09/2021-08-09-38698.png,International Card Services,clean,1,International Card Services B.V,0.977,phish,1
+apwg_sample_4190/2021-08/2021-08-09/2021-08-09-38698.png,International Card Services,ov_cookie_banner,1,International Card Services B.V,0.977,phish,1
+apwg_sample_4190/2021-08/2021-08-09/2021-08-09-38698.png,International Card Services,ov_modal_popup,1,International Card Services B.V,0.953,phish,1
+apwg_sample_4190/2021-08/2021-08-09/2021-08-09-38698.png,International Card Services,ov_chrome_frame,1,International Card Services B.V,0.977,phish,1
+apwg_sample_4190/2021-08/2021-08-09/2021-08-09-38698.png,International Card Services,geo_page_shift,1,International Card Services B.V,0.93,phish,1
+apwg_sample_4190/2021-08/2021-08-09/2021-08-09-38698.png,International Card Services,geo_page_shift_big,1,International Card Services B.V,0.958,phish,1
+apwg_sample_4190/2021-08/2021-08-09/2021-08-09-38698.png,International Card Services,logo_opacity_45,1,International Card Services B.V,0.951,phish,1
+apwg_sample_4190/2021-08/2021-08-09/2021-08-09-38698.png,International Card Services,logo_stripes,0,,0.768,no_brand_match_or_same_domain,0
+apwg_sample_4190/2021-08/2021-08-09/2021-08-09-38698.png,International Card Services,logo_circle_bg,0,,0.694,no_brand_match_or_same_domain,0
+apwg_sample_4190/2021-08/2021-08-09/2021-08-09-38698.png,International Card Services,logo_add_secure_text,1,International Card Services B.V,0.884,phish,1
+apwg_sample_4190/2021-08/2021-08-09/2021-08-09-38698.png,International Card Services,logo_tile_2x2,0,,0,no_logo,0
+apwg_sample_4190/2021-08/2021-08-09/2021-08-09-38698.png,International Card Services,combo3_gray_rot_shrink,1,International Card Services B.V,0.846,phish,1
+apwg_sample_4190/2021-08/2021-08-09/2021-08-09-38698.png,International Card Services,combo3_hue_omit_shift,0,,0.725,no_brand_match_or_same_domain,0
+apwg_sample_4190/2021-08/2021-08-09/2021-08-09-38698.png,International Card Services,combo3_elim_text_noise,0,,0.722,no_brand_match_or_same_domain,0

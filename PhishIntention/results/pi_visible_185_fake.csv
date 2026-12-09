@@ -1,0 +1,186 @@
+scr_path,true_brand,domain,phish,pred,conf,stage,n_box,logo_box,crp_html,crp
+visible_dataset2/brand_AT&T/00/AT&T_manipulation_0.png,AT&T,secure-account-check.com,0,,0,not_crp,32,,0,0
+visible_dataset2/brand_AT&T/01/AT&T_manipulation_1_black_num_0.png,AT&T,secure-account-check.com,0,,0,not_crp,34,"[391, 83, 459, 148]",0,0
+visible_dataset2/brand_AT&T/01/AT&T_manipulation_1_black_num_0_crop_logo.png,AT&T,secure-account-check.com,0,,0,no_element,0,,0,0
+visible_dataset2/brand_AT&T/01/AT&T_manipulation_1_blue_num_0.png,AT&T,secure-account-check.com,0,,0,not_crp,33,"[391, 85, 455, 146]",0,0
+visible_dataset2/brand_AT&T/01/AT&T_manipulation_1_blue_num_0_crop_logo.png,AT&T,secure-account-check.com,0,,0,no_element,0,,0,0
+visible_dataset2/brand_AT&T/01/AT&T_manipulation_1_green_num_0.png,AT&T,secure-account-check.com,0,,0,not_crp,33,"[391, 85, 456, 145]",0,0
+visible_dataset2/brand_AT&T/01/AT&T_manipulation_1_green_num_0_crop_logo.png,AT&T,secure-account-check.com,0,,0,no_element,0,,0,0
+visible_dataset2/brand_AT&T/01/AT&T_manipulation_1_purple_num_0.png,AT&T,secure-account-check.com,0,,0,not_crp,33,"[391, 84, 459, 147]",0,0
+visible_dataset2/brand_AT&T/01/AT&T_manipulation_1_purple_num_0_crop_logo.png,AT&T,secure-account-check.com,0,,0,no_element,0,,0,0
+visible_dataset2/brand_AT&T/01/AT&T_manipulation_1_red_num_0.png,AT&T,secure-account-check.com,0,,0,not_crp,33,"[391, 84, 459, 146]",0,0
+visible_dataset2/brand_AT&T/01/AT&T_manipulation_1_red_num_0_crop_logo.png,AT&T,secure-account-check.com,0,,0,no_element,0,,0,0
+visible_dataset2/brand_AT&T/01/AT&T_manipulation_1_white_num_0.png,AT&T,secure-account-check.com,0,,0,not_crp,32,,0,0
+visible_dataset2/brand_AT&T/02/AT&T_manipulation_2_ratio_0.02.png,AT&T,secure-account-check.com,0,,0,not_crp,33,"[392, 84, 458, 147]",0,0
+visible_dataset2/brand_AT&T/02/AT&T_manipulation_2_ratio_0.02_crop_logo.png,AT&T,secure-account-check.com,0,,0,no_element,0,,0,0
+visible_dataset2/brand_AT&T/02/AT&T_manipulation_2_ratio_0.04.png,AT&T,secure-account-check.com,0,,0,not_crp,33,"[392, 84, 460, 147]",0,0
+visible_dataset2/brand_AT&T/02/AT&T_manipulation_2_ratio_0.04_crop_logo.png,AT&T,secure-account-check.com,0,,0,no_element,0,,0,0
+visible_dataset2/brand_AT&T/02/AT&T_manipulation_2_ratio_0.06.png,AT&T,secure-account-check.com,0,,0,not_crp,33,"[393, 84, 462, 147]",0,0
+visible_dataset2/brand_AT&T/02/AT&T_manipulation_2_ratio_0.06_crop_logo.png,AT&T,secure-account-check.com,0,,0,no_element,0,,0,0
+visible_dataset2/brand_AT&T/02/AT&T_manipulation_2_ratio_0.08.png,AT&T,secure-account-check.com,0,,0,not_crp,33,"[393, 84, 462, 147]",0,0
+visible_dataset2/brand_AT&T/02/AT&T_manipulation_2_ratio_0.08_crop_logo.png,AT&T,secure-account-check.com,0,,0,no_element,0,,0,0
+visible_dataset2/brand_AT&T/02/AT&T_manipulation_2_ratio_0.1.png,AT&T,secure-account-check.com,0,,0,not_crp,33,"[394, 85, 463, 147]",0,0
+visible_dataset2/brand_AT&T/02/AT&T_manipulation_2_ratio_0.12.png,AT&T,secure-account-check.com,0,,0,not_crp,33,"[394, 85, 464, 147]",0,0
+visible_dataset2/brand_AT&T/02/AT&T_manipulation_2_ratio_0.12_crop_logo.png,AT&T,secure-account-check.com,0,,0,no_element,0,,0,0
+visible_dataset2/brand_AT&T/02/AT&T_manipulation_2_ratio_0.14.png,AT&T,secure-account-check.com,0,,0,not_crp,33,"[393, 83, 464, 146]",0,0
+visible_dataset2/brand_AT&T/02/AT&T_manipulation_2_ratio_0.14_crop_logo.png,AT&T,secure-account-check.com,0,,0,no_element,0,,0,0
+visible_dataset2/brand_AT&T/02/AT&T_manipulation_2_ratio_0.16.png,AT&T,secure-account-check.com,0,,0,not_crp,33,"[393, 83, 464, 146]",0,0
+visible_dataset2/brand_AT&T/02/AT&T_manipulation_2_ratio_0.16_crop_logo.png,AT&T,secure-account-check.com,0,,0,no_element,0,,0,0
+visible_dataset2/brand_AT&T/02/AT&T_manipulation_2_ratio_0.1_crop_logo.png,AT&T,secure-account-check.com,0,,0,no_element,0,,0,0
+visible_dataset2/brand_AT&T/03/AT&T_manipulation_3_rotation_-0.5.png,AT&T,secure-account-check.com,0,,0,not_crp,34,"[392, 84, 457, 146]",0,0
+visible_dataset2/brand_AT&T/03/AT&T_manipulation_3_rotation_-0.5_crop_logo.png,AT&T,secure-account-check.com,0,,0,no_element,0,,0,0
+visible_dataset2/brand_AT&T/03/AT&T_manipulation_3_rotation_-1.5.png,AT&T,secure-account-check.com,0,,0,not_crp,33,"[394, 84, 458, 147]",0,0
+visible_dataset2/brand_AT&T/03/AT&T_manipulation_3_rotation_-1.5_crop_logo.png,AT&T,secure-account-check.com,0,,0,no_element,0,,0,0
+visible_dataset2/brand_AT&T/03/AT&T_manipulation_3_rotation_-1.png,AT&T,secure-account-check.com,0,,0,not_crp,34,"[392, 84, 457, 146]",0,0
+visible_dataset2/brand_AT&T/03/AT&T_manipulation_3_rotation_-1_crop_logo.png,AT&T,secure-account-check.com,0,,0,no_element,0,,0,0
+visible_dataset2/brand_AT&T/03/AT&T_manipulation_3_rotation_-2.5.png,AT&T,secure-account-check.com,0,,0,not_crp,33,"[393, 84, 458, 148]",0,0
+visible_dataset2/brand_AT&T/03/AT&T_manipulation_3_rotation_-2.5_crop_logo.png,AT&T,secure-account-check.com,0,,0,no_element,0,,0,0
+visible_dataset2/brand_AT&T/03/AT&T_manipulation_3_rotation_-2.png,AT&T,secure-account-check.com,0,,0,not_crp,33,"[393, 84, 458, 148]",0,0
+visible_dataset2/brand_AT&T/03/AT&T_manipulation_3_rotation_-2_crop_logo.png,AT&T,secure-account-check.com,0,,0,no_element,0,,0,0
+visible_dataset2/brand_AT&T/03/AT&T_manipulation_3_rotation_-3.png,AT&T,secure-account-check.com,0,,0,not_crp,33,"[395, 84, 459, 147]",0,0
+visible_dataset2/brand_AT&T/03/AT&T_manipulation_3_rotation_-3_crop_logo.png,AT&T,secure-account-check.com,0,,0,no_element,0,,0,0
+visible_dataset2/brand_AT&T/03/AT&T_manipulation_3_rotation_0.5.png,AT&T,secure-account-check.com,0,,0,not_crp,34,"[392, 84, 457, 146]",0,0
+visible_dataset2/brand_AT&T/03/AT&T_manipulation_3_rotation_0.5_crop_logo.png,AT&T,secure-account-check.com,0,,0,no_element,0,,0,0
+visible_dataset2/brand_AT&T/03/AT&T_manipulation_3_rotation_1.5.png,AT&T,secure-account-check.com,0,,0,not_crp,33,"[394, 84, 458, 147]",0,0
+visible_dataset2/brand_AT&T/03/AT&T_manipulation_3_rotation_1.5_crop_logo.png,AT&T,secure-account-check.com,0,,0,no_element,0,,0,0
+visible_dataset2/brand_AT&T/03/AT&T_manipulation_3_rotation_1.png,AT&T,secure-account-check.com,0,,0,not_crp,33,"[392, 84, 457, 146]",0,0
+visible_dataset2/brand_AT&T/03/AT&T_manipulation_3_rotation_1_crop_logo.png,AT&T,secure-account-check.com,0,,0,no_element,0,,0,0
+visible_dataset2/brand_AT&T/03/AT&T_manipulation_3_rotation_2.5.png,AT&T,secure-account-check.com,0,,0,not_crp,33,"[393, 84, 458, 148]",0,0
+visible_dataset2/brand_AT&T/03/AT&T_manipulation_3_rotation_2.5_crop_logo.png,AT&T,secure-account-check.com,0,,0,no_element,0,,0,0
+visible_dataset2/brand_AT&T/03/AT&T_manipulation_3_rotation_2.png,AT&T,secure-account-check.com,0,,0,not_crp,33,"[393, 84, 458, 148]",0,0
+visible_dataset2/brand_AT&T/03/AT&T_manipulation_3_rotation_2_crop_logo.png,AT&T,secure-account-check.com,0,,0,no_element,0,,0,0
+visible_dataset2/brand_AT&T/03/AT&T_manipulation_3_rotation_3.png,AT&T,secure-account-check.com,0,,0,not_crp,33,"[399, 86, 458, 148]",0,0
+visible_dataset2/brand_AT&T/03/AT&T_manipulation_3_rotation_3_crop_logo.png,AT&T,secure-account-check.com,0,,0,no_element,0,,0,0
+visible_dataset2/brand_AT&T/04/AT&T_manipulation_4_BOTTOM.png,AT&T,secure-account-check.com,0,,0,not_crp,34,"[383, 84, 462, 183]",0,0
+visible_dataset2/brand_AT&T/04/AT&T_manipulation_4_BOTTOM_crop_logo.png,AT&T,secure-account-check.com,0,,0,not_crp,2,"[13, 76, 53, 100]",0,0
+visible_dataset2/brand_AT&T/04/AT&T_manipulation_4_LEFT.png,AT&T,secure-account-check.com,0,,0,not_crp,35,"[393, 79, 457, 146]",0,0
+visible_dataset2/brand_AT&T/04/AT&T_manipulation_4_LEFT_crop_logo.png,AT&T,secure-account-check.com,0,,0,not_crp,2,"[14, 11, 51, 34]",0,0
+visible_dataset2/brand_AT&T/04/AT&T_manipulation_4_RIGHT.png,AT&T,secure-account-check.com,0,,0,not_crp,35,"[392, 81, 456, 146]",0,0
+visible_dataset2/brand_AT&T/04/AT&T_manipulation_4_RIGHT_crop_logo.png,AT&T,secure-account-check.com,0,,0,no_element,0,,0,0
+visible_dataset2/brand_AT&T/04/AT&T_manipulation_4_TOP.png,AT&T,secure-account-check.com,0,,0,not_crp,35,"[395, 84, 456, 146]",0,0
+visible_dataset2/brand_AT&T/04/AT&T_manipulation_4_TOP_crop_logo.png,AT&T,secure-account-check.com,0,,0,no_element,0,,0,0
+visible_dataset2/brand_AT&T/05/AT&T_manipulation_5location_0.png,AT&T,secure-account-check.com,0,,0,not_crp,34,"[486, 83, 559, 147]",0,0
+visible_dataset2/brand_AT&T/05/AT&T_manipulation_5location_0_crop_logo.png,AT&T,secure-account-check.com,0,,0,not_crp,1,"[88, 33, 153, 57]",0,0
+visible_dataset2/brand_AT&T/05/AT&T_manipulation_5location_1.png,AT&T,secure-account-check.com,0,,0,not_crp,33,,0,0
+visible_dataset2/brand_AT&T/05/AT&T_manipulation_5location_1_crop_logo.png,AT&T,secure-account-check.com,0,,0,not_crp,2,"[196, 29, 293, 54]",0,0
+visible_dataset2/brand_AT&T/05/AT&T_manipulation_5location_2.png,AT&T,secure-account-check.com,0,,0,not_crp,32,,0,0
+visible_dataset2/brand_AT&T/05/AT&T_manipulation_5location_2_crop_logo.png,AT&T,secure-account-check.com,0,,0,no_element,0,,0,0
+visible_dataset2/brand_AT&T/05/AT&T_manipulation_5location_3.png,AT&T,secure-account-check.com,0,,0,not_crp,32,,0,0
+visible_dataset2/brand_AT&T/05/AT&T_manipulation_5location_4.png,AT&T,secure-account-check.com,0,,0,not_crp,33,,0,0
+visible_dataset2/brand_AT&T/05/AT&T_manipulation_5location_5.png,AT&T,secure-account-check.com,0,,0,not_crp,33,,0,0
+visible_dataset2/brand_AT&T/05/AT&T_manipulation_5location_6.png,AT&T,secure-account-check.com,0,,0,not_crp,31,,0,0
+visible_dataset2/brand_AT&T/05/AT&T_manipulation_5location_7.png,AT&T,secure-account-check.com,0,,0,not_crp,30,,0,0
+visible_dataset2/brand_AT&T/06/AT&T_manipulation_6flipping_horizontal.png,AT&T,secure-account-check.com,0,,0,not_crp,34,"[392, 83, 457, 146]",0,0
+visible_dataset2/brand_AT&T/06/AT&T_manipulation_6flipping_horizontal_crop_logo.png,AT&T,secure-account-check.com,0,,0,no_element,0,,0,0
+visible_dataset2/brand_AT&T/06/AT&T_manipulation_6flipping_vertical.png,AT&T,secure-account-check.com,0,,0,not_crp,33,"[395, 77, 455, 135]",0,0
+visible_dataset2/brand_AT&T/06/AT&T_manipulation_6flipping_vertical_crop_logo.png,AT&T,secure-account-check.com,0,,0,no_element,0,,0,0
+visible_dataset2/brand_AT&T/07/AT&T_manipulation_7_replace_FirstNationalBank.png,AT&T,secure-account-check.com,0,,0,not_crp,34,"[392, 75, 470, 145]",0,0
+visible_dataset2/brand_AT&T/07/AT&T_manipulation_7_replace_FirstNationalBank_crop_logo.png,AT&T,secure-account-check.com,0,,0,no_element,0,,0,0
+visible_dataset2/brand_AT&T/07/AT&T_manipulation_7_replace_TalkTalk.png,AT&T,secure-account-check.com,0,,0,not_crp,32,,0,0
+visible_dataset2/brand_AT&T/07/AT&T_manipulation_7_replace_asb.png,AT&T,secure-account-check.com,0,,0,not_crp,32,"[387, 73, 635, 150]",0,0
+visible_dataset2/brand_AT&T/07/AT&T_manipulation_7_replace_asb_crop_logo.png,AT&T,secure-account-check.com,0,,0,no_element,0,,0,0
+visible_dataset2/brand_AT&T/07/AT&T_manipulation_7_replace_atb.png,AT&T,secure-account-check.com,0,,0,not_crp,32,,0,0
+visible_dataset2/brand_AT&T/07/AT&T_manipulation_7_replace_chase.png,AT&T,secure-account-check.com,0,,0,not_crp,32,,0,0
+visible_dataset2/brand_AT&T/07/AT&T_manipulation_7_replace_deutsche.png,AT&T,secure-account-check.com,0,,0,not_crp,33,"[399, 77, 465, 141]",0,0
+visible_dataset2/brand_AT&T/07/AT&T_manipulation_7_replace_deutsche_crop_logo.png,AT&T,secure-account-check.com,0,,0,not_crp,1,,0,0
+visible_dataset2/brand_AT&T/07/AT&T_manipulation_7_replace_dropbox.png,AT&T,secure-account-check.com,0,,0,not_crp,31,"[384, 66, 475, 151]",0,0
+visible_dataset2/brand_AT&T/07/AT&T_manipulation_7_replace_paypal.png,AT&T,secure-account-check.com,0,,0,not_crp,34,"[398, 87, 451, 137]",0,0
+visible_dataset2/brand_AT&T/07/AT&T_manipulation_7_replace_paypal_crop_logo.png,AT&T,secure-account-check.com,0,,0,no_element,0,,0,0
+visible_dataset2/brand_AT&T/07/AT&T_manipulation_7_replace_runescape.png,AT&T,secure-account-check.com,0,,0,not_crp,32,,0,0
+visible_dataset2/brand_AT&T/07/AT&T_manipulation_7_replace_webmail.png,AT&T,secure-account-check.com,0,,0,not_crp,31,"[404, 76, 652, 146]",0,0
+visible_dataset2/brand_AT&T/08/AT&T_manipulation_8.png,AT&T,secure-account-check.com,0,,0,not_crp,4,"[2444, 438, 2685, 542]",0,0
+visible_dataset2/brand_AT&T/08/AT&T_manipulation_8_crop_logo.png,AT&T,secure-account-check.com,0,,0,not_crp,1,"[124, 47, 278, 105]",0,0
+visible_dataset2/brand_AT&T/09/AT&T_manipulation_9_zoom0.png,AT&T,secure-account-check.com,0,,0,not_crp,33,"[397, 86, 462, 151]",0,0
+visible_dataset2/brand_AT&T/09/AT&T_manipulation_9_zoom0_crop_logo.png,AT&T,secure-account-check.com,0,,0,no_element,0,,0,0
+visible_dataset2/brand_AT&T/09/AT&T_manipulation_9_zoom1.png,AT&T,secure-account-check.com,0,,0,not_crp,33,"[395, 89, 469, 160]",0,0
+visible_dataset2/brand_AT&T/09/AT&T_manipulation_9_zoom1_crop_logo.png,AT&T,secure-account-check.com,0,,0,no_element,0,,0,0
+visible_dataset2/brand_AT&T/09/AT&T_manipulation_9_zoom2.png,AT&T,secure-account-check.com,0,,0,not_crp,33,"[396, 92, 474, 166]",0,0
+visible_dataset2/brand_AT&T/09/AT&T_manipulation_9_zoom2_crop_logo.png,AT&T,secure-account-check.com,0,,0,no_element,0,,0,0
+visible_dataset2/brand_AT&T/09/AT&T_manipulation_9_zoom3.png,AT&T,secure-account-check.com,0,,0,not_crp,33,"[395, 92, 483, 175]",0,0
+visible_dataset2/brand_AT&T/09/AT&T_manipulation_9_zoom3_crop_logo.png,AT&T,secure-account-check.com,0,,0,no_element,0,,0,0
+visible_dataset2/brand_AT&T/09/AT&T_manipulation_9_zoom4.png,AT&T,secure-account-check.com,0,,0,not_crp,33,"[393, 87, 537, 186]",0,0
+visible_dataset2/brand_AT&T/09/AT&T_manipulation_9_zoom4_crop_logo.png,AT&T,secure-account-check.com,0,,0,no_element,0,,0,0
+visible_dataset2/brand_AT&T/10/AT&T_manipulation_10_del_both.png,AT&T,secure-account-check.com,0,,0,not_crp,32,,0,0
+visible_dataset2/brand_AT&T/11/AT&T_manipulation_11quebec.png_no_bg.png.png,AT&T,secure-account-check.com,0,,0,not_crp,33,"[380, 65, 474, 146]",0,0
+visible_dataset2/brand_AT&T/11/AT&T_manipulation_11quebec_crop_logo.png_no_bg_crop_logo.png_crop_logo.png,AT&T,secure-account-check.com,0,,0,no_element,0,,0,0
+visible_dataset2/brand_AT&T/12/AT&T_manipulation_12all-cap.png_no_bg.png.png,AT&T,secure-account-check.com,0,,0,not_crp,33,"[380, 67, 469, 147]",0,0
+visible_dataset2/brand_AT&T/12/AT&T_manipulation_12all-cap_crop_logo.png_no_bg_crop_logo.png_crop_logo.png,AT&T,secure-account-check.com,0,,0,not_crp,1,,0,0
+visible_dataset2/brand_paypal/00/paypal_manipulation_0.png,PayPal,secure-account-check.com,0,,0,no_logo,8,,0,1
+visible_dataset2/brand_paypal/01/paypal_manipulation_1_black_num_0.png,PayPal,secure-account-check.com,0,,0,no_logo,8,,0,1
+visible_dataset2/brand_paypal/01/paypal_manipulation_1_blue_num_0.png,PayPal,secure-account-check.com,0,,0,no_logo,7,,0,1
+visible_dataset2/brand_paypal/01/paypal_manipulation_1_green_num_0.png,PayPal,secure-account-check.com,0,,0.6778488159179688,no_brand_match_or_same_domain,8,"[2518, 289, 2601, 384]",0,1
+visible_dataset2/brand_paypal/01/paypal_manipulation_1_green_num_0_crop_logo.png,PayPal,secure-account-check.com,0,,0,not_crp,1,,0,0
+visible_dataset2/brand_paypal/01/paypal_manipulation_1_purple_num_0.png,PayPal,secure-account-check.com,0,,0.6489088535308838,no_brand_match_or_same_domain,8,"[2518, 290, 2603, 385]",0,1
+visible_dataset2/brand_paypal/01/paypal_manipulation_1_red_num_0.png,PayPal,secure-account-check.com,0,,0.7086672186851501,no_brand_match_or_same_domain,8,"[2516, 288, 2605, 385]",0,1
+visible_dataset2/brand_paypal/01/paypal_manipulation_1_white_num_0.png,PayPal,secure-account-check.com,0,,0,no_logo,8,,0,1
+visible_dataset2/brand_paypal/02/paypal_manipulation_2_ratio_0.02.png,PayPal,secure-account-check.com,1,PayPal,0.8817524909973145,phish,8,"[2521, 289, 2600, 382]",0,1
+visible_dataset2/brand_paypal/02/paypal_manipulation_2_ratio_0.04.png,PayPal,secure-account-check.com,1,PayPal,0.876505970954895,phish,8,"[2521, 289, 2602, 382]",0,1
+visible_dataset2/brand_paypal/02/paypal_manipulation_2_ratio_0.06.png,PayPal,secure-account-check.com,1,PayPal,0.8642821311950684,phish,8,"[2518, 287, 2607, 382]",0,1
+visible_dataset2/brand_paypal/02/paypal_manipulation_2_ratio_0.08.png,PayPal,secure-account-check.com,1,PayPal,0.863327145576477,phish,8,"[2520, 290, 2609, 380]",0,1
+visible_dataset2/brand_paypal/02/paypal_manipulation_2_ratio_0.1.png,PayPal,secure-account-check.com,1,PayPal,0.8645555973052979,phish,8,"[2521, 290, 2611, 380]",0,1
+visible_dataset2/brand_paypal/02/paypal_manipulation_2_ratio_0.12.png,PayPal,secure-account-check.com,1,PayPal,0.8679400682449341,phish,8,"[2523, 291, 2613, 379]",0,1
+visible_dataset2/brand_paypal/02/paypal_manipulation_2_ratio_0.14.png,PayPal,secure-account-check.com,1,PayPal,0.8712097406387329,phish,8,"[2525, 291, 2615, 379]",0,1
+visible_dataset2/brand_paypal/02/paypal_manipulation_2_ratio_0.16.png,PayPal,secure-account-check.com,1,PayPal,0.8778612017631531,phish,8,"[2527, 291, 2617, 379]",0,1
+visible_dataset2/brand_paypal/03/paypal_manipulation_3_rotation_-0.5.png,PayPal,secure-account-check.com,1,PayPal,0.866464376449585,phish,8,"[2519, 288, 2605, 379]",0,1
+visible_dataset2/brand_paypal/03/paypal_manipulation_3_rotation_-1.5.png,PayPal,secure-account-check.com,1,PayPal,0.861168384552002,phish,8,"[2518, 288, 2605, 381]",0,1
+visible_dataset2/brand_paypal/03/paypal_manipulation_3_rotation_-1.png,PayPal,secure-account-check.com,1,PayPal,0.8596640825271606,phish,8,"[2518, 288, 2605, 381]",0,1
+visible_dataset2/brand_paypal/03/paypal_manipulation_3_rotation_-2.5.png,PayPal,secure-account-check.com,1,PayPal,0.8651136159896851,phish,8,"[2515, 291, 2606, 387]",0,1
+visible_dataset2/brand_paypal/03/paypal_manipulation_3_rotation_-2.png,PayPal,secure-account-check.com,1,PayPal,0.8679259419441223,phish,8,"[2515, 291, 2606, 387]",0,1
+visible_dataset2/brand_paypal/03/paypal_manipulation_3_rotation_-3.png,PayPal,secure-account-check.com,1,PayPal,0.862451434135437,phish,8,"[2518, 289, 2607, 384]",0,1
+visible_dataset2/brand_paypal/03/paypal_manipulation_3_rotation_0.5.png,PayPal,secure-account-check.com,0,,0,no_logo,7,,0,1
+visible_dataset2/brand_paypal/03/paypal_manipulation_3_rotation_1.5.png,PayPal,secure-account-check.com,1,PayPal,0.8609063625335693,phish,8,"[2520, 289, 2606, 381]",0,1
+visible_dataset2/brand_paypal/03/paypal_manipulation_3_rotation_1.png,PayPal,secure-account-check.com,1,PayPal,0.8631503582000732,phish,8,"[2519, 288, 2606, 381]",0,1
+visible_dataset2/brand_paypal/03/paypal_manipulation_3_rotation_2.5.png,PayPal,secure-account-check.com,1,PayPal,0.8647043704986572,phish,8,"[2521, 290, 2607, 383]",0,1
+visible_dataset2/brand_paypal/03/paypal_manipulation_3_rotation_2.png,PayPal,secure-account-check.com,1,PayPal,0.8652578592300415,phish,8,"[2521, 290, 2607, 383]",0,1
+visible_dataset2/brand_paypal/03/paypal_manipulation_3_rotation_3.png,PayPal,secure-account-check.com,1,PayPal,0.8682020902633667,phish,8,"[2525, 292, 2602, 385]",0,1
+visible_dataset2/brand_paypal/04/paypal_manipulation_4_BOTTOM.png,PayPal,secure-account-check.com,0,,0.7861692905426025,no_brand_match_or_same_domain,9,"[2486, 290, 2616, 441]",0,1
+visible_dataset2/brand_paypal/04/paypal_manipulation_4_BOTTOM_crop_logo.png,PayPal,secure-account-check.com,0,,0,no_element,0,,0,0
+visible_dataset2/brand_paypal/04/paypal_manipulation_4_LEFT.png,PayPal,secure-account-check.com,0,,0,no_logo,9,,0,1
+visible_dataset2/brand_paypal/04/paypal_manipulation_4_RIGHT.png,PayPal,secure-account-check.com,0,,0,no_logo,9,,0,1
+visible_dataset2/brand_paypal/04/paypal_manipulation_4_TOP.png,PayPal,secure-account-check.com,1,PayPal,0.8688071966171265,phish,8,"[2520, 288, 2599, 377]",0,1
+visible_dataset2/brand_paypal/05/paypal_manipulation_5location_0.png,PayPal,secure-account-check.com,1,PayPal,0.8779329061508179,phish,9,"[2626, 291, 2697, 379]",0,1
+visible_dataset2/brand_paypal/05/paypal_manipulation_5location_1.png,PayPal,secure-account-check.com,0,,0,no_logo,9,,0,1
+visible_dataset2/brand_paypal/05/paypal_manipulation_5location_2.png,PayPal,secure-account-check.com,0,,0,no_logo,8,,0,1
+visible_dataset2/brand_paypal/05/paypal_manipulation_5location_3.png,PayPal,secure-account-check.com,0,,0,no_logo,8,,0,1
+visible_dataset2/brand_paypal/05/paypal_manipulation_5location_4.png,PayPal,secure-account-check.com,0,,0,no_logo,8,,0,1
+visible_dataset2/brand_paypal/05/paypal_manipulation_5location_5.png,PayPal,secure-account-check.com,0,,0,no_logo,8,,0,1
+visible_dataset2/brand_paypal/05/paypal_manipulation_5location_6.png,PayPal,secure-account-check.com,0,,0,no_logo,8,,0,1
+visible_dataset2/brand_paypal/05/paypal_manipulation_5location_7.png,PayPal,secure-account-check.com,0,,0,no_logo,8,,0,1
+visible_dataset2/brand_paypal/05/paypal_manipulation_5location_7_crop_logo.png,PayPal,secure-account-check.com,0,,0,no_element,0,,0,0
+visible_dataset2/brand_paypal/06/paypal_manipulation_6flipping_horizontal.png,PayPal,secure-account-check.com,0,,0,no_logo,8,,0,1
+visible_dataset2/brand_paypal/06/paypal_manipulation_6flipping_vertical.png,PayPal,secure-account-check.com,0,,0,no_logo,7,,0,1
+visible_dataset2/brand_paypal/07/paypal_manipulation_7_replace_FirstNationalBank.png,PayPal,secure-account-check.com,0,,0.6400324106216431,no_brand_match_or_same_domain,9,"[2510, 272, 2624, 388]",0,1
+visible_dataset2/brand_paypal/07/paypal_manipulation_7_replace_FirstNationalBank_crop_logo.png,PayPal,secure-account-check.com,0,,0,no_element,0,,0,0
+visible_dataset2/brand_paypal/07/paypal_manipulation_7_replace_SunTrustBank.png,PayPal,secure-account-check.com,0,,0.7754879593849182,no_brand_match_or_same_domain,8,"[2540, 276, 2824, 374]",0,1
+visible_dataset2/brand_paypal/07/paypal_manipulation_7_replace_SunTrustBank_crop_logo.png,PayPal,secure-account-check.com,0,,0,not_crp,3,"[26, 34, 259, 85]",0,0
+visible_dataset2/brand_paypal/07/paypal_manipulation_7_replace_UniCredit.png,PayPal,secure-account-check.com,1,UniCredit Bank Aktiengesellschaft,0.9219025373458862,phish,8,"[2533, 265, 2917, 388]",0,1
+visible_dataset2/brand_paypal/07/paypal_manipulation_7_replace_UniCredit_crop_logo.png,PayPal,secure-account-check.com,0,,0,not_crp,2,"[65, 16, 386, 90]",0,0
+visible_dataset2/brand_paypal/07/paypal_manipulation_7_replace_ameli.png,PayPal,secure-account-check.com,0,,0.6716427206993103,no_brand_match_or_same_domain,10,"[2506, 254, 2822, 406]",0,1
+visible_dataset2/brand_paypal/07/paypal_manipulation_7_replace_ameli_crop_logo.png,PayPal,secure-account-check.com,0,,0,not_crp,2,"[23, 49, 199, 100]",0,0
+visible_dataset2/brand_paypal/07/paypal_manipulation_7_replace_amex.png,PayPal,secure-account-check.com,0,,0.6053981781005859,no_brand_match_or_same_domain,9,"[2505, 267, 2631, 390]",0,1
+visible_dataset2/brand_paypal/07/paypal_manipulation_7_replace_cibc.png,PayPal,secure-account-check.com,0,,0.6674826145172119,no_brand_match_or_same_domain,8,"[2524, 277, 2815, 378]",0,1
+visible_dataset2/brand_paypal/07/paypal_manipulation_7_replace_cibc_crop_logo.png,PayPal,secure-account-check.com,0,,0,no_element,0,,0,0
+visible_dataset2/brand_paypal/07/paypal_manipulation_7_replace_dkb.png,PayPal,secure-account-check.com,1,dkb,0.966552197933197,phish,8,"[2514, 265, 2691, 385]",0,1
+visible_dataset2/brand_paypal/07/paypal_manipulation_7_replace_dkb_crop_logo.png,PayPal,secure-account-check.com,0,,0,not_crp,1,,0,0
+visible_dataset2/brand_paypal/07/paypal_manipulation_7_replace_godaddy.png,PayPal,secure-account-check.com,0,,0.8617787957191467,no_brand_match_or_same_domain,9,"[2530, 280, 2895, 397]",0,1
+visible_dataset2/brand_paypal/07/paypal_manipulation_7_replace_godaddy_crop_logo.png,PayPal,secure-account-check.com,0,,0,not_crp,2,"[189, 30, 364, 89]",0,0
+visible_dataset2/brand_paypal/07/paypal_manipulation_7_replace_halifax.png,PayPal,secure-account-check.com,0,,0,no_logo,8,,0,1
+visible_dataset2/brand_paypal/07/paypal_manipulation_7_replace_ionos.png,PayPal,secure-account-check.com,0,,0,no_logo,8,,0,1
+visible_dataset2/brand_paypal/07/paypal_manipulation_7_replace_magalu.png,PayPal,secure-account-check.com,0,,0,no_logo,8,,0,1
+visible_dataset2/brand_paypal/07/paypal_manipulation_7_replace_naver.png,PayPal,secure-account-check.com,0,,0.7426666021347046,no_brand_match_or_same_domain,8,"[2504, 279, 2607, 381]",0,1
+visible_dataset2/brand_paypal/07/paypal_manipulation_7_replace_naver_crop_logo.png,PayPal,secure-account-check.com,0,,0,not_crp,1,,0,0
+visible_dataset2/brand_paypal/07/paypal_manipulation_7_replace_office.png,PayPal,secure-account-check.com,0,,0.8194231390953064,no_brand_match_or_same_domain,8,"[2505, 268, 2905, 387]",0,1
+visible_dataset2/brand_paypal/07/paypal_manipulation_7_replace_whatsapp.png,PayPal,secure-account-check.com,1,WhatsApp,0.925268828868866,phish,8,"[2508, 263, 2937, 393]",0,1
+visible_dataset2/brand_paypal/07/paypal_manipulation_7_replace_whatsapp_crop_logo.png,PayPal,secure-account-check.com,1,WhatsApp,0.8322956562042236,phish,2,"[71, 37, 426, 97]",0,1
+visible_dataset2/brand_paypal/08/paypal_manipulation_8.png,PayPal,secure-account-check.com,0,,0.7427725791931152,no_brand_match_or_same_domain,8,"[2517, 287, 2604, 385]",0,1
+visible_dataset2/brand_paypal/08/paypal_manipulation_8_crop_logo.png,PayPal,secure-account-check.com,0,,0,no_element,0,,0,0
+visible_dataset2/brand_paypal/09/paypal_manipulation_9_zoom0.png,PayPal,secure-account-check.com,1,PayPal,0.8596644401550293,phish,8,"[2519, 293, 2613, 388]",0,1
+visible_dataset2/brand_paypal/09/paypal_manipulation_9_zoom1.png,PayPal,secure-account-check.com,1,PayPal,0.8617781400680542,phish,8,"[2525, 299, 2618, 410]",0,1
+visible_dataset2/brand_paypal/09/paypal_manipulation_9_zoom1_crop_logo.png,PayPal,secure-account-check.com,0,,0,no_element,0,,0,0
+visible_dataset2/brand_paypal/09/paypal_manipulation_9_zoom2.png,PayPal,secure-account-check.com,1,PayPal,0.8587646484375,phish,8,"[2527, 301, 2635, 419]",0,1
+visible_dataset2/brand_paypal/09/paypal_manipulation_9_zoom2_crop_logo.png,PayPal,secure-account-check.com,0,,0,no_element,0,,0,0
+visible_dataset2/brand_paypal/09/paypal_manipulation_9_zoom3.png,PayPal,secure-account-check.com,1,PayPal,0.8760838508605957,phish,8,"[2533, 305, 2641, 426]",0,1
+visible_dataset2/brand_paypal/09/paypal_manipulation_9_zoom3_crop_logo.png,PayPal,secure-account-check.com,0,,0,no_element,0,,0,0
+visible_dataset2/brand_paypal/09/paypal_manipulation_9_zoom4.png,PayPal,secure-account-check.com,1,PayPal,0.8784460425376892,phish,8,"[2534, 307, 2651, 436]",0,1
+visible_dataset2/brand_paypal/09/paypal_manipulation_9_zoom4_crop_logo.png,PayPal,secure-account-check.com,0,,0,no_element,0,,0,0
+visible_dataset2/brand_paypal/10/paypal_manipulation_10_del_both.png,PayPal,secure-account-check.com,0,,0,no_logo,8,,0,1

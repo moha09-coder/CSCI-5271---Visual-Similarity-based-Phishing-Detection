@@ -1,0 +1,8 @@
+# PhishZoo (PhishNet) — verified install, CPU, cross-platform. SIFT ships free in opencv>=4.4.
+numpy>=1.23,<2.3
+pandas>=1.5
+scikit-learn>=1.2
+opencv-contrib-python-headless>=4.6,<4.11
+beautifulsoup4>=4.11
+lxml>=4.9
+tqdm>=4.64

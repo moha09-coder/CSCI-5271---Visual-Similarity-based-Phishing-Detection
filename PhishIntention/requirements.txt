@@ -1,0 +1,21 @@
+# PhishIntention (PhishNet) — Python dependencies, pinned to the authors' verified CPU env.
+#
+# torch + torchvision + detectron2 are NOT listed here because they need extra --find-links
+# index URLs. Install them first (setup.sh / Dockerfile / README do this), then:
+#     pip install -r requirements.txt
+#
+# torch==1.9.0+cpu  torchvision==0.10.0+cpu  (https://download.pytorch.org/whl/torch_stable.html)
+# detectron2        (PREBUILT wheel: https://dl.fbaipublicfiles.com/detectron2/wheels/cpu/torch1.9/index.html)
+
+scipy==1.10.1
+tldextract==5.1.2
+opencv-python==4.10.0.84
+pandas==2.0.3
+numpy==1.24.4
+tqdm==4.67.1
+Pillow==8.4.0
+fvcore==0.1.5.post20221221
+pycocotools==2.0.7
+scikit-learn==1.3.2
+lxml==5.3.0
+editdistance==0.8.1

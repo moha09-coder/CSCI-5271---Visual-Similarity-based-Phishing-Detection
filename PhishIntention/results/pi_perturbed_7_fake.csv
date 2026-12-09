@@ -1,0 +1,8 @@
+scr_path,true_brand,domain,phish,pred,conf,stage,n_box,logo_box,crp_html,crp
+perturbated_dataset/srnet/text_screenshot/adobe_srnet_crop_logo.png,Adobe,secure-account-check.com,0,,0,not_crp,3,"[146, 31, 377, 106]",0,0
+perturbated_dataset/swin/paypal/screenshot_swin.png,PayPal,secure-account-check.com,0,,0,no_logo,8,,0,1
+perturbated_dataset/vit/paypal/screenshot_vit.png,PayPal,secure-account-check.com,0,,0,no_logo,8,,0,1
+perturbated_dataset/white_box_attack/clean/BNP.png,BNP Paribas,secure-account-check.com,0,,0,not_crp,1,,0,0
+perturbated_dataset/white_box_attack/pgd/BNP.png,BNP Paribas,secure-account-check.com,0,,0,no_element,0,,0,0
+perturbated_dataset/white_box_attack/pgd_crop_logo/BNP.png,BNP Paribas,secure-account-check.com,0,,0,not_crp,4,"[49, 7, 707, 130]",0,0
+perturbated_dataset/white_box_attack/pgd_screenshot/BNP.png,BNP Paribas,secure-account-check.com,0,,0,not_crp,18,,0,0

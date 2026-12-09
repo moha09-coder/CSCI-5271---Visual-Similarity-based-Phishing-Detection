@@ -1,0 +1,357 @@
+scr_path,true_brand,attack,phish,pred,sim,correct
+apwg_sample_4190/2022-02/2022-02-12/2022-02-12-39472.png,Facebook,clean,1,typeform,75.0,0
+apwg_sample_4190/2022-02/2022-02-12/2022-02-12-39472.png,Facebook,ov_cookie_banner,1,typeform,80.0,0
+apwg_sample_4190/2022-02/2022-02-12/2022-02-12-39472.png,Facebook,ov_modal_popup,1,Luno,100.0,0
+apwg_sample_4190/2022-02/2022-02-12/2022-02-12-39472.png,Facebook,ov_chrome_frame,1,Luno,94.74,0
+apwg_sample_4190/2022-02/2022-02-12/2022-02-12-39472.png,Facebook,geo_page_shift,1,Luno,84.21,0
+apwg_sample_4190/2022-02/2022-02-12/2022-02-12-39472.png,Facebook,geo_page_shift_big,1,Microsoft OneDrive,86.36,0
+apwg_sample_4190/2022-02/2022-02-12/2022-02-12-39472.png,Facebook,logo_opacity_45,1,Facebook,72.58,1
+apwg_sample_4190/2022-02/2022-02-12/2022-02-12-39472.png,Facebook,logo_stripes,1,EE Limited,62.5,0
+apwg_sample_4190/2022-02/2022-02-12/2022-02-12-39472.png,Facebook,logo_circle_bg,1,Square,83.33,0
+apwg_sample_4190/2022-02/2022-02-12/2022-02-12-39472.png,Facebook,logo_add_secure_text,1,Facebook,64.52,1
+apwg_sample_4190/2022-02/2022-02-12/2022-02-12-39472.png,Facebook,logo_tile_2x2,1,typeform,71.43,0
+apwg_sample_4190/2022-02/2022-02-12/2022-02-12-39472.png,Facebook,combo3_gray_rot_shrink,1,typeform,60.0,0
+apwg_sample_4190/2022-02/2022-02-12/2022-02-12-39472.png,Facebook,combo3_hue_omit_shift,1,typeform,60.0,0
+apwg_sample_4190/2022-02/2022-02-12/2022-02-12-39472.png,Facebook,combo3_elim_text_noise,1,typeform,57.14,0
+apwg_sample_4190/2023-07/2023-07-31/2023-07-31-10457.png,Microsoft,clean,1,Microsoft OneDrive,93.64,1
+apwg_sample_4190/2023-07/2023-07-31/2023-07-31-10457.png,Microsoft,ov_cookie_banner,1,Square,58.33,0
+apwg_sample_4190/2023-07/2023-07-31/2023-07-31-10457.png,Microsoft,ov_modal_popup,1,Microsoft OneDrive,93.64,1
+apwg_sample_4190/2023-07/2023-07-31/2023-07-31-10457.png,Microsoft,ov_chrome_frame,1,PayPal,52.94,0
+apwg_sample_4190/2023-07/2023-07-31/2023-07-31-10457.png,Microsoft,geo_page_shift,1,Square,75.0,0
+apwg_sample_4190/2023-07/2023-07-31/2023-07-31-10457.png,Microsoft,geo_page_shift_big,1,Square,75.0,0
+apwg_sample_4190/2023-07/2023-07-31/2023-07-31-10457.png,Microsoft,logo_opacity_45,1,Microsoft OneDrive,90.91,1
+apwg_sample_4190/2023-07/2023-07-31/2023-07-31-10457.png,Microsoft,logo_stripes,1,Microsoft OneDrive,96.36,1
+apwg_sample_4190/2023-07/2023-07-31/2023-07-31-10457.png,Microsoft,logo_circle_bg,1,Microsoft OneDrive,91.82,1
+apwg_sample_4190/2023-07/2023-07-31/2023-07-31-10457.png,Microsoft,logo_add_secure_text,1,Microsoft OneDrive,93.64,1
+apwg_sample_4190/2023-07/2023-07-31/2023-07-31-10457.png,Microsoft,logo_tile_2x2,1,Microsoft OneDrive,91.82,1
+apwg_sample_4190/2023-07/2023-07-31/2023-07-31-10457.png,Microsoft,combo3_gray_rot_shrink,1,Microsoft OneDrive,91.82,1
+apwg_sample_4190/2023-07/2023-07-31/2023-07-31-10457.png,Microsoft,combo3_hue_omit_shift,1,Microsoft OneDrive,88.18,1
+apwg_sample_4190/2023-07/2023-07-31/2023-07-31-10457.png,Microsoft,combo3_elim_text_noise,1,Microsoft OneDrive,53.64,1
+apwg_sample_4190/2021-12/2021-12-23/2021-12-23-37577.png,PayPal,clean,1,PayPal,64.58,1
+apwg_sample_4190/2021-12/2021-12-23/2021-12-23-37577.png,PayPal,ov_cookie_banner,1,PayPal,55.0,1
+apwg_sample_4190/2021-12/2021-12-23/2021-12-23-37577.png,PayPal,ov_modal_popup,1,PayPal,52.94,1
+apwg_sample_4190/2021-12/2021-12-23/2021-12-23-37577.png,PayPal,ov_chrome_frame,0,,0,0
+apwg_sample_4190/2021-12/2021-12-23/2021-12-23-37577.png,PayPal,geo_page_shift,1,PayPal,47.06,1
+apwg_sample_4190/2021-12/2021-12-23/2021-12-23-37577.png,PayPal,geo_page_shift_big,0,,0,0
+apwg_sample_4190/2022-01/2022-01-10/2022-01-10-5692.png,Chronopost International,clean,1,Chronopost International,72.16,1
+apwg_sample_4190/2022-01/2022-01-10/2022-01-10-5692.png,Chronopost International,ov_cookie_banner,1,Chronopost International,71.13,1
+apwg_sample_4190/2022-01/2022-01-10/2022-01-10-5692.png,Chronopost International,ov_modal_popup,1,Chronopost International,73.2,1
+apwg_sample_4190/2022-01/2022-01-10/2022-01-10-5692.png,Chronopost International,ov_chrome_frame,1,Chronopost International,70.59,1
+apwg_sample_4190/2022-01/2022-01-10/2022-01-10-5692.png,Chronopost International,geo_page_shift,1,Chronopost International,71.13,1
+apwg_sample_4190/2022-01/2022-01-10/2022-01-10-5692.png,Chronopost International,geo_page_shift_big,1,Chronopost International,72.16,1
+apwg_sample_4190/2022-01/2022-01-10/2022-01-10-5692.png,Chronopost International,logo_opacity_45,1,Chronopost International,74.23,1
+apwg_sample_4190/2022-01/2022-01-10/2022-01-10-5692.png,Chronopost International,logo_stripes,1,lcl,55.88,0
+apwg_sample_4190/2022-01/2022-01-10/2022-01-10-5692.png,Chronopost International,logo_circle_bg,1,Absa Group,61.54,0
+apwg_sample_4190/2022-01/2022-01-10/2022-01-10-5692.png,Chronopost International,logo_add_secure_text,1,Chronopost International,61.86,1
+apwg_sample_4190/2022-01/2022-01-10/2022-01-10-5692.png,Chronopost International,logo_tile_2x2,1,lcl,52.94,0
+apwg_sample_4190/2022-01/2022-01-10/2022-01-10-5692.png,Chronopost International,combo3_gray_rot_shrink,1,Chronopost International,67.01,1
+apwg_sample_4190/2022-01/2022-01-10/2022-01-10-5692.png,Chronopost International,combo3_hue_omit_shift,1,lcl,55.88,0
+apwg_sample_4190/2022-01/2022-01-10/2022-01-10-5692.png,Chronopost International,combo3_elim_text_noise,1,lcl,46.15,0
+apwg_sample_4190/2022-02/2022-02-15/2022-02-15-24522.png,Netflix,clean,1,Netflix,71.43,1
+apwg_sample_4190/2022-02/2022-02-15/2022-02-15-24522.png,Netflix,ov_cookie_banner,1,MBNA Corportation,52.7,0
+apwg_sample_4190/2022-02/2022-02-15/2022-02-15-24522.png,Netflix,ov_modal_popup,1,Mastercard International,66.86,0
+apwg_sample_4190/2022-02/2022-02-15/2022-02-15-24522.png,Netflix,ov_chrome_frame,1,MBNA Corportation,51.61,0
+apwg_sample_4190/2022-02/2022-02-15/2022-02-15-24522.png,Netflix,geo_page_shift,1,Netflix,85.71,1
+apwg_sample_4190/2022-02/2022-02-15/2022-02-15-24522.png,Netflix,geo_page_shift_big,1,ms_skype,53.33,0
+apwg_sample_4190/2022-02/2022-02-15/2022-02-15-24522.png,Netflix,logo_opacity_45,1,Netflix,71.43,1
+apwg_sample_4190/2022-02/2022-02-15/2022-02-15-24522.png,Netflix,logo_stripes,1,Netflix,75.0,1
+apwg_sample_4190/2022-02/2022-02-15/2022-02-15-24522.png,Netflix,logo_circle_bg,1,Netflix,71.43,1
+apwg_sample_4190/2022-02/2022-02-15/2022-02-15-24522.png,Netflix,logo_add_secure_text,1,Netflix,71.43,1
+apwg_sample_4190/2022-02/2022-02-15/2022-02-15-24522.png,Netflix,logo_tile_2x2,1,Netflix,71.43,1
+apwg_sample_4190/2022-02/2022-02-15/2022-02-15-24522.png,Netflix,combo3_gray_rot_shrink,1,Netflix,85.71,1
+apwg_sample_4190/2022-02/2022-02-15/2022-02-15-24522.png,Netflix,combo3_hue_omit_shift,1,MBNA Corportation,62.9,0
+apwg_sample_4190/2022-02/2022-02-15/2022-02-15-24522.png,Netflix,combo3_elim_text_noise,1,MBNA Corportation,50.0,0
+apwg_sample_4190/2021-08/2021-08-13/2021-08-13-49249.png,DHL,clean,1,DHL,67.92,1
+apwg_sample_4190/2021-08/2021-08-13/2021-08-13-49249.png,DHL,ov_cookie_banner,1,DHL,56.6,1
+apwg_sample_4190/2021-08/2021-08-13/2021-08-13-49249.png,DHL,ov_modal_popup,1,DHL,62.26,1
+apwg_sample_4190/2021-08/2021-08-13/2021-08-13-49249.png,DHL,ov_chrome_frame,1,DHL,69.81,1
+apwg_sample_4190/2021-08/2021-08-13/2021-08-13-49249.png,DHL,geo_page_shift,1,DHL,69.81,1
+apwg_sample_4190/2021-08/2021-08-13/2021-08-13-49249.png,DHL,geo_page_shift_big,1,DHL,62.26,1
+apwg_sample_4190/2021-08/2021-08-13/2021-08-13-49249.png,DHL,logo_opacity_45,1,DHL,60.38,1
+apwg_sample_4190/2021-08/2021-08-13/2021-08-13-49249.png,DHL,logo_stripes,1,Absa Group,56.9,0
+apwg_sample_4190/2021-08/2021-08-13/2021-08-13-49249.png,DHL,logo_circle_bg,1,Absa Group,55.22,0
+apwg_sample_4190/2021-08/2021-08-13/2021-08-13-49249.png,DHL,logo_add_secure_text,1,DHL,60.38,1
+apwg_sample_4190/2021-08/2021-08-13/2021-08-13-49249.png,DHL,logo_tile_2x2,1,Absa Group,54.21,0
+apwg_sample_4190/2021-08/2021-08-13/2021-08-13-49249.png,DHL,combo3_gray_rot_shrink,1,DHL,56.6,1
+apwg_sample_4190/2021-08/2021-08-13/2021-08-13-49249.png,DHL,combo3_hue_omit_shift,1,Absa Group,54.55,0
+apwg_sample_4190/2021-08/2021-08-13/2021-08-13-49249.png,DHL,combo3_elim_text_noise,0,,0,0
+apwg_sample_4190/2021-11/2021-11-09/2021-11-09-158747.png,Amazon,clean,1,Amazon,62.92,1
+apwg_sample_4190/2021-11/2021-11-09/2021-11-09-158747.png,Amazon,ov_cookie_banner,1,Amazon,57.32,1
+apwg_sample_4190/2021-11/2021-11-09/2021-11-09-158747.png,Amazon,ov_modal_popup,1,Mastercard International,92.9,0
+apwg_sample_4190/2021-11/2021-11-09/2021-11-09-158747.png,Amazon,ov_chrome_frame,1,Amazon,58.43,1
+apwg_sample_4190/2021-11/2021-11-09/2021-11-09-158747.png,Amazon,geo_page_shift,1,Amazon,61.8,1
+apwg_sample_4190/2021-11/2021-11-09/2021-11-09-158747.png,Amazon,geo_page_shift_big,1,Amazon,59.55,1
+apwg_sample_4190/2021-11/2021-11-09/2021-11-09-158747.png,Amazon,logo_opacity_45,1,Amazon,59.76,1
+apwg_sample_4190/2021-11/2021-11-09/2021-11-09-158747.png,Amazon,logo_stripes,1,Mastercard International,92.9,0
+apwg_sample_4190/2021-11/2021-11-09/2021-11-09-158747.png,Amazon,logo_circle_bg,1,snapchat,45.0,0
+apwg_sample_4190/2021-11/2021-11-09/2021-11-09-158747.png,Amazon,logo_add_secure_text,1,Mastercard International,96.45,0
+apwg_sample_4190/2021-11/2021-11-09/2021-11-09-158747.png,Amazon,logo_tile_2x2,1,Amazon,69.81,1
+apwg_sample_4190/2021-11/2021-11-09/2021-11-09-158747.png,Amazon,combo3_gray_rot_shrink,1,Amazon,42.7,1
+apwg_sample_4190/2021-11/2021-11-09/2021-11-09-158747.png,Amazon,combo3_hue_omit_shift,1,Mastercard International,98.22,0
+apwg_sample_4190/2021-11/2021-11-09/2021-11-09-158747.png,Amazon,combo3_elim_text_noise,1,OurTime Dating,47.06,0
+apwg_sample_4190/2022-03/2022-03-31/2022-03-31-42848.png,Alaska USA Federal Credit Union,clean,1,Alaska USA Federal Credit Union,77.59,1
+apwg_sample_4190/2022-03/2022-03-31/2022-03-31-42848.png,Alaska USA Federal Credit Union,ov_cookie_banner,1,Westpac Institutional Banking,76.0,0
+apwg_sample_4190/2022-03/2022-03-31/2022-03-31-42848.png,Alaska USA Federal Credit Union,ov_modal_popup,1,Apple,87.5,0
+apwg_sample_4190/2022-03/2022-03-31/2022-03-31-42848.png,Alaska USA Federal Credit Union,ov_chrome_frame,1,Alaska USA Federal Credit Union,75.0,1
+apwg_sample_4190/2022-03/2022-03-31/2022-03-31-42848.png,Alaska USA Federal Credit Union,geo_page_shift,1,typeform,80.0,0
+apwg_sample_4190/2022-03/2022-03-31/2022-03-31-42848.png,Alaska USA Federal Credit Union,geo_page_shift_big,1,Luno,100.0,0
+apwg_sample_4190/2022-03/2022-03-31/2022-03-31-42848.png,Alaska USA Federal Credit Union,logo_opacity_45,1,Alaska USA Federal Credit Union,74.14,1
+apwg_sample_4190/2022-03/2022-03-31/2022-03-31-42848.png,Alaska USA Federal Credit Union,logo_stripes,1,Alibaba,56.52,0
+apwg_sample_4190/2022-03/2022-03-31/2022-03-31-42848.png,Alaska USA Federal Credit Union,logo_circle_bg,1,Apple,100.0,0
+apwg_sample_4190/2022-03/2022-03-31/2022-03-31-42848.png,Alaska USA Federal Credit Union,logo_add_secure_text,1,Alaska USA Federal Credit Union,75.0,1
+apwg_sample_4190/2022-03/2022-03-31/2022-03-31-42848.png,Alaska USA Federal Credit Union,logo_tile_2x2,1,Alibaba,60.87,0
+apwg_sample_4190/2022-03/2022-03-31/2022-03-31-42848.png,Alaska USA Federal Credit Union,combo3_gray_rot_shrink,1,Luno,66.67,0
+apwg_sample_4190/2022-03/2022-03-31/2022-03-31-42848.png,Alaska USA Federal Credit Union,combo3_hue_omit_shift,1,typeform,80.0,0
+apwg_sample_4190/2022-03/2022-03-31/2022-03-31-42848.png,Alaska USA Federal Credit Union,combo3_elim_text_noise,1,Citrix ShareFile,66.67,0
+apwg_sample_4190/2022-03/2022-03-02/2022-03-02-80420.png,Instagram,clean,1,Instagram,78.35,1
+apwg_sample_4190/2022-03/2022-03-02/2022-03-02-80420.png,Instagram,ov_cookie_banner,1,Instagram,78.35,1
+apwg_sample_4190/2022-03/2022-03-02/2022-03-02-80420.png,Instagram,ov_modal_popup,1,Microsoft OneDrive,91.82,0
+apwg_sample_4190/2022-03/2022-03-02/2022-03-02-80420.png,Instagram,ov_chrome_frame,1,Instagram,76.29,1
+apwg_sample_4190/2022-03/2022-03-02/2022-03-02-80420.png,Instagram,geo_page_shift,1,Instagram,77.32,1
+apwg_sample_4190/2022-03/2022-03-02/2022-03-02-80420.png,Instagram,geo_page_shift_big,1,Instagram,77.32,1
+apwg_sample_4190/2022-03/2022-03-02/2022-03-02-80420.png,Instagram,logo_opacity_45,1,Instagram,78.35,1
+apwg_sample_4190/2022-03/2022-03-02/2022-03-02-80420.png,Instagram,logo_stripes,1,Uber,56.1,0
+apwg_sample_4190/2022-03/2022-03-02/2022-03-02-80420.png,Instagram,logo_circle_bg,1,Microsoft OneDrive,77.27,0
+apwg_sample_4190/2022-03/2022-03-02/2022-03-02-80420.png,Instagram,logo_add_secure_text,1,Instagram,73.2,1
+apwg_sample_4190/2022-03/2022-03-02/2022-03-02-80420.png,Instagram,logo_tile_2x2,1,Uber,58.54,0
+apwg_sample_4190/2022-03/2022-03-02/2022-03-02-80420.png,Instagram,combo3_gray_rot_shrink,1,Instagram,74.23,1
+apwg_sample_4190/2022-03/2022-03-02/2022-03-02-80420.png,Instagram,combo3_hue_omit_shift,1,Uber,60.98,0
+apwg_sample_4190/2022-03/2022-03-02/2022-03-02-80420.png,Instagram,combo3_elim_text_noise,1,Uber,46.34,0
+apwg_sample_4190/2022-03/2022-03-31/2022-03-31-55220.png,GoDaddy,clean,1,GoDaddy,84.51,1
+apwg_sample_4190/2022-03/2022-03-31/2022-03-31-55220.png,GoDaddy,ov_cookie_banner,1,GoDaddy,84.51,1
+apwg_sample_4190/2022-03/2022-03-31/2022-03-31-55220.png,GoDaddy,ov_modal_popup,1,GoDaddy,85.92,1
+apwg_sample_4190/2022-03/2022-03-31/2022-03-31-55220.png,GoDaddy,ov_chrome_frame,1,GoDaddy,84.51,1
+apwg_sample_4190/2022-03/2022-03-31/2022-03-31-55220.png,GoDaddy,geo_page_shift,1,GoDaddy,83.1,1
+apwg_sample_4190/2022-03/2022-03-31/2022-03-31-55220.png,GoDaddy,geo_page_shift_big,1,GoDaddy,83.1,1
+apwg_sample_4190/2022-03/2022-03-31/2022-03-31-55220.png,GoDaddy,logo_opacity_45,1,GoDaddy,87.32,1
+apwg_sample_4190/2022-03/2022-03-31/2022-03-31-55220.png,GoDaddy,logo_stripes,1,etrade,70.42,0
+apwg_sample_4190/2022-03/2022-03-31/2022-03-31-55220.png,GoDaddy,logo_circle_bg,1,etrade,70.42,0
+apwg_sample_4190/2022-03/2022-03-31/2022-03-31-55220.png,GoDaddy,logo_add_secure_text,1,GoDaddy,81.69,1
+apwg_sample_4190/2022-03/2022-03-31/2022-03-31-55220.png,GoDaddy,logo_tile_2x2,1,etrade,69.01,0
+apwg_sample_4190/2022-03/2022-03-31/2022-03-31-55220.png,GoDaddy,combo3_gray_rot_shrink,1,GoDaddy,76.06,1
+apwg_sample_4190/2022-03/2022-03-31/2022-03-31-55220.png,GoDaddy,combo3_hue_omit_shift,1,GoDaddy,50.7,1
+apwg_sample_4190/2022-03/2022-03-31/2022-03-31-55220.png,GoDaddy,combo3_elim_text_noise,1,Verizon Wireless,64.79,0
+apwg_sample_4190/2022-07/2022-07-06/2022-07-06-21650.png,CaixaBank,clean,1,CaixaBank,77.3,1
+apwg_sample_4190/2022-07/2022-07-06/2022-07-06-21650.png,CaixaBank,ov_cookie_banner,1,CaixaBank,75.46,1
+apwg_sample_4190/2022-07/2022-07-06/2022-07-06-21650.png,CaixaBank,ov_modal_popup,1,CaixaBank,77.91,1
+apwg_sample_4190/2022-07/2022-07-06/2022-07-06-21650.png,CaixaBank,ov_chrome_frame,1,CaixaBank,75.0,1
+apwg_sample_4190/2022-07/2022-07-06/2022-07-06-21650.png,CaixaBank,geo_page_shift,1,CaixaBank,75.46,1
+apwg_sample_4190/2022-07/2022-07-06/2022-07-06-21650.png,CaixaBank,geo_page_shift_big,1,CaixaBank,74.85,1
+apwg_sample_4190/2022-07/2022-07-06/2022-07-06-21650.png,CaixaBank,logo_opacity_45,1,CaixaBank,73.65,1
+apwg_sample_4190/2022-07/2022-07-06/2022-07-06-21650.png,CaixaBank,logo_stripes,1,Banco del Estado de Chile,43.86,0
+apwg_sample_4190/2022-07/2022-07-06/2022-07-06-21650.png,CaixaBank,logo_circle_bg,1,CaixaBank,46.62,1
+apwg_sample_4190/2022-07/2022-07-06/2022-07-06-21650.png,CaixaBank,logo_add_secure_text,1,CaixaBank,70.95,1
+apwg_sample_4190/2022-07/2022-07-06/2022-07-06-21650.png,CaixaBank,logo_tile_2x2,0,,0,0
+apwg_sample_4190/2022-07/2022-07-06/2022-07-06-21650.png,CaixaBank,combo3_gray_rot_shrink,1,CaixaBank,56.44,1
+apwg_sample_4190/2022-07/2022-07-06/2022-07-06-21650.png,CaixaBank,combo3_hue_omit_shift,1,CaixaBank,48.0,1
+apwg_sample_4190/2022-07/2022-07-06/2022-07-06-21650.png,CaixaBank,combo3_elim_text_noise,1,CaixaBank,40.96,1
+apwg_sample_4190/2021-12/2021-12-18/2021-12-18-34412.png,Bank of America,clean,1,Netflix,75.0,0
+apwg_sample_4190/2021-12/2021-12-18/2021-12-18-34412.png,Bank of America,ov_cookie_banner,1,Bank of America,77.5,1
+apwg_sample_4190/2021-12/2021-12-18/2021-12-18-34412.png,Bank of America,ov_modal_popup,1,Luno,100.0,0
+apwg_sample_4190/2021-12/2021-12-18/2021-12-18-34412.png,Bank of America,ov_chrome_frame,1,Bank of America,73.53,1
+apwg_sample_4190/2021-12/2021-12-18/2021-12-18-34412.png,Bank of America,geo_page_shift,1,Bank of America,75.0,1
+apwg_sample_4190/2021-12/2021-12-18/2021-12-18-34412.png,Bank of America,geo_page_shift_big,1,typeform,80.0,0
+apwg_sample_4190/2021-12/2021-12-18/2021-12-18-34412.png,Bank of America,logo_opacity_45,1,Bank of America,75.88,1
+apwg_sample_4190/2021-12/2021-12-18/2021-12-18-34412.png,Bank of America,logo_stripes,1,Westpac Institutional Banking,84.0,0
+apwg_sample_4190/2021-12/2021-12-18/2021-12-18-34412.png,Bank of America,logo_circle_bg,1,typeform,71.43,0
+apwg_sample_4190/2021-12/2021-12-18/2021-12-18-34412.png,Bank of America,logo_add_secure_text,1,Netflix,75.0,0
+apwg_sample_4190/2021-12/2021-12-18/2021-12-18-34412.png,Bank of America,logo_tile_2x2,1,Netflix,71.43,0
+apwg_sample_4190/2021-12/2021-12-18/2021-12-18-34412.png,Bank of America,combo3_gray_rot_shrink,1,Netflix,75.0,0
+apwg_sample_4190/2021-12/2021-12-18/2021-12-18-34412.png,Bank of America,combo3_hue_omit_shift,1,Luno,66.67,0
+apwg_sample_4190/2021-12/2021-12-18/2021-12-18-34412.png,Bank of America,combo3_elim_text_noise,1,typeform,85.71,0
+apwg_sample_4190/2021-10/2021-10-02/2021-10-02-76974.png,Apple,clean,1,Apple,84.62,1
+apwg_sample_4190/2021-10/2021-10-02/2021-10-02-76974.png,Apple,ov_cookie_banner,1,Apple,84.62,1
+apwg_sample_4190/2021-10/2021-10-02/2021-10-02-76974.png,Apple,ov_modal_popup,1,itunes,72.27,0
+apwg_sample_4190/2021-10/2021-10-02/2021-10-02-76974.png,Apple,ov_chrome_frame,1,Apple,76.92,1
+apwg_sample_4190/2021-10/2021-10-02/2021-10-02-76974.png,Apple,geo_page_shift,1,Apple,89.33,1
+apwg_sample_4190/2021-10/2021-10-02/2021-10-02-76974.png,Apple,geo_page_shift_big,1,Apple,96.89,1
+apwg_sample_4190/2021-10/2021-10-02/2021-10-02-76974.png,Apple,logo_opacity_45,1,Apple,84.62,1
+apwg_sample_4190/2021-10/2021-10-02/2021-10-02-76974.png,Apple,logo_stripes,1,Apple,84.62,1
+apwg_sample_4190/2021-10/2021-10-02/2021-10-02-76974.png,Apple,logo_circle_bg,1,Apple,84.62,1
+apwg_sample_4190/2021-10/2021-10-02/2021-10-02-76974.png,Apple,logo_add_secure_text,1,Apple,84.62,1
+apwg_sample_4190/2021-10/2021-10-02/2021-10-02-76974.png,Apple,logo_tile_2x2,1,Apple,84.62,1
+apwg_sample_4190/2021-10/2021-10-02/2021-10-02-76974.png,Apple,combo3_gray_rot_shrink,1,Apple,84.62,1
+apwg_sample_4190/2021-10/2021-10-02/2021-10-02-76974.png,Apple,combo3_hue_omit_shift,1,Apple,96.89,1
+apwg_sample_4190/2021-10/2021-10-02/2021-10-02-76974.png,Apple,combo3_elim_text_noise,1,Square,66.67,0
+apwg_sample_4190/2021-08/2021-08-19/2021-08-19-23097.png,Google,clean,1,Google,87.04,1
+apwg_sample_4190/2021-08/2021-08-19/2021-08-19-23097.png,Google,ov_cookie_banner,1,Google,85.19,1
+apwg_sample_4190/2021-08/2021-08-19/2021-08-19-23097.png,Google,ov_modal_popup,1,Google,72.22,1
+apwg_sample_4190/2021-08/2021-08-19/2021-08-19-23097.png,Google,ov_chrome_frame,1,Google,88.89,1
+apwg_sample_4190/2021-08/2021-08-19/2021-08-19-23097.png,Google,geo_page_shift,1,Google,85.19,1
+apwg_sample_4190/2021-08/2021-08-19/2021-08-19-23097.png,Google,geo_page_shift_big,1,Google,85.19,1
+apwg_sample_4190/2021-08/2021-08-19/2021-08-19-23097.png,Google,logo_opacity_45,1,Google,87.04,1
+apwg_sample_4190/2021-08/2021-08-19/2021-08-19-23097.png,Google,logo_stripes,1,Google,51.85,1
+apwg_sample_4190/2021-08/2021-08-19/2021-08-19-23097.png,Google,logo_circle_bg,1,Google,59.26,1
+apwg_sample_4190/2021-08/2021-08-19/2021-08-19-23097.png,Google,logo_add_secure_text,1,Google,77.78,1
+apwg_sample_4190/2021-08/2021-08-19/2021-08-19-23097.png,Google,logo_tile_2x2,1,Google,51.85,1
+apwg_sample_4190/2021-08/2021-08-19/2021-08-19-23097.png,Google,combo3_gray_rot_shrink,1,Google,74.07,1
+apwg_sample_4190/2021-08/2021-08-19/2021-08-19-23097.png,Google,combo3_hue_omit_shift,1,Google,61.11,1
+apwg_sample_4190/2021-08/2021-08-19/2021-08-19-23097.png,Google,combo3_elim_text_noise,1,anadolubank,42.86,0
+apwg_sample_4190/2022-11/2022-11-17/2022-11-17-18915.png,eBay,clean,1,eBay,69.23,1
+apwg_sample_4190/2022-11/2022-11-17/2022-11-17-18915.png,eBay,ov_cookie_banner,1,eBay,73.08,1
+apwg_sample_4190/2022-11/2022-11-17/2022-11-17-18915.png,eBay,ov_modal_popup,1,Apple,81.82,0
+apwg_sample_4190/2022-11/2022-11-17/2022-11-17-18915.png,eBay,ov_chrome_frame,1,eBay,65.38,1
+apwg_sample_4190/2022-11/2022-11-17/2022-11-17-18915.png,eBay,geo_page_shift,1,eBay,73.08,1
+apwg_sample_4190/2022-11/2022-11-17/2022-11-17-18915.png,eBay,geo_page_shift_big,1,eBay,73.08,1
+apwg_sample_4190/2022-11/2022-11-17/2022-11-17-18915.png,eBay,logo_opacity_45,1,eBay,73.08,1
+apwg_sample_4190/2022-11/2022-11-17/2022-11-17-18915.png,eBay,logo_stripes,1,itunes,57.58,0
+apwg_sample_4190/2022-11/2022-11-17/2022-11-17-18915.png,eBay,logo_circle_bg,1,Apple,72.22,0
+apwg_sample_4190/2022-11/2022-11-17/2022-11-17-18915.png,eBay,logo_add_secure_text,1,National Bank of Canada,75.0,0
+apwg_sample_4190/2022-11/2022-11-17/2022-11-17-18915.png,eBay,logo_tile_2x2,1,Standard Chartered Bank,41.96,0
+apwg_sample_4190/2022-11/2022-11-17/2022-11-17-18915.png,eBay,combo3_gray_rot_shrink,1,eBay,65.38,1
+apwg_sample_4190/2022-11/2022-11-17/2022-11-17-18915.png,eBay,combo3_hue_omit_shift,1,Uber,53.85,0
+apwg_sample_4190/2022-11/2022-11-17/2022-11-17-18915.png,eBay,combo3_elim_text_noise,1,Luno,100.0,0
+apwg_sample_4190/2022-08/2022-08-31/2022-08-31-456677.png,WhatsApp,clean,1,WhatsApp,87.64,1
+apwg_sample_4190/2022-08/2022-08-31/2022-08-31-456677.png,WhatsApp,ov_cookie_banner,1,WhatsApp,67.42,1
+apwg_sample_4190/2022-08/2022-08-31/2022-08-31-456677.png,WhatsApp,ov_modal_popup,1,TSB Bank Plc,75.14,0
+apwg_sample_4190/2022-08/2022-08-31/2022-08-31-456677.png,WhatsApp,ov_chrome_frame,1,WhatsApp,87.5,1
+apwg_sample_4190/2022-08/2022-08-31/2022-08-31-456677.png,WhatsApp,geo_page_shift,1,WhatsApp,80.11,1
+apwg_sample_4190/2022-08/2022-08-31/2022-08-31-456677.png,WhatsApp,geo_page_shift_big,1,eharmony,50.0,0
+apwg_sample_4190/2022-08/2022-08-31/2022-08-31-456677.png,WhatsApp,logo_opacity_45,1,WhatsApp,79.55,1
+apwg_sample_4190/2022-08/2022-08-31/2022-08-31-456677.png,WhatsApp,logo_stripes,1,WhatsApp,80.68,1
+apwg_sample_4190/2022-08/2022-08-31/2022-08-31-456677.png,WhatsApp,logo_circle_bg,1,eharmony,79.31,0
+apwg_sample_4190/2022-08/2022-08-31/2022-08-31-456677.png,WhatsApp,logo_add_secure_text,1,WhatsApp,80.11,1
+apwg_sample_4190/2022-08/2022-08-31/2022-08-31-456677.png,WhatsApp,logo_tile_2x2,1,WhatsApp,88.07,1
+apwg_sample_4190/2022-08/2022-08-31/2022-08-31-456677.png,WhatsApp,combo3_gray_rot_shrink,1,WhatsApp,85.8,1
+apwg_sample_4190/2022-08/2022-08-31/2022-08-31-456677.png,WhatsApp,combo3_hue_omit_shift,1,Vodafone,50.0,0
+apwg_sample_4190/2022-08/2022-08-31/2022-08-31-456677.png,WhatsApp,combo3_elim_text_noise,1,Vodafone,42.37,0
+apwg_sample_4190/2022-05/2022-05-16/2022-05-16-61368.png,BNP Paribas,clean,1,BNP Paribas,74.56,1
+apwg_sample_4190/2022-05/2022-05-16/2022-05-16-61368.png,BNP Paribas,ov_cookie_banner,1,BNP Paribas,73.68,1
+apwg_sample_4190/2022-05/2022-05-16/2022-05-16-61368.png,BNP Paribas,ov_modal_popup,1,BNP Paribas,72.64,1
+apwg_sample_4190/2022-05/2022-05-16/2022-05-16-61368.png,BNP Paribas,ov_chrome_frame,1,BNP Paribas,76.32,1
+apwg_sample_4190/2022-05/2022-05-16/2022-05-16-61368.png,BNP Paribas,geo_page_shift,1,BNP Paribas,75.47,1
+apwg_sample_4190/2022-05/2022-05-16/2022-05-16-61368.png,BNP Paribas,geo_page_shift_big,1,BNP Paribas,76.32,1
+apwg_sample_4190/2022-05/2022-05-16/2022-05-16-61368.png,BNP Paribas,logo_opacity_45,1,BNP Paribas,70.18,1
+apwg_sample_4190/2022-05/2022-05-16/2022-05-16-61368.png,BNP Paribas,logo_stripes,0,,0,0
+apwg_sample_4190/2022-05/2022-05-16/2022-05-16-61368.png,BNP Paribas,logo_circle_bg,0,,0,0
+apwg_sample_4190/2022-05/2022-05-16/2022-05-16-61368.png,BNP Paribas,logo_add_secure_text,1,BNP Paribas,70.18,1
+apwg_sample_4190/2022-05/2022-05-16/2022-05-16-61368.png,BNP Paribas,logo_tile_2x2,0,,0,0
+apwg_sample_4190/2022-05/2022-05-16/2022-05-16-61368.png,BNP Paribas,combo3_gray_rot_shrink,1,BNP Paribas,67.92,1
+apwg_sample_4190/2022-05/2022-05-16/2022-05-16-61368.png,BNP Paribas,combo3_hue_omit_shift,0,,0,0
+apwg_sample_4190/2022-05/2022-05-16/2022-05-16-61368.png,BNP Paribas,combo3_elim_text_noise,1,BNP Paribas,41.32,1
+apwg_sample_4190/2022-04/2022-04-13/2022-04-13-553224.png,Adobe,clean,1,Adobe,65.15,1
+apwg_sample_4190/2022-04/2022-04-13/2022-04-13-553224.png,Adobe,ov_cookie_banner,1,Citrix ShareFile,75.0,0
+apwg_sample_4190/2022-04/2022-04-13/2022-04-13-553224.png,Adobe,ov_modal_popup,1,Luno,78.95,0
+apwg_sample_4190/2022-04/2022-04-13/2022-04-13-553224.png,Adobe,ov_chrome_frame,1,Adobe,65.15,1
+apwg_sample_4190/2022-04/2022-04-13/2022-04-13-553224.png,Adobe,geo_page_shift,1,Adobe,68.18,1
+apwg_sample_4190/2022-04/2022-04-13/2022-04-13-553224.png,Adobe,geo_page_shift_big,1,Adobe,66.67,1
+apwg_sample_4190/2022-04/2022-04-13/2022-04-13-553224.png,Adobe,logo_opacity_45,1,National Bank of Canada,100.0,0
+apwg_sample_4190/2022-04/2022-04-13/2022-04-13-553224.png,Adobe,logo_stripes,1,National Bank of Canada,75.0,0
+apwg_sample_4190/2022-04/2022-04-13/2022-04-13-553224.png,Adobe,logo_circle_bg,1,Luno,100.0,0
+apwg_sample_4190/2022-04/2022-04-13/2022-04-13-553224.png,Adobe,logo_add_secure_text,1,National Bank of Canada,75.0,0
+apwg_sample_4190/2022-04/2022-04-13/2022-04-13-553224.png,Adobe,logo_tile_2x2,1,Office365,100.0,0
+apwg_sample_4190/2022-04/2022-04-13/2022-04-13-553224.png,Adobe,combo3_gray_rot_shrink,1,Bankia,62.96,0
+apwg_sample_4190/2022-04/2022-04-13/2022-04-13-553224.png,Adobe,combo3_hue_omit_shift,1,Commonwealth Bank of Australia,70.0,0
+apwg_sample_4190/2022-04/2022-04-13/2022-04-13-553224.png,Adobe,combo3_elim_text_noise,1,Luno,100.0,0
+apwg_sample_4190/2023-01/2023-01-12/2023-01-12-173484.png,Navy Federal Credit Union,clean,1,Navy Federal Credit Union,73.82,1
+apwg_sample_4190/2023-01/2023-01-12/2023-01-12-173484.png,Navy Federal Credit Union,ov_cookie_banner,1,Luno,100.0,0
+apwg_sample_4190/2023-01/2023-01-12/2023-01-12-173484.png,Navy Federal Credit Union,ov_modal_popup,1,typeform,90.0,0
+apwg_sample_4190/2023-01/2023-01-12/2023-01-12-173484.png,Navy Federal Credit Union,ov_chrome_frame,1,Navy Federal Credit Union,72.53,1
+apwg_sample_4190/2023-01/2023-01-12/2023-01-12-173484.png,Navy Federal Credit Union,geo_page_shift,1,Luno,100.0,0
+apwg_sample_4190/2023-01/2023-01-12/2023-01-12-173484.png,Navy Federal Credit Union,geo_page_shift_big,1,Luno,100.0,0
+apwg_sample_4190/2023-01/2023-01-12/2023-01-12-173484.png,Navy Federal Credit Union,logo_opacity_45,1,Square,75.0,0
+apwg_sample_4190/2023-01/2023-01-12/2023-01-12-173484.png,Navy Federal Credit Union,logo_stripes,1,typeform,70.0,0
+apwg_sample_4190/2023-01/2023-01-12/2023-01-12-173484.png,Navy Federal Credit Union,logo_circle_bg,1,typeform,70.0,0
+apwg_sample_4190/2023-01/2023-01-12/2023-01-12-173484.png,Navy Federal Credit Union,logo_add_secure_text,1,typeform,70.0,0
+apwg_sample_4190/2023-01/2023-01-12/2023-01-12-173484.png,Navy Federal Credit Union,logo_tile_2x2,1,typeform,70.0,0
+apwg_sample_4190/2023-01/2023-01-12/2023-01-12-173484.png,Navy Federal Credit Union,combo3_gray_rot_shrink,1,typeform,70.0,0
+apwg_sample_4190/2023-01/2023-01-12/2023-01-12-173484.png,Navy Federal Credit Union,combo3_hue_omit_shift,1,Luno,100.0,0
+apwg_sample_4190/2023-01/2023-01-12/2023-01-12-173484.png,Navy Federal Credit Union,combo3_elim_text_noise,1,Square,91.67,0
+apwg_sample_4190/2023-04/2023-04-28/2023-04-28-12870.png,Outlook,clean,1,Outlook,83.08,1
+apwg_sample_4190/2023-04/2023-04-28/2023-04-28-12870.png,Outlook,ov_cookie_banner,1,Outlook,82.31,1
+apwg_sample_4190/2023-04/2023-04-28/2023-04-28-12870.png,Outlook,ov_modal_popup,1,Outlook,83.08,1
+apwg_sample_4190/2023-04/2023-04-28/2023-04-28-12870.png,Outlook,ov_chrome_frame,1,Outlook,83.85,1
+apwg_sample_4190/2023-04/2023-04-28/2023-04-28-12870.png,Outlook,geo_page_shift,1,Outlook,63.85,1
+apwg_sample_4190/2023-04/2023-04-28/2023-04-28-12870.png,Outlook,geo_page_shift_big,1,Outlook,68.46,1
+apwg_sample_4190/2023-04/2023-04-28/2023-04-28-12870.png,Outlook,logo_opacity_45,1,Outlook,70.0,1
+apwg_sample_4190/2023-04/2023-04-28/2023-04-28-12870.png,Outlook,logo_stripes,1,Outlook,70.77,1
+apwg_sample_4190/2023-04/2023-04-28/2023-04-28-12870.png,Outlook,logo_circle_bg,1,Outlook,83.08,1
+apwg_sample_4190/2023-04/2023-04-28/2023-04-28-12870.png,Outlook,logo_add_secure_text,1,Outlook,76.15,1
+apwg_sample_4190/2023-04/2023-04-28/2023-04-28-12870.png,Outlook,logo_tile_2x2,1,Outlook,89.23,1
+apwg_sample_4190/2023-04/2023-04-28/2023-04-28-12870.png,Outlook,combo3_gray_rot_shrink,1,Outlook,83.85,1
+apwg_sample_4190/2023-04/2023-04-28/2023-04-28-12870.png,Outlook,combo3_hue_omit_shift,1,Outlook,70.77,1
+apwg_sample_4190/2023-04/2023-04-28/2023-04-28-12870.png,Outlook,combo3_elim_text_noise,1,Outlook,70.0,1
+apwg_sample_4190/2021-12/2021-12-22/2021-12-22-32851.png,Swiss Post,clean,1,Swiss Post,63.52,1
+apwg_sample_4190/2021-12/2021-12-22/2021-12-22-32851.png,Swiss Post,ov_cookie_banner,1,Mobile.de,66.67,0
+apwg_sample_4190/2021-12/2021-12-22/2021-12-22-32851.png,Swiss Post,ov_modal_popup,1,M & T Bank Coporation,70.5,0
+apwg_sample_4190/2021-12/2021-12-22/2021-12-22-32851.png,Swiss Post,ov_chrome_frame,1,Swiss Post,62.62,1
+apwg_sample_4190/2021-12/2021-12-22/2021-12-22-32851.png,Swiss Post,geo_page_shift,1,Swiss Post,62.26,1
+apwg_sample_4190/2021-12/2021-12-22/2021-12-22-32851.png,Swiss Post,geo_page_shift_big,1,Swiss Post,62.89,1
+apwg_sample_4190/2021-12/2021-12-22/2021-12-22-32851.png,Swiss Post,logo_opacity_45,1,Swiss Post,64.78,1
+apwg_sample_4190/2021-12/2021-12-22/2021-12-22-32851.png,Swiss Post,logo_stripes,1,Deutsche Telekom,66.67,0
+apwg_sample_4190/2021-12/2021-12-22/2021-12-22-32851.png,Swiss Post,logo_circle_bg,1,Deutsche Telekom,46.15,0
+apwg_sample_4190/2021-12/2021-12-22/2021-12-22-32851.png,Swiss Post,logo_add_secure_text,1,Swiss Post,64.49,1
+apwg_sample_4190/2021-12/2021-12-22/2021-12-22-32851.png,Swiss Post,logo_tile_2x2,1,Deutsche Telekom,44.44,0
+apwg_sample_4190/2021-12/2021-12-22/2021-12-22-32851.png,Swiss Post,combo3_gray_rot_shrink,1,Swiss Post,75.7,1
+apwg_sample_4190/2021-12/2021-12-22/2021-12-22-32851.png,Swiss Post,combo3_hue_omit_shift,1,Deutsche Telekom,53.85,0
+apwg_sample_4190/2021-12/2021-12-22/2021-12-22-32851.png,Swiss Post,combo3_elim_text_noise,1,Deutsche Telekom,60.76,0
+apwg_sample_4190/2023-06/2023-06-20/2023-06-20-161594.png,Huntington Bank,clean,1,Huntington Bank,71.52,1
+apwg_sample_4190/2023-06/2023-06-20/2023-06-20-161594.png,Huntington Bank,ov_cookie_banner,1,Huntington Bank,73.42,1
+apwg_sample_4190/2023-06/2023-06-20/2023-06-20-161594.png,Huntington Bank,ov_modal_popup,1,eharmony,80.0,0
+apwg_sample_4190/2023-06/2023-06-20/2023-06-20-161594.png,Huntington Bank,ov_chrome_frame,1,Huntington Bank,69.62,1
+apwg_sample_4190/2023-06/2023-06-20/2023-06-20-161594.png,Huntington Bank,geo_page_shift,1,Huntington Bank,70.89,1
+apwg_sample_4190/2023-06/2023-06-20/2023-06-20-161594.png,Huntington Bank,geo_page_shift_big,1,Huntington Bank,70.25,1
+apwg_sample_4190/2023-06/2023-06-20/2023-06-20-161594.png,Huntington Bank,logo_opacity_45,1,Luno,66.67,0
+apwg_sample_4190/2023-06/2023-06-20/2023-06-20-161594.png,Huntington Bank,logo_stripes,1,Luno,66.67,0
+apwg_sample_4190/2023-06/2023-06-20/2023-06-20-161594.png,Huntington Bank,logo_circle_bg,1,Luno,66.67,0
+apwg_sample_4190/2023-06/2023-06-20/2023-06-20-161594.png,Huntington Bank,logo_add_secure_text,1,Huntington Bank,70.89,1
+apwg_sample_4190/2023-06/2023-06-20/2023-06-20-161594.png,Huntington Bank,logo_tile_2x2,1,typeform,61.76,0
+apwg_sample_4190/2023-06/2023-06-20/2023-06-20-161594.png,Huntington Bank,combo3_gray_rot_shrink,1,Luno,100.0,0
+apwg_sample_4190/2023-06/2023-06-20/2023-06-20-161594.png,Huntington Bank,combo3_hue_omit_shift,1,typeform,63.24,0
+apwg_sample_4190/2023-06/2023-06-20/2023-06-20-161594.png,Huntington Bank,combo3_elim_text_noise,1,Mastercard International,60.36,0
+apwg_sample_4190/2023-06/2023-06-27/2023-06-27-48786.png,National Bank of Canada,clean,1,National Bank of Canada,75.0,1
+apwg_sample_4190/2023-06/2023-06-27/2023-06-27-48786.png,National Bank of Canada,ov_cookie_banner,1,Facebook,79.31,0
+apwg_sample_4190/2023-06/2023-06-27/2023-06-27-48786.png,National Bank of Canada,ov_modal_popup,1,National Bank of Canada,100.0,1
+apwg_sample_4190/2023-06/2023-06-27/2023-06-27-48786.png,National Bank of Canada,ov_chrome_frame,1,National Bank of Canada,75.0,1
+apwg_sample_4190/2023-06/2023-06-27/2023-06-27-48786.png,National Bank of Canada,geo_page_shift,1,National Bank of Canada,75.0,1
+apwg_sample_4190/2023-06/2023-06-27/2023-06-27-48786.png,National Bank of Canada,geo_page_shift_big,1,National Bank of Canada,75.0,1
+apwg_sample_4190/2023-06/2023-06-27/2023-06-27-48786.png,National Bank of Canada,logo_opacity_45,1,National Bank of Canada,75.0,1
+apwg_sample_4190/2023-06/2023-06-27/2023-06-27-48786.png,National Bank of Canada,logo_stripes,1,Bethpage Federal Credit Union,40.68,0
+apwg_sample_4190/2023-06/2023-06-27/2023-06-27-48786.png,National Bank of Canada,logo_circle_bg,1,Microsoft OneDrive,46.15,0
+apwg_sample_4190/2023-06/2023-06-27/2023-06-27-48786.png,National Bank of Canada,logo_add_secure_text,1,Facebook,55.56,0
+apwg_sample_4190/2023-06/2023-06-27/2023-06-27-48786.png,National Bank of Canada,logo_tile_2x2,0,,0,0
+apwg_sample_4190/2023-06/2023-06-27/2023-06-27-48786.png,National Bank of Canada,combo3_gray_rot_shrink,1,Microsoft OneDrive,69.23,0
+apwg_sample_4190/2023-06/2023-06-27/2023-06-27-48786.png,National Bank of Canada,combo3_hue_omit_shift,1,Facebook,51.85,0
+apwg_sample_4190/2023-06/2023-06-27/2023-06-27-48786.png,National Bank of Canada,combo3_elim_text_noise,1,Microsoft OneDrive,64.55,0
+apwg_sample_4190/2022-02/2022-02-02/2022-02-02-1071.png,Banca Sella,clean,1,Banca Sella,49.57,1
+apwg_sample_4190/2022-02/2022-02-02/2022-02-02-1071.png,Banca Sella,ov_cookie_banner,1,Banca Sella,50.43,1
+apwg_sample_4190/2022-02/2022-02-02/2022-02-02-1071.png,Banca Sella,ov_modal_popup,1,Banca Sella,49.07,1
+apwg_sample_4190/2022-02/2022-02-02/2022-02-02-1071.png,Banca Sella,ov_chrome_frame,1,Banca Sella,50.43,1
+apwg_sample_4190/2022-02/2022-02-02/2022-02-02-1071.png,Banca Sella,geo_page_shift,1,Banca Sella,50.43,1
+apwg_sample_4190/2022-02/2022-02-02/2022-02-02-1071.png,Banca Sella,geo_page_shift_big,1,Banca Sella,47.01,1
+apwg_sample_4190/2022-02/2022-02-02/2022-02-02-1071.png,Banca Sella,logo_opacity_45,1,Banca Sella,49.07,1
+apwg_sample_4190/2022-02/2022-02-02/2022-02-02-1071.png,Banca Sella,logo_stripes,0,,0,0
+apwg_sample_4190/2022-02/2022-02-02/2022-02-02-1071.png,Banca Sella,logo_circle_bg,0,,0,0
+apwg_sample_4190/2022-02/2022-02-02/2022-02-02-1071.png,Banca Sella,logo_add_secure_text,1,Banca Sella,46.02,1
+apwg_sample_4190/2022-02/2022-02-02/2022-02-02-1071.png,Banca Sella,logo_tile_2x2,0,,0,0
+apwg_sample_4190/2022-02/2022-02-02/2022-02-02-1071.png,Banca Sella,combo3_gray_rot_shrink,1,Banca Sella,40.17,1
+apwg_sample_4190/2022-02/2022-02-02/2022-02-02-1071.png,Banca Sella,combo3_hue_omit_shift,0,,0,0
+apwg_sample_4190/2022-02/2022-02-02/2022-02-02-1071.png,Banca Sella,combo3_elim_text_noise,0,,0,0
+apwg_sample_4190/2022-01/2022-01-11/2022-01-11-29838.png,Meridian Credit Union,clean,1,Meridian Credit Union,79.31,1
+apwg_sample_4190/2022-01/2022-01-11/2022-01-11-29838.png,Meridian Credit Union,ov_cookie_banner,1,Microsoft OneDrive,89.09,0
+apwg_sample_4190/2022-01/2022-01-11/2022-01-11-29838.png,Meridian Credit Union,ov_modal_popup,1,Meridian Credit Union,74.14,1
+apwg_sample_4190/2022-01/2022-01-11/2022-01-11-29838.png,Meridian Credit Union,ov_chrome_frame,1,Meridian Credit Union,79.31,1
+apwg_sample_4190/2022-01/2022-01-11/2022-01-11-29838.png,Meridian Credit Union,geo_page_shift,1,Meridian Credit Union,77.59,1
+apwg_sample_4190/2022-01/2022-01-11/2022-01-11-29838.png,Meridian Credit Union,geo_page_shift_big,1,Meridian Credit Union,75.0,1
+apwg_sample_4190/2022-01/2022-01-11/2022-01-11-29838.png,Meridian Credit Union,logo_opacity_45,1,Meridian Credit Union,81.9,1
+apwg_sample_4190/2022-01/2022-01-11/2022-01-11-29838.png,Meridian Credit Union,logo_stripes,1,Microsoft OneDrive,63.64,0
+apwg_sample_4190/2022-01/2022-01-11/2022-01-11-29838.png,Meridian Credit Union,logo_circle_bg,1,Microsoft OneDrive,64.55,0
+apwg_sample_4190/2022-01/2022-01-11/2022-01-11-29838.png,Meridian Credit Union,logo_add_secure_text,1,Meridian Credit Union,77.59,1
+apwg_sample_4190/2022-01/2022-01-11/2022-01-11-29838.png,Meridian Credit Union,logo_tile_2x2,1,Microsoft OneDrive,63.64,0
+apwg_sample_4190/2022-01/2022-01-11/2022-01-11-29838.png,Meridian Credit Union,combo3_gray_rot_shrink,1,Meridian Credit Union,75.86,1
+apwg_sample_4190/2022-01/2022-01-11/2022-01-11-29838.png,Meridian Credit Union,combo3_hue_omit_shift,1,Microsoft OneDrive,61.82,0
+apwg_sample_4190/2022-01/2022-01-11/2022-01-11-29838.png,Meridian Credit Union,combo3_elim_text_noise,1,Bank of Montreal,56.67,0
+apwg_sample_4190/2023-02/2023-02-25/2023-02-25-7497.png,AT&T,clean,1,AT&T,81.58,1
+apwg_sample_4190/2023-02/2023-02-25/2023-02-25-7497.png,AT&T,ov_cookie_banner,1,AT&T,80.26,1
+apwg_sample_4190/2023-02/2023-02-25/2023-02-25-7497.png,AT&T,ov_modal_popup,1,typeform,100.0,0
+apwg_sample_4190/2023-02/2023-02-25/2023-02-25-7497.png,AT&T,ov_chrome_frame,1,AT&T,72.37,1
+apwg_sample_4190/2023-02/2023-02-25/2023-02-25-7497.png,AT&T,geo_page_shift,1,AT&T,80.26,1
+apwg_sample_4190/2023-02/2023-02-25/2023-02-25-7497.png,AT&T,geo_page_shift_big,1,AT&T,77.63,1
+apwg_sample_4190/2023-02/2023-02-25/2023-02-25-7497.png,AT&T,logo_opacity_45,1,AT&T,77.63,1
+apwg_sample_4190/2023-02/2023-02-25/2023-02-25-7497.png,AT&T,logo_stripes,1,typeform,85.71,0
+apwg_sample_4190/2023-02/2023-02-25/2023-02-25-7497.png,AT&T,logo_circle_bg,1,typeform,85.71,0
+apwg_sample_4190/2023-02/2023-02-25/2023-02-25-7497.png,AT&T,logo_add_secure_text,1,Commonwealth Bank of Australia,90.0,0
+apwg_sample_4190/2023-02/2023-02-25/2023-02-25-7497.png,AT&T,logo_tile_2x2,1,typeform,85.71,0
+apwg_sample_4190/2023-02/2023-02-25/2023-02-25-7497.png,AT&T,combo3_gray_rot_shrink,1,typeform,85.71,0
+apwg_sample_4190/2023-02/2023-02-25/2023-02-25-7497.png,AT&T,combo3_hue_omit_shift,1,Commonwealth Bank of Australia,60.0,0
+apwg_sample_4190/2023-02/2023-02-25/2023-02-25-7497.png,AT&T,combo3_elim_text_noise,1,National Bank of Canada,100.0,0
