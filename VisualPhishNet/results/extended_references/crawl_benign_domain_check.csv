@@ -1,0 +1,111 @@
+scr_path,phish,min_distances,only_name,Closest,own_domain,phish_before_check
+AlaskaUSAFederalCreditUnion/login.png,0,1.1729,../../data/targetlist/merge277_new/IRS/T76_33.png,Targetlist: ../../data/targetlist/merge277_new/IRS/T76_33.png,False,0
+BNP/login.png,0,1.3483,../../data/targetlist/merge277_new/ms_bing/T151_4.png,Targetlist: ../../data/targetlist/merge277_new/ms_bing/T151_4.png,False,0
+BancodoBrasil/login.png,0,1.4737,../../data/targetlist/merge277_new/SMBC/T_20160329105147_76.png,Targetlist: ../../data/targetlist/merge277_new/SMBC/T_20160329105147_76.png,False,0
+CenturyLink/login.png,1,0.9158,../../data/targetlist/merge277_new/typeform/T137_6.png,Targetlist: ../../data/targetlist/merge277_new/typeform/T137_6.png,False,1
+ChronopostInternational/login.png,0,1.2933,../../data/targetlist/merge277_new/Apple/T93_0.png,Targetlist: ../../data/targetlist/merge277_new/Apple/T93_0.png,False,0
+CommonwealthBankofAustralia/login.png,0,1.2498,../../data/targetlist/merge277_new/Commonwealth Bank of Australia/T44_48.png,Targetlist: ../../data/targetlist/merge277_new/Commonwealth Bank of Australia/T44_48.png,True,0
+CreditAgricole/login.png,0,0.9086,../../data/targetlist/merge277_new/Credit Agricole S.A/T_20240107001738_20.png,Targetlist: ../../data/targetlist/merge277_new/Credit Agricole S.A/T_20240107001738_20.png,True,1
+CreditSuisse/login.png,0,1.0267,../../data/targetlist/merge277_new/otrs/T105_49.png,Targetlist: ../../data/targetlist/merge277_new/otrs/T105_49.png,False,0
+FirstNationalBank/login.png,0,1.2877,../../data/targetlist/merge277_new/otrs/T105_49.png,Targetlist: ../../data/targetlist/merge277_new/otrs/T105_49.png,False,0
+GlobalSources/login.png,0,1.3831,../../data/targetlist/merge277_new/iiNet Limited/T_2.png,Targetlist: ../../data/targetlist/merge277_new/iiNet Limited/T_2.png,False,0
+ING/login.png,0,1.0748,../../data/targetlist/merge277_new/ING/T_1.png,Targetlist: ../../data/targetlist/merge277_new/ING/T_1.png,True,0
+InternationalCardServices/login.png,0,1.0982,../../data/targetlist/merge277_new/Stripe/T124_1.png,Targetlist: ../../data/targetlist/merge277_new/Stripe/T124_1.png,False,0
+LaBanquePostale/login.png,0,1.3446,../../data/targetlist/merge277_new/Bank of New Zealand/T29_14.png,Targetlist: ../../data/targetlist/merge277_new/Bank of New Zealand/T29_14.png,False,0
+NationalBankofCanada/login.png,1,0.974,../../data/targetlist/merge277_new/Wells Fargo & Company/T_20240112012231_97.png,Targetlist: ../../data/targetlist/merge277_new/Wells Fargo & Company/T_20240112012231_97.png,False,1
+NavyFederalCreditUnion/login.png,0,1.2982,../../data/targetlist/merge277_new/ameli_fr/T8_31.png,Targetlist: ../../data/targetlist/merge277_new/ameli_fr/T8_31.png,False,0
+SMBC/login.png,0,1.2994,../../data/targetlist/merge277_new/SunTrust Bank/T127_31.png,Targetlist: ../../data/targetlist/merge277_new/SunTrust Bank/T127_31.png,False,0
+SocieteGenerale/login.png,0,1.4044,../../data/targetlist/merge277_new/Aruba S.p.A/T14_41.png,Targetlist: ../../data/targetlist/merge277_new/Aruba S.p.A/T14_41.png,False,0
+SunTrustBank/login.png,0,1.1546,../../data/targetlist/merge277_new/latam/T81_83.png,Targetlist: ../../data/targetlist/merge277_new/latam/T81_83.png,False,0
+TalkTalk/login.png,0,1.105,../../data/targetlist/merge277_new/TalkTalk Communications/T_20240112123217_60.png,Targetlist: ../../data/targetlist/merge277_new/TalkTalk Communications/T_20240112123217_60.png,True,0
+UniCredit/login.png,0,1.3483,../../data/targetlist/merge277_new/ms_bing/T151_4.png,Targetlist: ../../data/targetlist/merge277_new/ms_bing/T151_4.png,False,0
+WellsFargoBank/login.png,0,0.7267,../../data/targetlist/merge277_new/Wells Fargo & Company/T_20240112012231_97.png,Targetlist: ../../data/targetlist/merge277_new/Wells Fargo & Company/T_20240112012231_97.png,True,1
+absabank/login.png,1,0.9106,../../data/targetlist/merge277_new/DHL/T50_1.png,Targetlist: ../../data/targetlist/merge277_new/DHL/T50_1.png,False,1
+adobe/login.png,0,1.2206,../../data/targetlist/merge277_new/Google/T65_23.png,Targetlist: ../../data/targetlist/merge277_new/Google/T65_23.png,False,0
+alibaba/login.png,0,1.7599,../../data/targetlist/merge277_new/SunTrust Bank/T127_14.png,Targetlist: ../../data/targetlist/merge277_new/SunTrust Bank/T127_14.png,False,0
+amazon/login.png,0,1.194,../../data/targetlist/merge277_new/Rakuten/T_20170715053106_64.png,Targetlist: ../../data/targetlist/merge277_new/Rakuten/T_20170715053106_64.png,False,0
+ameli/login.png,0,1.1224,../../data/targetlist/merge277_new/Absa Group/T0_61.png,Targetlist: ../../data/targetlist/merge277_new/Absa Group/T0_61.png,False,0
+amex/login.png,0,1.0433,../../data/targetlist/merge277_new/ameli_fr/T8_32.png,Targetlist: ../../data/targetlist/merge277_new/ameli_fr/T8_32.png,False,0
+aol/login.png,0,1.4719,../../data/targetlist/merge277_new/banco_de_occidente/T18_25.png,Targetlist: ../../data/targetlist/merge277_new/banco_de_occidente/T18_25.png,False,0
+apple/login.png,0,1.2309,../../data/targetlist/merge277_new/AT&T/T15_105.png,Targetlist: ../../data/targetlist/merge277_new/AT&T/T15_105.png,False,0
+aruba/login.png,0,1.1165,../../data/targetlist/merge277_new/Aruba S.p.A/T_20180504112742_7.png,Targetlist: ../../data/targetlist/merge277_new/Aruba S.p.A/T_20180504112742_7.png,True,0
+asb/login.png,0,0.0648,../../data/targetlist/merge277_new/ASB Bank Limited/T_20240104062404_9.png,Targetlist: ../../data/targetlist/merge277_new/ASB Bank Limited/T_20240104062404_9.png,True,1
+atb/login.png,0,1.2759,../../data/targetlist/merge277_new/lcl/T83_98.png,Targetlist: ../../data/targetlist/merge277_new/lcl/T83_98.png,False,0
+att/login.png,1,0.6924,../../data/targetlist/merge277_new/Adobe/T2_68.png,Targetlist: ../../data/targetlist/merge277_new/Adobe/T2_68.png,False,1
+bancoestado/login.png,0,1.1642,../../data/targetlist/merge277_new/zoominfo/T155_22.png,Targetlist: ../../data/targetlist/merge277_new/zoominfo/T155_22.png,False,0
+bankofamerica/login.png,0,0.9286,../../data/targetlist/merge277_new/Bank of America/T30_23.png,Targetlist: ../../data/targetlist/merge277_new/Bank of America/T30_23.png,True,1
+barclays/login.png,1,0.9629,"../../data/targetlist/merge277_new/Twitter, Inc/T136_55.png","Targetlist: ../../data/targetlist/merge277_new/Twitter, Inc/T136_55.png",False,1
+bing/login.png,0,1.1772,../../data/targetlist/merge277_new/Dropbox/T53_44.png,Targetlist: ../../data/targetlist/merge277_new/Dropbox/T53_44.png,False,0
+bmo/login.png,0,1.0324,../../data/targetlist/merge277_new/bcp/T24_2.png,Targetlist: ../../data/targetlist/merge277_new/bcp/T24_2.png,False,0
+bt/login.png,0,1.1342,../../data/targetlist/merge277_new/Yahoo!/T144_32.png,Targetlist: ../../data/targetlist/merge277_new/Yahoo!/T144_32.png,False,0
+caixabank/login.png,0,1.2025,../../data/targetlist/merge277_new/Facebook/T59_50.PNG,Targetlist: ../../data/targetlist/merge277_new/Facebook/T59_50.PNG,False,0
+capitalone/login.png,0,1.3167,../../data/targetlist/merge277_new/Microsoft OneDrive/T90_125.png,Targetlist: ../../data/targetlist/merge277_new/Microsoft OneDrive/T90_125.png,False,0
+chase/login.png,0,0.9068,../../data/targetlist/merge277_new/Chase Personal Banking/T39_13.png,Targetlist: ../../data/targetlist/merge277_new/Chase Personal Banking/T39_13.png,True,1
+cibc/login.png,0,1.1498,../../data/targetlist/merge277_new/mdpd/T88_45.png,Targetlist: ../../data/targetlist/merge277_new/mdpd/T88_45.png,False,0
+comcast/login.png,1,0.787,../../data/targetlist/merge277_new/Microsoft OneDrive/T149_2.PNG,Targetlist: ../../data/targetlist/merge277_new/Microsoft OneDrive/T149_2.PNG,False,1
+cox/login.png,0,1.4561,../../data/targetlist/merge277_new/Cox Communications/T45_21.png,Targetlist: ../../data/targetlist/merge277_new/Cox Communications/T45_21.png,True,0
+desjardins/login.png,0,1.1067,../../data/targetlist/merge277_new/NedBank Limited/T97_33.png,Targetlist: ../../data/targetlist/merge277_new/NedBank Limited/T97_33.png,False,0
+deutsche/login.png,0,1.2466,../../data/targetlist/merge277_new/db/T49_50.png,Targetlist: ../../data/targetlist/merge277_new/db/T49_50.png,True,0
+dhl/login.png,0,1.1104,../../data/targetlist/merge277_new/mbank/T87_5.png,Targetlist: ../../data/targetlist/merge277_new/mbank/T87_5.png,False,0
+dkb/login.png,1,0.9341,../../data/targetlist/merge277_new/American Express/T9_20.png,Targetlist: ../../data/targetlist/merge277_new/American Express/T9_20.png,False,1
+docusign/login.png,0,1.1011,../../data/targetlist/merge277_new/DocuSign/T_20240101233600_25.png,Targetlist: ../../data/targetlist/merge277_new/DocuSign/T_20240101233600_25.png,True,0
+dropbox/login.png,0,1.1158,../../data/targetlist/merge277_new/Dropbox/T_20240117002009_26.png,Targetlist: ../../data/targetlist/merge277_new/Dropbox/T_20240117002009_26.png,True,0
+ebay/login.png,0,1.0142,../../data/targetlist/merge277_new/eBay/T54_47.png,Targetlist: ../../data/targetlist/merge277_new/eBay/T54_47.png,True,0
+etisalat/login.png,0,1.139,../../data/targetlist/merge277_new/Absa Group/T0_50.png,Targetlist: ../../data/targetlist/merge277_new/Absa Group/T0_50.png,False,0
+facebook/login.png,0,1.3057,../../data/targetlist/merge277_new/momentum_office_design/T91_35.png,Targetlist: ../../data/targetlist/merge277_new/momentum_office_design/T91_35.png,False,0
+fifththirdbank/login.png,0,1.7929,../../data/targetlist/merge277_new/Telstra Corporation Limited/T_2.png,Targetlist: ../../data/targetlist/merge277_new/Telstra Corporation Limited/T_2.png,False,0
+godaddy/login.png,1,0.6788,../../data/targetlist/merge277_new/typeform/T137_29.png,Targetlist: ../../data/targetlist/merge277_new/typeform/T137_29.png,False,1
+google/login.png,0,0.3243,../../data/targetlist/merge277_new/Google/T65_23.png,Targetlist: ../../data/targetlist/merge277_new/Google/T65_23.png,True,1
+govUK/login.png,0,1.5916,../../data/targetlist/merge277_new/Adobe/T2_40.png,Targetlist: ../../data/targetlist/merge277_new/Adobe/T2_40.png,False,0
+halifax/login.png,0,1.4076,../../data/targetlist/merge277_new/1&1 Ionos/T102_10.png,Targetlist: ../../data/targetlist/merge277_new/1&1 Ionos/T102_10.png,False,0
+hsbc/login.png,0,1.1119,../../data/targetlist/merge277_new/Mastercard International/T_1.png,Targetlist: ../../data/targetlist/merge277_new/Mastercard International/T_1.png,False,0
+huntington/login.png,0,1.0411,../../data/targetlist/merge277_new/GoDaddy/T64_33.png,Targetlist: ../../data/targetlist/merge277_new/GoDaddy/T64_33.png,False,0
+instagram/login.png,0,1.1363,../../data/targetlist/merge277_new/Google/T65_33.png,Targetlist: ../../data/targetlist/merge277_new/Google/T65_33.png,False,0
+ionos/login.png,0,1.4084,../../data/targetlist/merge277_new/RBC Royal Bank/T111_61.png,Targetlist: ../../data/targetlist/merge277_new/RBC Royal Bank/T111_61.png,False,0
+irs/login.png,0,1.2771,../../data/targetlist/merge277_new/Standard Chartered Bank/T121_11.png,Targetlist: ../../data/targetlist/merge277_new/Standard Chartered Bank/T121_11.png,False,0
+itau/login.png,0,1.2362,../../data/targetlist/merge277_new/Itau Unibanco S.A/T_20240104165639_39.png,Targetlist: ../../data/targetlist/merge277_new/Itau Unibanco S.A/T_20240104165639_39.png,True,0
+lcl/login.png,0,0.8126,../../data/targetlist/merge277_new/lcl/T83_26.png,Targetlist: ../../data/targetlist/merge277_new/lcl/T83_26.png,True,1
+linkedin/login.png,0,1.0409,../../data/targetlist/merge277_new/Google/T65_24.png,Targetlist: ../../data/targetlist/merge277_new/Google/T65_24.png,False,0
+lloydsbank/login.png,0,1.1313,../../data/targetlist/merge277_new/Lloyds TSB Group/T_20240113223300_43.png,Targetlist: ../../data/targetlist/merge277_new/Lloyds TSB Group/T_20240113223300_43.png,True,0
+magalu/login.png,0,1.8802,../../data/targetlist/merge277_new/Bank of Montreal/T_20180120082809_13.png,Targetlist: ../../data/targetlist/merge277_new/Bank of Montreal/T_20180120082809_13.png,False,0
+meridiancredit/login.png,0,1.3574,../../data/targetlist/merge277_new/Microsoft OneDrive/T150_4.PNG,Targetlist: ../../data/targetlist/merge277_new/Microsoft OneDrive/T150_4.PNG,False,0
+mtb/login.png,1,0.8979,../../data/targetlist/merge277_new/NedBank Limited/T97_26.png,Targetlist: ../../data/targetlist/merge277_new/NedBank Limited/T97_26.png,False,1
+nab/login.png,0,1.2532,../../data/targetlist/merge277_new/National Australia Bank Limited/T94_26.png,Targetlist: ../../data/targetlist/merge277_new/National Australia Bank Limited/T94_26.png,True,0
+naver/login.png,0,1.0377,../../data/targetlist/merge277_new/GoDaddy/T64_102.png,Targetlist: ../../data/targetlist/merge277_new/GoDaddy/T64_102.png,False,0
+nedbank/login.png,0,1.352,../../data/targetlist/merge277_new/otrs/T105_42.png,Targetlist: ../../data/targetlist/merge277_new/otrs/T105_42.png,False,0
+netflix/login.png,0,0.7306,../../data/targetlist/merge277_new/Netflix/T98_21.png,Targetlist: ../../data/targetlist/merge277_new/Netflix/T98_21.png,True,1
+nordea/login.png,0,1.6066,../../data/targetlist/merge277_new/nordea/T100_56.png,Targetlist: ../../data/targetlist/merge277_new/nordea/T100_56.png,True,0
+office/login.png,0,0.9747,../../data/targetlist/merge277_new/Microsoft OneDrive/T90_29.png,Targetlist: ../../data/targetlist/merge277_new/Microsoft OneDrive/T90_29.png,True,1
+onedrive/login.png,1,0.8158,../../data/targetlist/merge277_new/Google/T147_5.PNG,Targetlist: ../../data/targetlist/merge277_new/Google/T147_5.PNG,False,1
+orange/login.png,0,1.3457,../../data/targetlist/merge277_new/Orange/T103_15.png,Targetlist: ../../data/targetlist/merge277_new/Orange/T103_15.png,True,0
+outlook/login.png,0,1.0512,../../data/targetlist/merge277_new/Microsoft OneDrive/T90_37.png,Targetlist: ../../data/targetlist/merge277_new/Microsoft OneDrive/T90_37.png,True,0
+paypal/login.png,1,0.9862,../../data/targetlist/merge277_new/Adobe/T2_67.png,Targetlist: ../../data/targetlist/merge277_new/Adobe/T2_67.png,False,1
+postfinance/login.png,0,1.214,../../data/targetlist/merge277_new/Etisalat/T57_29.png,Targetlist: ../../data/targetlist/merge277_new/Etisalat/T57_29.png,False,0
+rabobank/login.png,0,1.298,../../data/targetlist/merge277_new/Swisscom IT Services AG/T_20190705034216_81.png,Targetlist: ../../data/targetlist/merge277_new/Swisscom IT Services AG/T_20190705034216_81.png,False,0
+rackspace/login.png,0,1.6619,../../data/targetlist/merge277_new/gov_uk/T66_23.png,Targetlist: ../../data/targetlist/merge277_new/gov_uk/T66_23.png,False,0
+raiffeisenbank/login.png,0,0.959,../../data/targetlist/merge277_new/Raiffeisen Bank S.A/T_20240111181123_61.png,Targetlist: ../../data/targetlist/merge277_new/Raiffeisen Bank S.A/T_20240111181123_61.png,True,1
+rakuten/login.png,0,1.0329,../../data/targetlist/merge277_new/Rakuten/T_login.png,Targetlist: ../../data/targetlist/merge277_new/Rakuten/T_login.png,True,0
+rbc/login.png,0,1.1923,"../../data/targetlist/merge277_new/Airbnb, Inc/T3_31.png","Targetlist: ../../data/targetlist/merge277_new/Airbnb, Inc/T3_31.png",False,0
+runescape/login.png,0,1.068,../../data/targetlist/merge277_new/DocuSign/T_20220506090945_24.png,Targetlist: ../../data/targetlist/merge277_new/DocuSign/T_20220506090945_24.png,False,0
+santander/login.png,0,1.1799,../../data/targetlist/merge277_new/mdpd/T88_45.png,Targetlist: ../../data/targetlist/merge277_new/mdpd/T88_45.png,False,0
+scotiabank/login.png,0,0.7283,../../data/targetlist/merge277_new/Scotiabank/T_1.png,Targetlist: ../../data/targetlist/merge277_new/Scotiabank/T_1.png,True,1
+sella/login.png,0,1.3356,../../data/targetlist/merge277_new/Banca Sella/T_20210423140302_75.png,Targetlist: ../../data/targetlist/merge277_new/Banca Sella/T_20210423140302_75.png,True,0
+spark/login.png,0,1.6377,../../data/targetlist/merge277_new/Telstra Corporation Limited/T_20190603091328_85.png,Targetlist: ../../data/targetlist/merge277_new/Telstra Corporation Limited/T_20190603091328_85.png,False,0
+sparkasse/login.png,0,1.2712,../../data/targetlist/merge277_new/Wells Fargo & Company/T_20240112012231_97.png,Targetlist: ../../data/targetlist/merge277_new/Wells Fargo & Company/T_20240112012231_97.png,False,0
+spotify/login.png,0,1.6385,../../data/targetlist/merge277_new/Spotify/T_1.png,Targetlist: ../../data/targetlist/merge277_new/Spotify/T_1.png,True,0
+squarebank/login.png,1,0.6421,../../data/targetlist/merge277_new/Adobe/T2_67.png,Targetlist: ../../data/targetlist/merge277_new/Adobe/T2_67.png,False,1
+steam/login.png,0,1.4042,../../data/targetlist/merge277_new/blizzard/T26_97.png,Targetlist: ../../data/targetlist/merge277_new/blizzard/T26_97.png,False,0
+stripe/login.png,0,1.1026,../../data/targetlist/merge277_new/Dropbox/T53_55.png,Targetlist: ../../data/targetlist/merge277_new/Dropbox/T53_55.png,False,0
+swisscom/login.png,1,0.917,../../data/targetlist/merge277_new/Dropbox/T53_54.png,Targetlist: ../../data/targetlist/merge277_new/Dropbox/T53_54.png,False,1
+tdbank/login.png,0,1.275,../../data/targetlist/merge277_new/GoDaddy/T64_137.png,Targetlist: ../../data/targetlist/merge277_new/GoDaddy/T64_137.png,False,0
+telstra/login.png,0,1.4235,../../data/targetlist/merge277_new/Telstra Corporation Limited/T_20240111010751_83.png,Targetlist: ../../data/targetlist/merge277_new/Telstra Corporation Limited/T_20240111010751_83.png,True,0
+timeweb/login.png,0,0.4535,../../data/targetlist/merge277_new/timeweb/T_20240117072331_89.png,Targetlist: ../../data/targetlist/merge277_new/timeweb/T_20240117072331_89.png,True,1
+tsb/login.png,0,1.3868,../../data/targetlist/merge277_new/Bank of New Zealand/T29_0.png,Targetlist: ../../data/targetlist/merge277_new/Bank of New Zealand/T29_0.png,False,0
+twitter/login.png,0,0.6917,"../../data/targetlist/merge277_new/Twitter, Inc/T_20240106000400_93.png","Targetlist: ../../data/targetlist/merge277_new/Twitter, Inc/T_20240106000400_93.png",True,1
+usaa/login.png,0,1.4994,../../data/targetlist/merge277_new/hfe/T68_36.png,Targetlist: ../../data/targetlist/merge277_new/hfe/T68_36.png,False,0
+walmart/login.png,0,0.7594,../../data/targetlist/merge277_new/walmart/T_20240113000456_94.png,Targetlist: ../../data/targetlist/merge277_new/walmart/T_20240113000456_94.png,True,1
+webmail/login.png,1,0.3488,../../data/targetlist/merge277_new/Webmail Provider/T_2.png,Targetlist: ../../data/targetlist/merge277_new/Webmail Provider/T_2.png,False,1
+wetransfer/login.png,1,0.8947,../../data/targetlist/merge277_new/Google/T_20210223000155_34.png,Targetlist: ../../data/targetlist/merge277_new/Google/T_20210223000155_34.png,False,1
+whatsapp/login.png,0,0.6854,../../data/targetlist/merge277_new/WhatsApp/T_20240106171122_100.png,Targetlist: ../../data/targetlist/merge277_new/WhatsApp/T_20240106171122_100.png,True,1
+yahoo/login.png,0,1.7875,../../data/targetlist/merge277_new/Yahoo!/T144_35.png,Targetlist: ../../data/targetlist/merge277_new/Yahoo!/T144_35.png,True,0
+youtube/login.png,0,1.2505,../../data/targetlist/merge277_new/Alibaba/T4_41.png,Targetlist: ../../data/targetlist/merge277_new/Alibaba/T4_41.png,False,0
