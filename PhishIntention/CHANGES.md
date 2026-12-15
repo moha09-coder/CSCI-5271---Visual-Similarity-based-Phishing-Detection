@@ -27,3 +27,6 @@ model code stays untouched:
 ## Paths
 The wrapper resolves everything relative to the package (`model/`, `.cache/`, and `data/` via the
 `PE_DATA` env var) so it runs from any directory with no hardcoded paths.
+
+## New components (PhishNet additions)
+See REPORT.md for the new components and full before/after results. Result CSVs are in results/.

@@ -7,6 +7,7 @@ import numpy as np, pandas as pd, cv2 as cv
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from eval_phishzoo import TokenSite, dict_construct, get_content
 from utils import brand_converter
+import domain_check as DC   # [PhishNet component]
 cv.setNumThreads(1)
 SIFT = cv.SIFT_create()
 
@@ -70,7 +71,7 @@ def gate(soup, url, T):
     toks = set(w.lower() for w in TokenSite(soup, url).output().split())
     return [b for b in T.brands if T.tok[b] & toks]
 
-def decide(img, soup, url, T, ts=40, fast_extra=None):
+def decide(img, soup, url, T, ts=40, fast_extra=None, allowlist=None, extract=None):
     gray = img if img.ndim == 2 else cv.cvtColor(img, cv.COLOR_BGR2GRAY)
     gated = gate(soup, url, T)
     only = None if fast_extra is None else set(gated) | set(fast_extra)
@@ -81,7 +82,15 @@ def decide(img, soup, url, T, ts=40, fast_extra=None):
     pred = g[0][1] if g else None
     host = str(url).lower()
     dom_ok = bool(pred) and any(d.split('.')[0] in host for d in T.domains(pred) if d)
-    return dict(phish=int(bool(g)), pred=pred, sim=round(g[0][0], 2) if g else 0, n_gate=len(gated),
+    phish_orig = int(bool(g))
+    # [PhishNet component] domain check: a page served on ANY protected brand's official domain is a
+    # real brand site, so don't flag it -- this clears PhishZoo's wrong-brand false positives while
+    # leaving phishing pages (on attacker domains) flagged.
+    official = phish_orig and allowlist is not None and extract is not None and \
+        DC.on_any_official(url, extract, allowlist)
+    phish_new = int(phish_orig and not official)
+    return dict(phish=phish_orig, phish_orig=phish_orig, phish_new=phish_new, on_official=int(official),
+                pred=pred, sim=round(g[0][0], 2) if g else 0, n_gate=len(gated),
                 vis_pred=v[1], vis_sim=round(float(v[0]), 2), vis_phish=int(v[0] > ts), dom_match=int(dom_ok), n_kp=nkp)
 
 def load_soup(png):
@@ -100,17 +109,24 @@ if __name__ == '__main__':
     ap.add_argument('--root', required=True, help='dir the CSV scr_path values are relative to')
     ap.add_argument('--out', required=True, help='output CSV path')
     ap.add_argument('--shard', default='0/1'); ap.add_argument('--limit', type=int, default=0); ap.add_argument('--fast', type=int, default=1)
+    ap.add_argument('--domain-check', action='store_true',
+                    help='[PhishNet] clear a match that is on the brand official domain (reduces false positives)')
     a = ap.parse_args()
     T = Targets(a.targetlist, a.domain_map)
+    allow = extract = None
+    if a.domain_check:
+        allow = DC.global_official_set(DC.build_allowlist(DC.load_domain_map(a.domain_map)))
+        extract = DC.make_extract()
     df = pd.read_csv(a.csv); k, n = map(int, a.shard.split('/')); df = df.iloc[k::n]
     if a.limit: df = df.iloc[:a.limit]
     done = set(pd.read_csv(a.out)['scr_path']) if os.path.exists(a.out) else set()
     fh = open(a.out, 'a', newline=''); w = csv.writer(fh)
-    cols = ['phish', 'pred', 'sim', 'n_gate', 'vis_pred', 'vis_sim', 'vis_phish', 'dom_match', 'n_kp']
+    cols = ['phish', 'phish_orig', 'phish_new', 'on_official', 'pred', 'sim', 'n_gate', 'vis_pred', 'vis_sim', 'vis_phish', 'dom_match', 'n_kp']
     if not done: w.writerow(['scr_path', 'true_brand', 'domain'] + cols)
     for _, r in df.iterrows():
         if r['scr_path'] in done: continue
         p = os.path.join(a.root, r['scr_path']); img = cv.imread(p)
         if img is None: continue
-        res = decide(img, load_soup(p), str(r['domain']), T, fast_extra=[] if a.fast else None)
+        res = decide(img, load_soup(p), str(r['domain']), T, fast_extra=[] if a.fast else None,
+                     allowlist=allow, extract=extract)
         w.writerow([r['scr_path'], r['brand'], r['domain']] + [res[c] for c in cols]); fh.flush()

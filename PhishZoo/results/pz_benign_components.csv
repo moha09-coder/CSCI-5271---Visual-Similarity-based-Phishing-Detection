@@ -1,0 +1,254 @@
+scr_path,true_brand,domain,phish,phish_orig,phish_new,on_official,pred,sim,n_gate,vis_pred,vis_sim,vis_phish,dom_match,n_kp
+1&1 Ionos__loginpage.png,1&1 Ionos,www.ionos.com,1,1,0,1,Square,83.33,91,Square,83.33,1,0,594
+1&1 Ionos__homepage.png,1&1 Ionos,www.ionos.com,1,1,0,1,AT&T,82.6,147,AT&T,82.6,1,0,1930
+ADP__loginpage.png,ADP,www.adp.com,0,0,0,0,,0,1,ADP,27.95,0,0,197
+ADP__homepage.png,ADP,www.adp.com,1,1,0,1,typeform,80.0,130,typeform,80.0,1,0,5070
+AOL__loginpage.png,AOL,www.aol.com,0,0,0,0,,0,0,,0.0,0,0,50
+AOL__homepage.png,AOL,www.aol.com,1,1,0,1,Mastercard International,81.25,166,Mastercard International,81.25,1,0,3859
+ASB Bank Limited__loginpage.png,ASB Bank Limited,www.asb.com,1,1,0,1,ASB Bank Limited,76.0,122,ASB Bank Limited,76.0,1,1,752
+AT&T__loginpage.png,AT&T,www.att.com,1,1,0,1,Microsoft OneDrive,86.36,129,Microsoft OneDrive,86.36,1,0,320
+AT&T__homepage.png,AT&T,www.att.com,1,1,0,1,typeform,80.0,158,typeform,80.0,1,0,1870
+ATB Financial__homepage.png,ATB Financial,www.atb.com,1,1,0,1,Luno,76.19,138,Luno,76.19,1,0,1941
+Absa Group__loginpage.png,Absa Group,www.absa.com,1,1,0,1,National Bank of Canada,100.0,134,National Bank of Canada,100.0,1,0,4524
+Absa Group__homepage.png,Absa Group,www.absa.com,1,1,0,1,typeform,100.0,160,typeform,100.0,1,0,6376
+Adobe__loginpage.png,Adobe,www.adobe.com,1,1,0,1,Commonwealth Bank of Australia,90.0,139,Commonwealth Bank of Australia,90.0,1,0,102
+Alaska USA Federal Credit Union__loginpage.png,Alaska USA Federal Credit Union,www.alaskausa.com,0,0,0,0,,0,0,,0.0,0,0,220
+Alaska USA Federal Credit Union__homepage.png,Alaska USA Federal Credit Union,www.alaskausa.com,1,1,0,1,Microsoft OneDrive,80.91,130,Microsoft OneDrive,80.91,1,0,2811
+Alibaba__loginpage.png,Alibaba,www.alibaba.com,0,0,0,0,,0,8,OurTime Dating,38.74,0,0,51
+Alibaba__homepage.png,Alibaba,www.alibaba.com,1,1,0,1,Apple,71.72,172,Apple,71.72,1,0,3756
+Allegro__loginpage.png,Allegro,www.allegro.com,0,0,0,0,,0,1,Allegro,39.13,0,0,75
+Amazon__homepage.png,Amazon,www.amazon.com,1,1,0,1,Amazon,74.16,143,Amazon,74.16,1,1,3681
+American Express__loginpage.png,American Express,www.americanexpress.com,1,1,0,1,Commonwealth Bank of Australia,80.0,152,Commonwealth Bank of Australia,80.0,1,0,1842
+American Express__homepage.png,American Express,www.americanexpress.com,1,1,0,1,Apple,100.0,137,Apple,100.0,1,0,2194
+Americanas.com S__loginpage.png,Americanas.com S,www.americanas.com,1,1,0,1,Facebook,64.52,12,Facebook,64.52,1,0,506
+Americanas.com S__homepage.png,Americanas.com S,www.americanas.com,1,1,0,1,Apple,83.84,41,Apple,83.84,1,0,5902
+Apple__homepage.png,Apple,www.apple.com,1,1,0,1,Netflix,100.0,133,Netflix,100.0,1,0,2606
+Aruba S.p.A__loginpage.png,Aruba S.p.A,www.aruba.com,0,0,0,0,,0,0,,0.0,0,0,145
+Aruba S.p.A__homepage.png,Aruba S.p.A,www.aruba.com,1,1,0,1,Netflix,100.0,169,Netflix,100.0,1,0,4181
+AutoScout24__loginpage.png,AutoScout24,www.autoscout24.com,0,0,0,0,,0,0,,0.0,0,0,145
+AutoScout24__homepage.png,AutoScout24,www.autoscout24.com,1,1,0,1,Luno,100.0,113,Luno,100.0,1,0,3608
+BB&T Corporation__loginpage.png,BB&T Corporation,www.bbt.com,1,1,0,1,Commonwealth Bank of Australia,80.0,147,Commonwealth Bank of Australia,80.0,1,0,3283
+BB&T Corporation__homepage.png,BB&T Corporation,www.bbt.com,1,1,0,1,Luno,100.0,146,Luno,100.0,1,0,2021
+BH Telecom__homepage.png,BH Telecom,www.bhtelecom.com,1,1,0,1,typeform,100.0,27,typeform,100.0,1,0,4939
+BT Group plc__homepage.png,BT Group plc,www.btplc.com,1,1,0,1,National Bank of Canada,100.0,140,National Bank of Canada,100.0,1,0,2901
+BZSt__loginpage.png,BZSt,www.bzst.com,0,0,0,0,,0,0,,0.0,0,0,190
+BZSt__homepage.png,BZSt,www.bzst.com,1,1,0,1,Deutsche Telekom,58.23,40,Deutsche Telekom,58.23,1,0,1688
+Banca Sella__homepage.png,Banca Sella,www.sella.com,1,1,0,1,Visa International Service Association,76.09,55,Visa International Service Association,76.09,1,0,2504
+Banco Safra__homepage.png,Banco Safra,www.safra.com,1,1,0,1,Banco Safra,73.68,30,Banco Safra,73.68,1,1,9524
+Banco de Chile__loginpage.png,Banco de Chile,www.bancochile.com,1,1,0,1,Banco de Chile,43.18,1,Banco de Chile,43.18,1,1,247
+Banco de Chile__homepage.png,Banco de Chile,www.bancochile.com,1,1,0,1,typeform,75.0,128,typeform,75.0,1,0,2758
+Banco del Estado de Chile__loginpage.png,Banco del Estado de Chile,www.bancoestado.com,1,1,0,1,Banco del Estado de Chile,45.61,1,Banco del Estado de Chile,45.61,1,1,222
+Banco del Estado de Chile__homepage.png,Banco del Estado de Chile,www.bancoestado.com,1,1,0,1,Square,75.0,121,Square,75.0,1,0,4065
+Banco do Brasil S.A__homepage.png,Banco do Brasil S.A,www.bb.com,1,1,0,1,Banco do Brasil S.A,47.92,1,Banco do Brasil S.A,47.92,1,1,4666
+Bank Al Habib__loginpage.png,Bank Al Habib,www.bankalhabib.com,0,0,0,0,,0,0,,0.0,0,0,168
+Bank of America__loginpage.png,Bank of America,www.bankofamerica.com,1,1,0,1,htb,71.0,12,htb,71.0,1,0,266
+Bank of America__homepage.png,Bank of America,www.bankofamerica.com,1,1,0,1,Luno,100.0,153,Luno,100.0,1,0,902
+Bank of Montreal__loginpage.png,Bank of Montreal,www.bmo.com,1,1,0,1,typeform,85.71,137,typeform,85.71,1,0,2262
+Bank of Montreal__homepage.png,Bank of Montreal,www.bmo.com,1,1,0,1,Spotify,73.33,152,Spotify,73.33,1,0,2790
+Bank of New Zealand__homepage.png,Bank of New Zealand,www.bnz.com,1,1,0,1,National Bank of Canada,75.0,124,National Bank of Canada,75.0,1,0,6102
+Bank of Scotland__loginpage.png,Bank of Scotland,www.bankofscotland.com,1,1,0,1,Luno,100.0,122,Luno,100.0,1,0,1534
+Bank of Scotland__homepage.png,Bank of Scotland,www.bankofscotland.com,1,1,0,1,typeform,80.0,139,typeform,80.0,1,0,3791
+Bank of The Bahamas Limited__loginpage.png,Bank of The Bahamas Limited,www.bankbahamas.com,0,0,0,0,,0,0,,0.0,0,0,1867
+Bank of The Bahamas Limited__homepage.png,Bank of The Bahamas Limited,www.bankbahamas.com,1,1,0,1,Bank of The Bahamas Limited,89.74,131,Bank of The Bahamas Limited,89.74,1,1,5205
+Bankia__loginpage.png,Bankia,www.bankia.com,1,1,0,1,typeform,85.71,120,typeform,85.71,1,0,2546
+Bankia__homepage.png,Bankia,www.bankia.com,1,1,0,1,Square,66.67,185,Square,66.67,1,0,1744
+Belize Bank__loginpage.png,Belize Bank,www.belizebank.com,1,1,0,1,Luno,94.74,123,Luno,94.74,1,0,1442
+Belize Bank__homepage.png,Belize Bank,www.belizebank.com,1,1,0,1,Apple,80.81,138,Apple,80.81,1,0,3252
+Bet365__loginpage.png,Bet365,www.bet365.com,0,0,0,0,,0,0,,0.0,0,0,141
+Bethpage Federal Credit Union__homepage.png,Bethpage Federal Credit Union,www.bethpagefcu.com,1,1,0,1,Westpac Institutional Banking,80.0,165,Westpac Institutional Banking,80.0,1,0,3548
+Blockchain__loginpage.png,Blockchain,www.blockchain.com,1,1,0,1,Commonwealth Bank of Australia,60.0,68,Commonwealth Bank of Australia,60.0,1,0,52
+Blockchain__homepage.png,Blockchain,www.blockchain.com,1,1,0,1,Luno,100.0,118,Luno,100.0,1,0,2607
+Bouygues Telecom__loginpage.png,Bouygues Telecom,www.bouyguestelecom.com,1,1,0,1,Sakura Internet,70.83,19,Sakura Internet,70.83,1,0,8973
+Bouygues Telecom__homepage.png,Bouygues Telecom,www.bouyguestelecom.com,1,1,0,1,Netflix,100.0,31,Netflix,100.0,1,0,1719
+Cairo Amman Bank__loginpage.png,Cairo Amman Bank,www.cab.com,0,0,0,0,,0,0,,0.0,0,0,164
+Cairo Amman Bank__homepage.png,Cairo Amman Bank,www.cab.com,1,1,0,1,National Bank of Canada,100.0,118,National Bank of Canada,100.0,1,0,3458
+Caixa Economica Federal__loginpage.png,Caixa Economica Federal,www.caixa.com,1,1,0,1,Caixa Economica Federal,72.73,2,Caixa Economica Federal,72.73,1,1,283
+Caixa Economica Federal__homepage.png,Caixa Economica Federal,www.caixa.com,1,1,0,1,WhatsApp,71.02,31,WhatsApp,71.02,1,0,2417
+Caixa Geral de Depositos__homepage.png,Caixa Geral de Depositos,www.cgd.com,1,1,0,1,Sakura Internet,62.5,40,Sakura Internet,62.5,1,0,3448
+CaixaBank__homepage.png,CaixaBank,www.caixabank.com,1,1,0,1,CaixaBank,80.41,27,CaixaBank,80.41,1,1,3471
+Canadian Imperial Bank of Commerce__loginpage.png,Canadian Imperial Bank of Commerce,www.cibc.com,0,0,0,0,,0,2,Canadian Imperial Bank of Commerce,31.03,0,0,205
+Canadian Imperial Bank of Commerce__homepage.png,Canadian Imperial Bank of Commerce,www.cibc.com,1,1,0,1,Netflix,85.71,169,Netflix,85.71,1,0,2953
+Cembra Money Bank AG__loginpage.png,Cembra Money Bank AG,www.cembra.com,0,0,0,0,,0,1,Cembra Money Bank AG,31.86,0,0,160
+Cembra Money Bank AG__homepage.png,Cembra Money Bank AG,www.cembra.com,1,1,0,1,HSBC Bank,61.18,133,HSBC Bank,61.18,1,0,2530
+CenturyLink__loginpage.png,CenturyLink,www.centurylink.com,1,1,0,1,Luno,70.0,129,Luno,70.0,1,0,1731
+CenturyLink__homepage.png,CenturyLink,www.centurylink.com,1,1,0,1,Mastercard International,93.75,145,Mastercard International,93.75,1,0,5841
+Charities Aid Foundation__loginpage.png,Charities Aid Foundation,www.cafonline.com,0,0,0,0,,0,0,,0.0,0,0,168
+Charities Aid Foundation__homepage.png,Charities Aid Foundation,www.cafonline.com,1,1,0,1,Office365,100.0,157,Office365,100.0,1,0,7534
+Chase Personal Banking__loginpage.png,Chase Personal Banking,www.chase.com,1,1,0,1,Chase Personal Banking,50.68,1,Chase Personal Banking,50.68,1,1,124
+Chase Personal Banking__homepage.png,Chase Personal Banking,www.chase.com,1,1,0,1,GoDaddy,85.28,163,GoDaddy,85.28,1,0,2898
+Chronopost International__homepage.png,Chronopost International,www.chronopost.com,1,1,0,1,Enel Energia S.p.A,80.0,28,Enel Energia S.p.A,80.0,1,0,3475
+Citrix ShareFile__loginpage.png,Citrix ShareFile,www.sharefile.com,0,0,0,0,,0,0,,0.0,0,0,66
+Citrix ShareFile__homepage.png,Citrix ShareFile,www.sharefile.com,1,1,0,1,Luno,100.0,145,Luno,100.0,1,0,2500
+Comcast Corporation__loginpage.png,Comcast Corporation,www.comcast.com,1,1,0,1,Comcast Corporation,43.4,1,Comcast Corporation,43.4,1,1,128
+Cox Communications__loginpage.png,Cox Communications,www.cox.com,1,1,0,1,Sakura Internet,58.33,161,Sakura Internet,58.33,1,0,1984
+Cox Communications__homepage.png,Cox Communications,www.cox.com,1,1,0,1,Netflix,85.71,160,Netflix,85.71,1,0,2987
+Credit Agricole S.A__loginpage.png,Credit Agricole S.A,www.credit-agricole.com,0,0,0,0,,0,12,HSBC Bank,28.15,0,0,237
+Credit Agricole S.A__homepage.png,Credit Agricole S.A,www.credit-agricole.com,1,1,0,1,Credit Agricole S.A,64.73,39,Credit Agricole S.A,64.73,1,1,4940
+Credit Suisse AG__loginpage.png,Credit Suisse AG,www.credit-suisse.com,1,1,0,1,HSBC Bank,75.29,26,HSBC Bank,75.29,1,0,38
+Credit Suisse AG__homepage.png,Credit Suisse AG,www.credit-suisse.com,1,1,0,1,Microsoft OneDrive,77.27,148,Microsoft OneDrive,77.27,1,0,1050
+Credit du Nord__homepage.png,Credit du Nord,www.credit-du-nord.com,1,1,0,1,Credit Agricole S.A,77.36,27,Credit Agricole S.A,77.36,1,0,2278
+DGI (French Tax Authority)__homepage.png,DGI (French Tax Authority),www.impots.com,1,1,0,1,DGI (French Tax Authority),72.81,1,DGI (French Tax Authority),72.81,1,1,7102
+DHL__loginpage.png,DHL,www.dhl.com,1,1,0,1,Netflix,85.71,132,Netflix,85.71,1,0,4821
+Daum__loginpage.png,Daum,www.daum.com,0,0,0,0,,0,0,,0.0,0,0,152
+Daum__homepage.png,Daum,www.daum.com,1,1,0,1,Enel Energia S.p.A,60.0,4,Enel Energia S.p.A,60.0,1,0,4523
+Delta Air Lines__homepage.png,Delta Air Lines,www.delta.com,1,1,0,1,Apple,100.0,126,Apple,100.0,1,0,2432
+Desjardins__loginpage.png,Desjardins,www.desjardins.com,0,0,0,0,,0,0,,0.0,0,0,135
+Deutsche Telekom__loginpage.png,Deutsche Telekom,www.telekom.com,1,1,0,1,Deutsche Telekom,82.86,118,Deutsche Telekom,82.86,1,1,1289
+Deutsche Telekom__homepage.png,Deutsche Telekom,www.telekom.com,1,1,0,1,National Bank of Canada,75.0,171,National Bank of Canada,75.0,1,0,13454
+Digital Federal Credit Union__loginpage.png,Digital Federal Credit Union,www.dcu.com,1,1,0,1,Digital Federal Credit Union,69.88,1,Digital Federal Credit Union,69.88,1,1,3550
+Discover__homepage.png,Discover,www.discover.com,1,1,0,1,Luno,100.0,146,Luno,100.0,1,0,3381
+DocuSign__loginpage.png,DocuSign,www.docusign.com,1,1,0,1,Netflix,100.0,145,Netflix,100.0,1,0,1526
+DocuSign__homepage.png,DocuSign,www.docusign.com,1,1,0,1,DocuSign,66.0,127,DocuSign,66.0,1,1,4040
+Dropbox__loginpage.png,Dropbox,www.dropbox.com,1,1,0,1,otrs,52.86,1,otrs,52.86,1,0,1478
+EarthLink__homepage.png,EarthLink,www.earthlink.com,1,1,0,1,Microsoft OneDrive,69.09,129,Microsoft OneDrive,69.09,1,0,3461
+Emirates NBD__loginpage.png,Emirates NBD,www.emiratesnbd.com,1,1,0,1,Apple,100.0,126,Apple,100.0,1,0,3303
+Enel Energia S.p.A__loginpage.png,Enel Energia S.p.A,www.enel.com,1,1,0,1,National Bank of Canada,100.0,120,National Bank of Canada,100.0,1,0,1594
+Equa bank__loginpage.png,Equa bank,www.equabank.com,0,0,0,0,,0,0,,0.0,0,0,143
+Equa bank__homepage.png,Equa bank,www.equabank.com,1,1,0,1,National Bank of Canada,100.0,17,National Bank of Canada,100.0,1,0,2273
+Etisalat__loginpage.png,Etisalat,www.etisalat.com,0,0,0,0,,0,1,Etisalat,31.75,0,0,122
+Etisalat__homepage.png,Etisalat,www.etisalat.com,1,1,0,1,typeform,90.0,140,typeform,90.0,1,0,2493
+Facebook__loginpage.png,Facebook,www.facebook.com,1,1,0,1,Facebook,52.87,1,Facebook,52.87,1,1,90
+Facebook__homepage.png,Facebook,www.facebook.com,1,1,0,1,Apple,100.0,117,Apple,100.0,1,0,2070
+First Investment Bank__loginpage.png,First Investment Bank,www.fibank.com,1,1,0,1,First Investment Bank,48.54,1,First Investment Bank,48.54,1,1,143
+First Investment Bank__homepage.png,First Investment Bank,www.fibank.com,1,1,0,1,First Investment Bank,78.69,31,First Investment Bank,78.69,1,1,3346
+First National Bank SA__homepage.png,First National Bank SA,www.fnb.com,1,1,0,1,Luno,89.47,147,Luno,89.47,1,0,2385
+Free ISP__homepage.png,Free ISP,www.free.com,1,1,0,1,typeform,90.0,123,typeform,90.0,1,0,2202
+Frontier Communications__loginpage.png,Frontier Communications,www.frontier.com,1,1,0,1,Frontier Communications,58.21,1,Frontier Communications,58.21,1,1,213
+Frontier Communications__homepage.png,Frontier Communications,www.frontier.com,1,1,0,1,National Bank of Canada,100.0,164,National Bank of Canada,100.0,1,0,5397
+Giffgaff__homepage.png,Giffgaff,www.giffgaff.com,1,1,0,1,Giffgaff,73.33,152,Giffgaff,73.33,1,1,1548
+Global Sources HK__loginpage.png,Global Sources HK,www.globalsources.com,1,1,0,1,typeform,86.76,122,typeform,86.76,1,0,1400
+Global Sources HK__homepage.png,Global Sources HK,www.globalsources.com,1,1,0,1,National Bank of Canada,100.0,162,National Bank of Canada,100.0,1,0,5225
+GoDaddy__loginpage.png,GoDaddy,www.godaddy.com,1,1,0,1,GoDaddy,45.07,2,GoDaddy,45.07,1,1,121
+Google__loginpage.png,Google,www.google.com,1,1,0,1,Google,52.38,71,Google,52.38,1,1,337
+Google__homepage.png,Google,www.google.com,1,1,0,1,typeform,60.0,9,typeform,60.0,1,0,276
+Government of Canada__loginpage.png,Government of Canada,www.canada.com,0,0,0,0,,0,1,RBC Royal Bank,28.6,0,0,114
+Government of Canada__homepage.png,Government of Canada,www.canada.com,1,1,0,1,Government of Canada,63.74,2,Government of Canada,63.74,1,1,454
+Grupo Santander__loginpage.png,Grupo Santander,www.santander.com,0,0,0,0,,0,1,Grupo Santander,26.52,0,0,84
+Grupo Santander__homepage.png,Grupo Santander,www.santander.com,1,1,0,1,Spotify,80.0,140,Spotify,80.0,1,0,3134
+HSBC Bank__loginpage.png,HSBC Bank,www.hsbc.com,0,0,0,0,,0,1,HSBC Bank,38.72,0,0,165
+HSBC Bank__homepage.png,HSBC Bank,www.hsbc.com,1,1,0,1,typeform,85.71,150,typeform,85.71,1,0,3701
+Huntington Bank__homepage.png,Huntington Bank,www.huntington.com,1,1,0,1,typeform,85.71,145,typeform,85.71,1,0,3440
+IBC Bank__loginpage.png,IBC Bank,www.ibc.com,1,1,0,1,Luno,100.0,93,Luno,100.0,1,0,221
+IBC Bank__homepage.png,IBC Bank,www.ibc.com,1,1,0,1,Westpac Institutional Banking,72.0,150,Westpac Institutional Banking,72.0,1,0,4980
+ICICI Bank Limited__loginpage.png,ICICI Bank Limited,www.icicibank.com,1,1,0,1,Luno,100.0,136,Luno,100.0,1,0,1061
+ICICI Bank Limited__homepage.png,ICICI Bank Limited,www.icicibank.com,1,1,0,1,ICICI Bank Limited,83.12,148,ICICI Bank Limited,83.12,1,1,2515
+ING__loginpage.png,ING,www.ing.com,1,1,0,1,ING,43.75,1,ING,43.75,1,1,178
+ING__homepage.png,ING,www.ing.com,1,1,0,1,Commonwealth Bank of Australia,80.0,133,Commonwealth Bank of Australia,80.0,1,0,4494
+IRS__homepage.png,IRS,www.irs.com,1,1,0,1,Commonwealth Bank of Australia,80.0,133,Commonwealth Bank of Australia,80.0,1,0,3703
+Instagram__homepage.png,Instagram,www.instagram.com,1,1,0,1,Instagram,79.38,105,Instagram,79.38,1,1,1550
+International Card Services B.V__loginpage.png,International Card Services B.V,www.icscards.com,0,0,0,0,,0,0,,0.0,0,0,199
+International Card Services B.V__homepage.png,International Card Services B.V,www.icscards.com,1,1,0,1,Mastercard International,56.25,17,Mastercard International,56.25,1,0,5261
+Itau Unibanco S.A__loginpage.png,Itau Unibanco S.A,www.itau.com,0,0,0,0,,0,0,,0.0,0,0,140
+Itau Unibanco S.A__homepage.png,Itau Unibanco S.A,www.itau.com,1,1,0,1,Sakura Internet,62.5,27,Sakura Internet,62.5,1,0,3126
+Juno Online Services__loginpage.png,Juno Online Services,www.juno.com,1,1,0,1,Luno,100.0,142,Luno,100.0,1,0,3403
+Juno Online Services__homepage.png,Juno Online Services,www.juno.com,1,1,0,1,ms_skype,86.67,148,ms_skype,86.67,1,0,3071
+Key Bank__loginpage.png,Key Bank,www.key.com,0,0,0,0,,0,0,,0.0,0,0,95
+Key Bank__homepage.png,Key Bank,www.key.com,1,1,0,1,Luno,73.68,138,Luno,73.68,1,0,2257
+Kiwibank Limited__loginpage.png,Kiwibank Limited,www.kiwibank.com,1,1,0,1,ms_skype,61.9,56,ms_skype,61.9,1,0,166
+Kiwibank Limited__homepage.png,Kiwibank Limited,www.kiwibank.com,1,1,0,1,typeform,85.71,144,typeform,85.71,1,0,5909
+Landesbank Berlin AG__loginpage.png,Landesbank Berlin AG,www.lbb.com,0,0,0,0,,0,0,,0.0,0,0,160
+Landesbank Berlin AG__homepage.png,Landesbank Berlin AG,www.lbb.com,1,1,0,1,Deutsche Telekom,55.56,10,Deutsche Telekom,55.56,1,0,3117
+LinkedIn Corporation__loginpage.png,LinkedIn Corporation,www.linkedin.com,1,1,0,1,Microsoft OneDrive,72.84,23,Microsoft OneDrive,72.84,1,0,492
+LinkedIn Corporation__homepage.png,LinkedIn Corporation,www.linkedin.com,1,1,0,1,Luno,100.0,116,Luno,100.0,1,0,1173
+Lloyds TSB Group__homepage.png,Lloyds TSB Group,www.lloydsbankinggroup.com,1,1,0,1,Commonwealth Bank of Australia,100.0,128,Commonwealth Bank of Australia,100.0,1,0,4618
+Luno__loginpage.png,Luno,www.luno.com,1,1,0,1,Luno,100.0,1,Luno,100.0,1,1,27
+Luno__homepage.png,Luno,www.luno.com,1,1,0,1,Luno,100.0,135,Luno,100.0,1,1,2029
+M & T Bank Coporation__homepage.png,M & T Bank Coporation,www.mtb.com,1,1,0,1,Microsoft OneDrive,82.73,65,Microsoft OneDrive,82.73,1,0,4400
+MBNA Corportation__loginpage.png,MBNA Corportation,www.mbna.com,1,1,0,1,Luno,100.0,141,Luno,100.0,1,0,2332
+MBNA Corportation__homepage.png,MBNA Corportation,www.mbna.com,1,1,0,1,MBNA Corportation,75.0,147,MBNA Corportation,75.0,1,1,2557
+MWeb__loginpage.png,MWeb,www.mweb.com,0,0,0,0,,0,1,MWeb,30.99,0,0,60
+MWeb__homepage.png,MWeb,www.mweb.com,1,1,0,1,Apple,100.0,129,Apple,100.0,1,0,2036
+Made-In-China__loginpage.png,Made-In-China,www.made-in-china.com,1,1,0,1,Microsoft OneDrive,77.27,32,Microsoft OneDrive,77.27,1,0,1033
+Made-In-China__homepage.png,Made-In-China,www.made-in-china.com,1,1,0,1,Microsoft OneDrive,78.18,138,Microsoft OneDrive,78.18,1,0,3598
+Maersk__loginpage.png,Maersk,www.maersk.com,0,0,0,0,,0,1,Maersk,26.6,0,0,69
+Maersk__homepage.png,Maersk,www.maersk.com,1,1,0,1,typeform,85.71,148,typeform,85.71,1,0,3068
+Mastercard International__loginpage.png,Mastercard International,www.mastercard.com,1,1,0,1,typeform,85.71,155,typeform,85.71,1,0,2174
+Mastercard International__homepage.png,Mastercard International,www.mastercard.com,1,1,0,1,typeform,80.0,141,typeform,80.0,1,0,5425
+Match__loginpage.png,Match,www.match.com,1,1,0,1,Match,68.12,1,Match,68.12,1,1,127
+Match__homepage.png,Match,www.match.com,1,1,0,1,typeform,85.71,125,typeform,85.71,1,0,2273
+Meridian Credit Union__loginpage.png,Meridian Credit Union,www.meridiancu.com,0,0,0,0,,0,0,,0.0,0,0,108
+Meridian Credit Union__homepage.png,Meridian Credit Union,www.meridiancu.com,1,1,0,1,National Bank of Canada,100.0,141,National Bank of Canada,100.0,1,0,2797
+Microsoft OneDrive__loginpage.png,Microsoft OneDrive,www.microsoft.com,1,1,0,1,Luno,100.0,117,Luno,100.0,1,0,3458
+Microsoft OneDrive__homepage.png,Microsoft OneDrive,www.microsoft.com,1,1,0,1,National Bank of Canada,75.0,127,National Bank of Canada,75.0,1,0,1204
+Mobile.de__loginpage.png,Mobile.de,www.mobile.com,1,1,0,1,typeform,80.0,51,typeform,80.0,1,0,2056
+Mobile.de__homepage.png,Mobile.de,www.mobile.com,1,1,0,1,typeform,60.0,36,typeform,60.0,1,0,4761
+Monmouth Telecom__loginpage.png,Monmouth Telecom,www.monmouth.com,1,1,0,1,Monmouth Telecom,59.7,1,Monmouth Telecom,59.7,1,1,279
+Monmouth Telecom__homepage.png,Monmouth Telecom,www.monmouth.com,1,1,0,1,AT&T,87.38,137,AT&T,87.38,1,0,3534
+MyEtherWallet__loginpage.png,MyEtherWallet,www.myetherwallet.com,0,0,0,0,,0,1,MyEtherWallet,40.0,0,0,86
+NBT Bank__loginpage.png,NBT Bank,www.nbtbank.com,1,1,0,1,Luno,100.0,114,Luno,100.0,1,0,1669
+NBT Bank__homepage.png,NBT Bank,www.nbtbank.com,1,1,0,1,Apple,100.0,149,Apple,100.0,1,0,5531
+NatWest Personal Banking__loginpage.png,NatWest Personal Banking,www.natwest.com,0,0,0,0,,0,1,NatWest Personal Banking,16.55,0,0,102
+National Australia Bank Limited__loginpage.png,National Australia Bank Limited,www.nab.com,0,0,0,0,,0,1,National Australia Bank Limited,32.72,0,0,154
+National Australia Bank Limited__homepage.png,National Australia Bank Limited,www.nab.com,1,1,0,1,National Bank of Canada,75.0,145,National Bank of Canada,75.0,1,0,3883
+National Bank of Canada__loginpage.png,National Bank of Canada,www.nbc.com,0,0,0,0,,0,0,,0.0,0,0,141
+National Bank of Canada__homepage.png,National Bank of Canada,www.nbc.com,1,1,0,1,National Bank of Canada,100.0,133,National Bank of Canada,100.0,1,1,3249
+Nationwide Building Society__loginpage.png,Nationwide Building Society,www.nationwide.com,1,1,0,1,typeform,78.57,142,typeform,78.57,1,0,1603
+Nationwide Building Society__homepage.png,Nationwide Building Society,www.nationwide.com,1,1,0,1,Luno,100.0,156,Luno,100.0,1,0,2150
+Naver__loginpage.png,Naver,www.naver.com,0,0,0,0,,0,0,,0.0,0,0,93
+Naver__homepage.png,Naver,www.naver.com,1,1,0,1,Microsoft OneDrive,95.45,10,Microsoft OneDrive,95.45,1,0,4282
+Navy Federal Credit Union__loginpage.png,Navy Federal Credit Union,www.navyfederal.com,1,1,0,1,Luno,100.0,122,Luno,100.0,1,0,2080
+Navy Federal Credit Union__homepage.png,Navy Federal Credit Union,www.navyfederal.com,1,1,0,1,National Bank of Canada,75.0,145,National Bank of Canada,75.0,1,0,3631
+NedBank Limited__loginpage.png,NedBank Limited,www.nedbank.com,1,1,0,1,NedBank Limited,50.0,1,NedBank Limited,50.0,1,1,87
+NedBank Limited__homepage.png,NedBank Limited,www.nedbank.com,1,1,0,1,Mobile.de,83.33,133,Mobile.de,83.33,1,0,3505
+NetEase__homepage.png,NetEase,www.163.com,1,1,0,1,typeform,100.0,108,typeform,100.0,1,0,8276
+Neteller__homepage.png,Neteller,www.neteller.com,1,1,0,1,typeform,61.76,138,typeform,61.76,1,0,2240
+Netflix__loginpage.png,Netflix,www.netflix.com,1,1,0,1,Netflix,85.71,2,Netflix,85.71,1,1,420
+Netflix__homepage.png,Netflix,www.netflix.com,1,1,0,1,Apple,100.0,125,Apple,100.0,1,0,1575
+Office365__loginpage.png,Office365,www.microsoft.com,1,1,0,1,Office365,75.0,2,Office365,75.0,1,1,5362
+Office365__homepage.png,Office365,www.microsoft.com,1,1,0,1,Luno,100.0,128,Luno,100.0,1,0,1278
+Ooredoo QSC__loginpage.png,Ooredoo QSC,www.ooredoo.com,1,1,0,1,Luno,100.0,128,Luno,100.0,1,0,3121
+Ooredoo QSC__homepage.png,Ooredoo QSC,www.ooredoo.com,1,1,0,1,typeform,71.43,148,typeform,71.43,1,0,2558
+Orange__homepage.png,Orange,www.orange.com,1,1,0,1,typeform,90.0,151,typeform,90.0,1,0,5010
+OurTime Dating__loginpage.png,OurTime Dating,www.ourtime.com,1,1,0,1,OurTime Dating,45.1,2,OurTime Dating,45.1,1,1,66
+OurTime Dating__homepage.png,OurTime Dating,www.ourtime.com,1,1,0,1,typeform,71.43,127,typeform,71.43,1,0,3370
+Outlook__loginpage.png,Outlook,www.microsoft.com,1,1,0,1,Luno,100.0,110,Luno,100.0,1,0,2309
+POF__homepage.png,POF,www.pof.com,1,1,0,1,typeform,76.47,131,typeform,76.47,1,0,2723
+PayPal__loginpage.png,PayPal,www.paypal.com,1,1,0,1,Square,91.67,146,Square,91.67,1,0,310
+PayPal__homepage.png,PayPal,www.paypal.com,1,1,0,1,National Bank of Canada,100.0,139,National Bank of Canada,100.0,1,0,3470
+PostFinance__homepage.png,PostFinance,www.postfinance.com,1,1,0,1,Enel Energia S.p.A,100.0,151,Enel Energia S.p.A,100.0,1,0,3094
+RBC Royal Bank__loginpage.png,RBC Royal Bank,www.rbcroyalbank.com,1,1,0,1,Luno,100.0,131,Luno,100.0,1,0,1823
+RBC Royal Bank__homepage.png,RBC Royal Bank,www.rbcroyalbank.com,1,1,0,1,Apple,100.0,130,Apple,100.0,1,0,4452
+Rackspace__loginpage.png,Rackspace,www.rackspace.com,1,1,0,1,Rackspace,41.18,1,Rackspace,41.18,1,1,107
+Rackspace__homepage.png,Rackspace,www.rackspace.com,1,1,0,1,Apple,100.0,136,Apple,100.0,1,0,9178
+Royal KPN N.V__loginpage.png,Royal KPN N.V,www.kpn.com,1,1,0,1,Royal KPN N.V,58.33,1,Royal KPN N.V,58.33,1,1,2387
+RuneScape__loginpage.png,RuneScape,www.runescape.com,1,1,0,1,Luno,100.0,109,Luno,100.0,1,0,9513
+RuneScape__homepage.png,RuneScape,www.runescape.com,1,1,0,1,typeform,91.18,122,typeform,91.18,1,0,7420
+SF Express Co__loginpage.png,SF Express Co,www.sf-express.com,1,1,0,1,Netflix,100.0,162,Netflix,100.0,1,0,129
+SF Express Co__homepage.png,SF Express Co,www.sf-express.com,1,1,0,1,typeform,85.71,135,typeform,85.71,1,0,4324
+SNS Bank N.V__homepage.png,SNS Bank N.V,www.snsbank.com,1,1,0,1,SNS Bank N.V,66.67,15,SNS Bank N.V,66.67,1,1,3283
+SOCIETE FRANCAISE DU RADIOTELEPHONE__loginpage.png,SOCIETE FRANCAISE DU RADIOTELEPHONE,www.sfr.com,1,1,0,1,Apple,98.22,35,Apple,98.22,1,0,1222
+SOCIETE FRANCAISE DU RADIOTELEPHONE__homepage.png,SOCIETE FRANCAISE DU RADIOTELEPHONE,www.sfr.com,1,1,0,1,National Bank of Canada,100.0,43,National Bank of Canada,100.0,1,0,1790
+Sakura Internet__homepage.png,Sakura Internet,www.sakura.com,1,1,0,1,Sakura Internet,67.39,19,Sakura Internet,67.39,1,1,1246
+Scotiabank__loginpage.png,Scotiabank,www.scotiabank.com,0,0,0,0,,0,0,,0.0,0,0,110
+Scotiabank__homepage.png,Scotiabank,www.scotiabank.com,1,1,0,1,Luno,89.47,120,Luno,89.47,1,0,2080
+Senior People Meet__loginpage.png,Senior People Meet,www.seniorpeoplemeet.com,0,0,0,0,,0,1,Senior People Meet,24.04,0,0,82
+Senior People Meet__homepage.png,Senior People Meet,www.seniorpeoplemeet.com,1,1,0,1,National Bank of Canada,100.0,117,National Bank of Canada,100.0,1,0,843
+Simplii Financial__loginpage.png,Simplii Financial,www.simplii.com,0,0,0,0,,0,1,Simplii Financial,38.38,0,0,143
+Simplii Financial__homepage.png,Simplii Financial,www.simplii.com,1,1,0,1,typeform,85.71,138,typeform,85.71,1,0,3746
+Singtel Optus__loginpage.png,Singtel Optus,www.optus.com,0,0,0,0,,0,1,Singtel Optus,25.0,0,0,149
+Societe Generale__loginpage.png,Societe Generale,www.societegenerale.com,0,0,0,0,,0,1,strato,38.89,0,0,1872
+Societe Generale__homepage.png,Societe Generale,www.societegenerale.com,0,0,0,0,,0,1,Societe Generale,37.5,0,0,3428
+Spark New Zealand__homepage.png,Spark New Zealand,www.spark.com,1,1,0,1,Apple,100.0,129,Apple,100.0,1,0,1665
+Sparkasse Bank__homepage.png,Sparkasse Bank,www.sparkasse.com,1,1,0,1,Sparkasse Bank,69.23,30,Sparkasse Bank,69.23,1,1,3785
+Spectrum__loginpage.png,Spectrum,www.spectrum.com,0,0,0,0,,0,1,Spectrum,23.49,0,0,133
+Spectrum__homepage.png,Spectrum,www.spectrum.com,1,1,0,1,Luno,100.0,126,Luno,100.0,1,0,2336
+Spotify__loginpage.png,Spotify,www.spotify.com,0,0,0,0,,0,0,,0.0,0,0,66
+Spotify__homepage.png,Spotify,www.spotify.com,1,1,0,1,National Bank of Canada,100.0,126,National Bank of Canada,100.0,1,0,942
+Square__loginpage.png,Square,www.squareup.com,0,0,0,0,,0,0,,0.0,0,0,27
+Square__homepage.png,Square,www.squareup.com,1,1,0,1,National Bank of Canada,100.0,138,National Bank of Canada,100.0,1,0,4480
+Standard Chartered Bank__loginpage.png,Standard Chartered Bank,www.sc.com,1,1,0,1,Apple,71.72,143,Apple,71.72,1,0,5121
+Standard Chartered Bank__homepage.png,Standard Chartered Bank,www.sc.com,1,1,0,1,Standard Chartered Bank,73.21,130,Standard Chartered Bank,73.21,1,1,10457
+Steam__homepage.png,Steam,www.steampowered.com,1,1,0,1,AT&T,80.88,128,AT&T,80.88,1,0,7154
+Stripe__loginpage.png,Stripe,www.stripe.com,1,1,0,1,Mastercard International,95.86,81,Mastercard International,95.86,1,0,282
+SunTrust Bank__loginpage.png,SunTrust Bank,www.suntrust.com,1,1,0,1,SunTrust Bank,44.34,1,SunTrust Bank,44.34,1,1,106
+SunTrust Bank__homepage.png,SunTrust Bank,www.suntrust.com,1,1,0,1,SunTrust Bank,76.0,159,SunTrust Bank,76.0,1,1,9067
+Suncorp Group__loginpage.png,Suncorp Group,www.suncorpgroup.com,0,0,0,0,,0,0,,0.0,0,0,237
+Suncorp Group__homepage.png,Suncorp Group,www.suncorpgroup.com,1,1,0,1,typeform,85.71,127,typeform,85.71,1,0,4230
+Swiss Post__loginpage.png,Swiss Post,www.postfinance.com,0,0,0,0,,0,1,PostFinance,38.17,0,0,173
+Swiss Post__homepage.png,Swiss Post,www.postfinance.com,1,1,0,1,Deutsche Telekom,66.67,23,Deutsche Telekom,66.67,1,0,2602
+Swisscom IT Services AG__homepage.png,Swisscom IT Services AG,www.swisscom.com,1,1,0,1,National Bank of Canada,100.0,149,National Bank of Canada,100.0,1,0,1915
+TD Bank Group__homepage.png,TD Bank Group,www.td.com,1,1,0,1,Luno,100.0,139,Luno,100.0,1,0,2231
+TPG Telecom__homepage.png,TPG Telecom,www.tpg.com,1,1,0,1,typeform,85.71,176,typeform,85.71,1,0,1209
+TSB Bank Plc__homepage.png,TSB Bank Plc,www.tsb.com,1,1,0,1,National Bank of Canada,100.0,167,National Bank of Canada,100.0,1,0,4021
+TalkTalk Communications__loginpage.png,TalkTalk Communications,www.talktalk.com,1,1,0,1,Apple,100.0,111,Apple,100.0,1,0,570
+Telekom Brunei__homepage.png,Telekom Brunei,www.telbru.com,1,1,0,1,Luno,100.0,126,Luno,100.0,1,0,2660

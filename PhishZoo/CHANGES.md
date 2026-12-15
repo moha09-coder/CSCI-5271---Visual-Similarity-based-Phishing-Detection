@@ -21,3 +21,6 @@ originals.
 ## Paths
 `phishzoo.py` resolves `domain_map.pkl` next to itself and the dataset via `--targetlist/--root` (or
 `$PE_DATA`), so it runs from any directory with no hardcoded paths.
+
+## New component (PhishNet addition)
+See REPORT.md for the domain-check component and full before/after results. Result CSVs are in results/.
