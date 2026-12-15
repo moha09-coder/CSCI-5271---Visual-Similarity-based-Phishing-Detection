@@ -1,0 +1,11 @@
+brand,pages,caught,avg_similarity
+Amazon.com Inc.,10,9,0.953
+Apple Inc.,10,0,0.699
+"Facebook, Inc.",10,10,0.944
+LinkedIn Corporation,10,10,0.921
+Netflix Inc.,10,6,0.828
+Office365,10,7,0.893
+PayPal Inc.,10,9,0.942
+Steam,10,10,0.97
+U.S. Bank,10,10,0.958
+Wells Fargo & Company,10,8,0.885

@@ -1,0 +1,100 @@
+Amazon.com Inc.+2020-09-26-11`19`27
+Amazon.com Inc.+2020-09-26-12`30`12
+Amazon.com Inc.+2020-09-26-13`28`23
+Amazon.com Inc.+2020-09-27-11`33`51
+Amazon.com Inc.+2020-09-27-11`37`40
+Amazon.com Inc.+2020-09-27-12`13`27
+Amazon.com Inc.+2020-09-27-12`15`16
+Amazon.com Inc.+2020-09-27-12`21`16
+Amazon.com Inc.+2020-09-27-13`04`46
+Amazon.com Inc.+2020-09-27-13`05`02
+Apple Inc.+2019-08-07-12`08`46
+Apple Inc.+2019-08-07-12`14`29
+Apple Inc.+2019-08-07-12`51`14
+Apple Inc.+2019-08-07-12`51`29
+Apple Inc.+2019-08-07-14`26`36
+Apple Inc.+2019-08-07-14`47`53
+Apple Inc.+2019-08-07-15`19`47
+Apple Inc.+2019-08-07-15`19`56
+Apple Inc.+2019-08-07-15`20`04
+Apple Inc.+2019-08-12-16`12`14
+Facebook, Inc.+2020-06-14-14`13`51
+Facebook, Inc.+2020-06-14-14`39`14
+Facebook, Inc.+2020-06-14-14`45`20
+Facebook, Inc.+2020-06-15-11`55`07
+Facebook, Inc.+2020-06-15-15`33`13
+Facebook, Inc.+2020-06-15-15`44`02
+Facebook, Inc.+2020-06-15-17`30`32
+Facebook, Inc.+2020-06-15-17`33`08
+Facebook, Inc.+2020-06-15-22`02`18
+Facebook, Inc.+2020-06-15-22`18`43
+LinkedIn Corporation+2020-05-19-12`22`44
+LinkedIn Corporation+2020-05-19-13`00`28
+LinkedIn Corporation+2020-05-19-13`01`56
+LinkedIn Corporation+2020-05-21-09`23`53
+LinkedIn Corporation+2020-05-21-12`33`34
+LinkedIn Corporation+2020-05-22-11`10`27
+LinkedIn Corporation+2020-05-22-12`56`06
+LinkedIn Corporation+2020-05-23-12`21`28
+LinkedIn Corporation+2020-05-23-13`20`25
+LinkedIn Corporation+2020-05-23-14`02`11
+Netflix Inc.+2020-05-02-23`14`08
+Netflix Inc.+2020-05-03-10`55`11
+Netflix Inc.+2020-05-03-10`57`01
+Netflix Inc.+2020-05-03-11`14`26
+Netflix Inc.+2020-05-03-12`28`15
+Netflix Inc.+2020-05-04-10`48`02
+Netflix Inc.+2020-05-04-11`03`28
+Netflix Inc.+2020-05-05-13`23`14
+Netflix Inc.+2020-05-05-14`19`56
+Netflix Inc.+2020-05-06-11`43`09
+Office365+2020-05-18-13`23`40
+Office365+2020-05-18-13`36`25
+Office365+2020-05-18-13`41`55
+Office365+2020-05-18-13`44`07
+Office365+2020-05-18-13`53`26
+Office365+2020-05-18-14`00`26
+Office365+2020-05-18-14`02`20
+Office365+2020-05-18-14`19`55
+Office365+2020-05-18-14`22`49
+Office365+2020-05-18-14`30`04
+PayPal Inc.+2020-06-21-12`20`55
+PayPal Inc.+2020-06-21-13`28`25
+PayPal Inc.+2020-06-21-16`55`29
+PayPal Inc.+2020-06-21-17`33`01
+PayPal Inc.+2020-06-21-18`00`15
+PayPal Inc.+2020-06-21-18`26`36
+PayPal Inc.+2020-06-22-10`24`11
+PayPal Inc.+2020-06-22-11`44`23
+PayPal Inc.+2020-06-22-13`18`11
+PayPal Inc.+2020-06-22-14`08`41
+Steam+2020-09-13-10`43`25
+Steam+2020-09-13-12`59`56
+Steam+2020-09-14-12`51`51
+Steam+2020-09-14-12`55`16
+Steam+2020-09-14-13`03`13
+Steam+2020-09-14-15`52`01
+Steam+2020-09-14-16`45`11
+Steam+2020-09-15-10`31`31
+Steam+2020-09-15-10`46`19
+Steam+2020-09-15-12`13`38
+U.S. Bank+2019-07-29-10`54`55
+U.S. Bank+2019-07-31-03`32`00
+U.S. Bank+2019-07-31-03`32`17
+U.S. Bank+2019-07-31-03`32`25
+U.S. Bank+2019-07-31-03`41`01
+U.S. Bank+2019-08-01-12`52`34
+U.S. Bank+2019-08-06-14`38`20
+U.S. Bank+2019-08-18-11`02`54
+U.S. Bank+2019-08-19-11`40`47
+U.S. Bank+2019-08-19-17`26`12
+Wells Fargo & Company+2020-06-07-10`48`40
+Wells Fargo & Company+2020-06-08-11`49`53
+Wells Fargo & Company+2020-06-08-12`36`07
+Wells Fargo & Company+2020-06-09-12`15`40
+Wells Fargo & Company+2020-06-10-10`11`38
+Wells Fargo & Company+2020-06-10-10`14`13
+Wells Fargo & Company+2020-06-10-10`14`29
+Wells Fargo & Company+2020-06-10-14`04`10
+Wells Fargo & Company+2020-06-10-15`24`46
+Wells Fargo & Company+2020-06-11-12`05`29
