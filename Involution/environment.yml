@@ -1,0 +1,10 @@
+# Historical reproduction environment (WSL2 / Ubuntu).
+# Exact versions other than Python and PaddlePaddle are not verified.
+name: env_involution
+channels:
+  - conda-forge
+dependencies:
+  - python=3.8.20
+  - pip
+  - pip:
+      - -r requirements.txt

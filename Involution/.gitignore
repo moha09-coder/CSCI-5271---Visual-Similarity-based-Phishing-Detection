@@ -1,0 +1,63 @@
+# Python / environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env_involution/
+.ipynb_checkpoints/
+
+# Editors / operating systems
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Secrets and machine-specific exports
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+requirements-lock.txt
+environment-lock.yml
+
+# Local data and model assets (share only after permission review)
+/data/*
+!/data/README.md
+/models/*
+!/models/README.md
+!/models/learned_weights.json
+/finetune277_models/
+/finetune277_new_models/
+/dataset/
+*.pdparams
+*.pdopt
+*.pdmodel
+*.pth
+*.pt
+*.ckpt
+*.onnx
+*.npy
+*.npz
+*.pkl
+
+# Generated experiment directories; copy approved summaries to results/
+/brand_evaluation_*/
+/component_overlap_*/
+/fusion_evaluation_*/
+/eval_*_similarity.csv
+/eval_*_component_similarity.csv
+**/reference_manifest.csv
+**/test_manifest.csv
+**/query_predictions.csv
+*.log
+
+# Local builds and archives
+build/
+dist/
+*.egg-info/
+*.zip
+*.tar.gz

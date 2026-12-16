@@ -1,0 +1,9 @@
+# Python 3.8 compatibility ranges; not a tested lockfile.
+# PaddlePaddle version used in the original experiment.
+paddlepaddle==3.0.0
+numpy>=1.24,<1.25
+pandas>=2.0,<2.1
+opencv-python>=4.8,<4.12
+scikit-learn>=1.2,<1.4
+scipy>=1.10,<1.11
+Pillow>=9,<11

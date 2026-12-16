@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "If you use this research repository, please cite the individual contribution and the original evaluation paper."
+title: "Involution Phishing Robustness: A Component Based Evaluation of Visual Brand Matching"
+type: software
+authors:
+  - family-names: Sankhla
+    given-names: Mayank
+    affiliation: University of Minnesota
+abstract: "Course research on visual brand matching using RGB and grayscale Involution embeddings, HOG, HSV, and experimental component fusion."
+keywords:
+  - phishing detection
+  - computer vision
+  - logo matching
+  - robustness evaluation
+  - feature fusion
+references:
+  - type: conference-paper
+    title: "Evaluating the Effectiveness and Robustness of Visual Similarity-based Phishing Detection Models"
+    authors:
+      - family-names: Ji
+        given-names: Fujiao
+      - family-names: Lee
+        given-names: Kiho
+      - family-names: Koo
+        given-names: Hyungjoon
+      - family-names: You
+        given-names: Wenhao
+      - family-names: Choo
+        given-names: Euijin
+      - family-names: Kim
+        given-names: Hyoungshick
+      - family-names: Kim
+        given-names: Doowon
+    collection-title: "34th USENIX Security Symposium (USENIX Security 25)"
+    year: 2025
+    start: 3201
+    end: 3220
+    url: https://arxiv.org/abs/2405.19598
