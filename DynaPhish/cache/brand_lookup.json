@@ -1,0 +1,891 @@
+{
+  "1&1 ionos": {
+    "domains": [
+      "wikipedia.org"
+    ],
+    "fetched": "2026-12-13T00:03:15.328817+00:00"
+  },
+  "absa group": {
+    "domains": [
+      "grokipedia.com",
+      "wikipedia.org",
+      "absa.africa",
+      "absa.co.za",
+      "linkedin.com",
+      "forbes.com"
+    ],
+    "fetched": "2026-12-13T00:05:58.537551+00:00"
+  },
+  "adobe": {
+    "domains": [
+      "wikipedia.org",
+      "grokipedia.com",
+      "adobe.com"
+    ],
+    "fetched": "2026-12-12T23:52:48.926497+00:00"
+  },
+  "alaska usa federal credit union": {
+    "domains": [
+      "wikipedia.org",
+      "globalcu.org",
+      "alaskausa.org",
+      "ncuso.org",
+      "branchspot.com"
+    ],
+    "fetched": "2026-12-13T00:06:08.280268+00:00"
+  },
+  "alibaba": {
+    "domains": [
+      "wikipedia.org",
+      "alibaba.com",
+      "alibabagroup.com",
+      "grokipedia.com"
+    ],
+    "fetched": "2026-12-13T00:06:43.483509+00:00"
+  },
+  "amazon": {
+    "domains": [
+      "grokipedia.com",
+      "amazon.com",
+      "amazon.jobs"
+    ],
+    "fetched": "2026-12-13T00:07:29.195196+00:00"
+  },
+  "american express": {
+    "domains": [
+      "wikipedia.org",
+      "grokipedia.com",
+      "americanexpress.com",
+      "chamberofcommerce.com",
+      "forbes.com"
+    ],
+    "fetched": "2026-12-13T00:07:32.904925+00:00"
+  },
+  "aol": {
+    "domains": [
+      "grokipedia.com",
+      "wikipedia.org",
+      "aol.com"
+    ],
+    "fetched": "2026-12-13T00:04:15.439890+00:00"
+  },
+  "apple": {
+    "domains": [
+      "grokipedia.com",
+      "wikipedia.org",
+      "apple.com"
+    ],
+    "fetched": "2026-12-12T23:51:39.910766+00:00"
+  },
+  "aruba s.p.a.": {
+    "domains": [
+      "grokipedia.com",
+      "wikipedia.org"
+    ],
+    "fetched": "2026-12-13T00:08:15.931416+00:00"
+  },
+  "asb bank limited": {
+    "domains": [
+      "wikipedia.org",
+      "asb.co.nz",
+      "companyhub.nz",
+      "service.gov.uk",
+      "bloomberg.com",
+      "companiesnz.com"
+    ],
+    "fetched": "2026-12-13T00:04:50.656551+00:00"
+  },
+  "at&t": {
+    "domains": [
+      "grokipedia.com",
+      "wikipedia.org",
+      "att.com",
+      "yahoo.com",
+      "facebook.com"
+    ],
+    "fetched": "2026-12-13T00:05:20.124292+00:00"
+  },
+  "banca sella": {
+    "domains": [
+      "grokipedia.com",
+      "wikipedia.org",
+      "sella.it",
+      "gruppobancasella.it",
+      "sellagroup.eu",
+      "linkedin.com"
+    ],
+    "fetched": "2026-12-13T00:09:47.653158+00:00"
+  },
+  "banco del estado de chile": {
+    "domains": [
+      "grokipedia.com"
+    ],
+    "fetched": "2026-12-13T00:10:26.268031+00:00"
+  },
+  "banco do brasil s.a": {
+    "domains": [
+      "wikipedia.org"
+    ],
+    "fetched": "2026-12-13T00:11:03.899535+00:00"
+  },
+  "bank of america": {
+    "domains": [
+      "grokipedia.com",
+      "wikipedia.org"
+    ],
+    "fetched": "2026-12-13T00:11:32.538165+00:00"
+  },
+  "bank of montreal": {
+    "domains": [
+      "wikipedia.org",
+      "bmo.com",
+      "grokipedia.com"
+    ],
+    "fetched": "2026-12-13T00:12:06.108937+00:00"
+  },
+  "barclays bank plc": {
+    "domains": [
+      "grokipedia.com",
+      "wikipedia.org"
+    ],
+    "fetched": "2026-12-13T00:12:37.774634+00:00"
+  },
+  "bnp paribas": {
+    "domains": [
+      "wikipedia.org",
+      "grokipedia.com",
+      "mabanque.bnpparibas",
+      "usa.bnpparibas",
+      "group.bnpparibas",
+      "bnpparibasfortis.be"
+    ],
+    "fetched": "2026-12-13T00:08:23.195559+00:00"
+  },
+  "bt group plc": {
+    "domains": [
+      "wikipedia.org",
+      "yahoo.com",
+      "reuters.com",
+      "service.gov.uk",
+      "bt.com"
+    ],
+    "fetched": "2026-12-13T00:09:24.198071+00:00"
+  },
+  "caixabank": {
+    "domains": [
+      "grokipedia.com",
+      "wikipedia.org",
+      "caixabank.es",
+      "caixabank.com",
+      "caixabank.cat"
+    ],
+    "fetched": "2026-12-13T00:13:19.794532+00:00"
+  },
+  "canadian imperial bank of commerce": {
+    "domains": [
+      "wikipedia.org",
+      "grokipedia.com",
+      "cibc.com",
+      "thecanadianencyclopedia.ca"
+    ],
+    "fetched": "2026-12-13T00:14:02.508925+00:00"
+  },
+  "capital one financial corporation": {
+    "domains": [
+      "wikipedia.org",
+      "capitalone.com",
+      "yahoo.com",
+      "stockanalysis.com"
+    ],
+    "fetched": "2026-12-13T00:14:51.038187+00:00"
+  },
+  "centurylink": {
+    "domains": [
+      "centurylink.com",
+      "centurylink.net",
+      "grokipedia.com",
+      "wikipedia.org"
+    ],
+    "fetched": "2026-12-13T00:15:35.776217+00:00"
+  },
+  "chase": {
+    "domains": [
+      "grokipedia.com",
+      "chase.com",
+      "jpmorgan.com"
+    ],
+    "fetched": "2026-12-12T23:49:50.550567+00:00"
+  },
+  "chase personal banking": {
+    "domains": [
+      "chase.com"
+    ],
+    "fetched": "2026-12-13T00:15:55.285822+00:00"
+  },
+  "chronopost international": {
+    "domains": [
+      "wikipedia.org",
+      "chronopost.fr",
+      "chronopost.ma",
+      "laposte.fr",
+      "parcelpath.com"
+    ],
+    "fetched": "2026-12-13T00:16:21.179953+00:00"
+  },
+  "citrix sharefile": {
+    "domains": [
+      "sharefile.com",
+      "rightsignature.com"
+    ],
+    "fetched": "2026-12-13T00:17:10.245095+00:00"
+  },
+  "comcast corporation": {
+    "domains": [
+      "wikipedia.org"
+    ],
+    "fetched": "2026-12-13T00:17:44.558255+00:00"
+  },
+  "commonwealth bank of australia": {
+    "domains": [
+      "wikipedia.org",
+      "commbank.com.au",
+      "theaufinance.com",
+      "baidu.com",
+      "bloomberg.com"
+    ],
+    "fetched": "2026-12-13T00:18:20.810494+00:00"
+  },
+  "cox communications": {
+    "domains": [
+      "wikipedia.org",
+      "grokipedia.com",
+      "cox.com",
+      "spectrum.com",
+      "coxenterprises.com",
+      "forbes.com"
+    ],
+    "fetched": "2026-12-13T00:18:24.346081+00:00"
+  },
+  "credit agricole s.a": {
+    "domains": [
+      "wikipedia.org",
+      "credit-agricole.com",
+      "credit-agricole.fr",
+      "thebanks.eu",
+      "ft.com",
+      "marketwatch.com"
+    ],
+    "fetched": "2026-12-13T00:18:36.361035+00:00"
+  },
+  "daum": {
+    "domains": [
+      "grokipedia.com",
+      "daum.net"
+    ],
+    "fetched": "2026-12-13T00:20:04.354101+00:00"
+  },
+  "desjardins": {
+    "domains": [
+      "wikipedia.org",
+      "grokipedia.com",
+      "desjardinsbank.com",
+      "desjardins.com"
+    ],
+    "fetched": "2026-12-13T00:21:04.887941+00:00"
+  },
+  "deutsche bank ag": {
+    "domains": [
+      "wikipedia.org"
+    ],
+    "fetched": "2026-12-13T00:21:33.220156+00:00"
+  },
+  "deutsche telekom": {
+    "domains": [
+      "wikipedia.org",
+      "grokipedia.com"
+    ],
+    "fetched": "2026-12-13T00:22:16.641145+00:00"
+  },
+  "dhl airways": {
+    "domains": [
+      "wikipedia.org",
+      "dhl.com",
+      "planespotters.net"
+    ],
+    "fetched": "2026-12-13T00:19:17.585488+00:00"
+  },
+  "dkb": {
+    "domains": [
+      "grokipedia.com"
+    ],
+    "fetched": "2026-12-13T00:57:11.221607+00:00"
+  },
+  "docusign": {
+    "domains": [
+      "wikipedia.org",
+      "grokipedia.com"
+    ],
+    "fetched": "2026-12-13T00:22:53.137530+00:00"
+  },
+  "dropbox": {
+    "domains": [
+      "grokipedia.com",
+      "wikipedia.org",
+      "dropbox.com",
+      "youtube.com",
+      "businessinsider.com",
+      "apple.com"
+    ],
+    "fetched": "2026-12-13T00:23:19.106178+00:00"
+  },
+  "ebay": {
+    "domains": [
+      "grokipedia.com",
+      "ebay.com",
+      "ebay.co.uk",
+      "ebay.es",
+      "wikipedia.org"
+    ],
+    "fetched": "2026-12-13T00:58:02.047204+00:00"
+  },
+  "etisalat": {
+    "domains": [
+      "wikipedia.org",
+      "grokipedia.com"
+    ],
+    "fetched": "2026-12-13T00:24:02.507687+00:00"
+  },
+  "facebook": {
+    "domains": [
+      "wikipedia.org",
+      "facebook.com",
+      "meta.com",
+      "grokipedia.com"
+    ],
+    "fetched": "2026-12-13T00:25:02.440644+00:00"
+  },
+  "godaddy": {
+    "domains": [
+      "grokipedia.com",
+      "wikipedia.org",
+      "godaddy.com",
+      "registry.godaddy",
+      "x.com",
+      "linkedin.com"
+    ],
+    "fetched": "2026-12-13T01:29:01.249451+00:00"
+  },
+  "google": {
+    "domains": [
+      "wikipedia.org",
+      "grokipedia.com",
+      "google.com",
+      "search.google",
+      "about.google",
+      "ai.google",
+      "blog.google"
+    ],
+    "fetched": "2026-12-13T00:25:43.024202+00:00"
+  },
+  "government of the united kingdom": {
+    "domains": [
+      "wikipedia.org",
+      "grokipedia.com",
+      "www.gov.uk",
+      "parliament.uk",
+      "britannica.com"
+    ],
+    "fetched": "2026-12-14T20:22:44.276175+00:00"
+  },
+  "grupo santander": {
+    "domains": [
+      "wikipedia.org",
+      "santander.com",
+      "santander.com.mx",
+      "santanderprivatebanking.com"
+    ],
+    "fetched": "2026-12-13T00:26:23.520620+00:00"
+  },
+  "halifax bank of scotland plc": {
+    "domains": [
+      "wikipedia.org",
+      "halifax.co.uk",
+      "bankofscotland.co.uk",
+      "britannica.com"
+    ],
+    "fetched": "2026-12-13T01:00:50.755226+00:00"
+  },
+  "hsbc bank": {
+    "domains": [
+      "wikipedia.org",
+      "grokipedia.com",
+      "hsbc.com",
+      "banklocationmaps.com"
+    ],
+    "fetched": "2026-12-13T00:27:10.736158+00:00"
+  },
+  "huntington bank": {
+    "domains": [
+      "grokipedia.com",
+      "wikipedia.org",
+      "huntington.com"
+    ],
+    "fetched": "2026-12-13T00:29:03.409493+00:00"
+  },
+  "ing": {
+    "domains": [
+      "grokipedia.com",
+      "ing.com",
+      "ing.com.au",
+      "ingwb.com",
+      "wikipedia.org"
+    ],
+    "fetched": "2026-12-13T00:29:35.722879+00:00"
+  },
+  "instagram": {
+    "domains": [
+      "wikipedia.org",
+      "grokipedia.com",
+      "instagram.com",
+      "x.com",
+      "facebook.com",
+      "meta.com"
+    ],
+    "fetched": "2026-12-13T00:30:54.817809+00:00"
+  },
+  "international card services b.v": {
+    "domains": [
+      "dnb.nl",
+      "icsbusiness.nl",
+      "thebanks.eu",
+      "linkedin.com",
+      "bloomberg.com",
+      "creditcard.nl"
+    ],
+    "fetched": "2026-12-13T01:02:37.284764+00:00"
+  },
+  "irs": {
+    "domains": [
+      "grokipedia.com"
+    ],
+    "fetched": "2026-12-13T00:30:21.053683+00:00"
+  },
+  "itau unibanco s.a": {
+    "domains": [
+      "wikipedia.org",
+      "itau.com.br",
+      "emis.com",
+      "bloomberg.com",
+      "banksdaily.com"
+    ],
+    "fetched": "2026-12-13T00:32:11.980948+00:00"
+  },
+  "la banque postale": {
+    "domains": [
+      "wikipedia.org",
+      "grokipedia.com",
+      "labanquepostale.fr",
+      "labanquepostale.com"
+    ],
+    "fetched": "2026-12-13T00:33:11.825654+00:00"
+  },
+  "lcl": {
+    "domains": [
+      "clevelandclinic.org",
+      "orthospecialistsjacksonville.com",
+      "drrobertlaprademd.com",
+      "corycalendinemd.com",
+      "pennmedicine.org",
+      "orthotexas.com",
+      "alberta.ca",
+      "chicagosportsdoctor.com",
+      "youtube.com",
+      "nih.gov"
+    ],
+    "fetched": "2026-12-14T20:22:21.425318+00:00"
+  },
+  "linkedin corporation": {
+    "domains": [
+      "wikipedia.org"
+    ],
+    "fetched": "2026-12-13T00:34:08.653756+00:00"
+  },
+  "lloyds tsb group": {
+    "domains": [
+      "wikipedia.org",
+      "grokipedia.com",
+      "lloydsbankinggroup.com",
+      "lloydsbank.com",
+      "baidu.com",
+      "company-histories.com"
+    ],
+    "fetched": "2026-12-13T00:34:26.423648+00:00"
+  },
+  "m & t bank coporation": {
+    "domains": [
+      "wikipedia.org"
+    ],
+    "fetched": "2026-12-13T00:35:11.042757+00:00"
+  },
+  "mdpd": {
+    "domains": [
+      "wikipedia.org"
+    ],
+    "fetched": "2026-12-13T00:58:32.055450+00:00"
+  },
+  "meridian credit union": {
+    "domains": [
+      "grokipedia.com",
+      "wikipedia.org",
+      "mymeridiancu.org",
+      "mymeridiantrust.com",
+      "meridiancu.ca",
+      "ncuso.org",
+      "meridianmutualfcu.com",
+      "joinmeridian.com"
+    ],
+    "fetched": "2026-12-13T00:35:34.297509+00:00"
+  },
+  "microsoft": {
+    "domains": [
+      "wikipedia.org",
+      "grokipedia.com",
+      "microsoft.com"
+    ],
+    "fetched": "2026-12-12T23:47:20.926649+00:00"
+  },
+  "national australia bank limited": {
+    "domains": [
+      "wikipedia.org",
+      "nab.com.au",
+      "theaufinance.com",
+      "afr.com",
+      "bloomberg.com"
+    ],
+    "fetched": "2026-12-13T00:35:59.027628+00:00"
+  },
+  "national bank of canada": {
+    "domains": [
+      "grokipedia.com",
+      "wikipedia.org",
+      "nbc.ca",
+      "bankofcanada.ca"
+    ],
+    "fetched": "2026-12-13T00:36:59.368819+00:00"
+  },
+  "naver": {
+    "domains": [
+      "grokipedia.com",
+      "wikipedia.org"
+    ],
+    "fetched": "2026-12-13T00:37:41.376532+00:00"
+  },
+  "navy federal credit union": {
+    "domains": [
+      "wikipedia.org",
+      "grokipedia.com",
+      "navyfederal.org"
+    ],
+    "fetched": "2026-12-13T00:38:28.518409+00:00"
+  },
+  "nedbank limited": {
+    "domains": [
+      "wikipedia.org",
+      "grokipedia.com",
+      "nedbank.co.za",
+      "service.gov.uk",
+      "bloomberg.com",
+      "emis.com"
+    ],
+    "fetched": "2026-12-13T00:38:45.214855+00:00"
+  },
+  "netflix": {
+    "domains": [
+      "grokipedia.com",
+      "netflix.com",
+      "netflix.net",
+      "nytimes.com",
+      "wikipedia.org"
+    ],
+    "fetched": "2026-12-12T23:48:06.112780+00:00"
+  },
+  "nordea": {
+    "domains": [
+      "wikipedia.org",
+      "grokipedia.com",
+      "nordea.com",
+      "nordea.fi",
+      "nordea.no",
+      "nordea.dk"
+    ],
+    "fetched": "2026-12-13T00:58:50.681141+00:00"
+  },
+  "orange": {
+    "domains": [
+      "grokipedia.com",
+      "wikipedia.org"
+    ],
+    "fetched": "2026-12-13T00:39:56.292485+00:00"
+  },
+  "paypal": {
+    "domains": [
+      "wikipedia.org",
+      "paypal.com"
+    ],
+    "fetched": "2026-12-12T23:46:06.793161+00:00"
+  },
+  "postfinance": {
+    "domains": [
+      "wikipedia.org",
+      "grokipedia.com",
+      "postfinance.ch",
+      "x.com",
+      "forbes.com"
+    ],
+    "fetched": "2026-12-13T00:40:35.538288+00:00"
+  },
+  "rackspace": {
+    "domains": [
+      "wikipedia.org",
+      "rackspace.com",
+      "grokipedia.com"
+    ],
+    "fetched": "2026-12-13T00:41:40.300067+00:00"
+  },
+  "raiffeisen bank s.a.": {
+    "domains": [
+      "wikipedia.org",
+      "thebanks.eu",
+      "rbinternational.com",
+      "emis.com",
+      "raiffeisen-kosovo.com",
+      "rb.cz"
+    ],
+    "fetched": "2026-12-13T00:41:56.485052+00:00"
+  },
+  "rakuten": {
+    "domains": [
+      "wikipedia.org",
+      "grokipedia.com",
+      "rakuten.com"
+    ],
+    "fetched": "2026-12-13T00:43:00.881960+00:00"
+  },
+  "rbc royal bank": {
+    "domains": [
+      "grokipedia.com",
+      "rbcroyalbank.com",
+      "rbcbank.com",
+      "rbc.com",
+      "wikipedia.org"
+    ],
+    "fetched": "2026-12-13T00:40:49.598800+00:00"
+  },
+  "runescape": {
+    "domains": [
+      "runescape.com",
+      "jagex.com",
+      "wikipedia.org",
+      "grokipedia.com"
+    ],
+    "fetched": "2026-12-13T00:43:40.392799+00:00"
+  },
+  "santander": {
+    "domains": [
+      "grokipedia.com",
+      "santanderconsumerusa.com",
+      "santander.com",
+      "santander.co.uk",
+      "santanderbank.com",
+      "bancosantander.es"
+    ],
+    "fetched": "2026-12-12T23:52:11.617572+00:00"
+  },
+  "scotiabank": {
+    "domains": [
+      "wikipedia.org",
+      "grokipedia.com",
+      "scotiabank.com",
+      "scotiabank.com.mx"
+    ],
+    "fetched": "2026-12-13T00:45:30.619429+00:00"
+  },
+  "smbc": {
+    "domains": [
+      "grokipedia.com"
+    ],
+    "fetched": "2026-12-13T00:44:39.470394+00:00"
+  },
+  "societe generale": {
+    "domains": [
+      "wikipedia.org",
+      "grokipedia.com",
+      "societegenerale.com"
+    ],
+    "fetched": "2026-12-13T00:46:10.961225+00:00"
+  },
+  "spark new zealand": {
+    "domains": [
+      "wikipedia.org",
+      "grokipedia.com",
+      "spark.co.nz",
+      "sparknz.co.nz",
+      "datacenters.com"
+    ],
+    "fetched": "2026-12-13T00:46:26.821921+00:00"
+  },
+  "sparkasse bank": {
+    "domains": [
+      "grokipedia.com",
+      "wikipedia.org",
+      "sparkasse.de",
+      "sbm.bank",
+      "sparkasse.at",
+      "berliner-sparkasse.de",
+      "sparkasse-essen.de"
+    ],
+    "fetched": "2026-12-13T00:46:39.300624+00:00"
+  },
+  "spotify": {
+    "domains": [
+      "wikipedia.org",
+      "grokipedia.com",
+      "spotify.com"
+    ],
+    "fetched": "2026-12-13T00:47:30.479030+00:00"
+  },
+  "square": {
+    "domains": [
+      "wikipedia.org",
+      "grokipedia.com",
+      "squareup.com"
+    ],
+    "fetched": "2026-12-13T00:48:32.344300+00:00"
+  },
+  "stripe": {
+    "domains": [
+      "grokipedia.com",
+      "stripe.com"
+    ],
+    "fetched": "2026-12-13T00:49:31.570198+00:00"
+  },
+  "suntrust bank": {
+    "domains": [
+      "grokipedia.com",
+      "wikipedia.org"
+    ],
+    "fetched": "2026-12-13T00:50:07.029856+00:00"
+  },
+  "talktalk communications": {
+    "domains": [
+      "wikipedia.org",
+      "talktalk.co.uk",
+      "talktalk.com",
+      "talktalkgroup.com"
+    ],
+    "fetched": "2026-12-13T00:51:38.648760+00:00"
+  },
+  "td bank group": {
+    "domains": [
+      "wikipedia.org",
+      "td.com",
+      "tdbank.com",
+      "forbes.com"
+    ],
+    "fetched": "2026-12-13T00:50:43.832725+00:00"
+  },
+  "tsb bank limited": {
+    "domains": [
+      "wikipedia.org"
+    ],
+    "fetched": "2026-12-14T20:21:38.374267+00:00"
+  },
+  "unicredit bank aktiengesellschaft": {
+    "domains": [
+      "wikipedia.org"
+    ],
+    "fetched": "2026-12-13T00:52:14.125401+00:00"
+  },
+  "united services automobile association": {
+    "domains": [
+      "wikipedia.org",
+      "ebsco.com",
+      "insuranceproviders.com",
+      "uasprotected.com",
+      "usaa.com",
+      "usaajobs.com"
+    ],
+    "fetched": "2026-12-13T00:52:49.730363+00:00"
+  },
+  "verizon wireless": {
+    "domains": [
+      "wikipedia.org",
+      "grokipedia.com",
+      "verizonwireless.com",
+      "verizon.com"
+    ],
+    "fetched": "2026-12-13T00:53:47.808356+00:00"
+  },
+  "webmail provider": {
+    "domains": [
+      "wikipedia.org",
+      "grokipedia.com",
+      "techradar.com",
+      "mailmodo.com",
+      "getresponse.com",
+      "clean.email",
+      "namecheap.com",
+      "lifewire.com"
+    ],
+    "fetched": "2026-12-14T20:20:51.521734+00:00"
+  },
+  "wells fargo & company": {
+    "domains": [
+      "wikipedia.org",
+      "grokipedia.com"
+    ],
+    "fetched": "2026-12-13T00:55:30.054113+00:00"
+  },
+  "wetransfer": {
+    "domains": [
+      "wikipedia.org",
+      "grokipedia.com"
+    ],
+    "fetched": "2026-12-13T00:54:42.591364+00:00"
+  },
+  "whatsapp": {
+    "domains": [
+      "wikipedia.org",
+      "grokipedia.com",
+      "whatsapp.com",
+      "wa.me",
+      "x.com",
+      "google.com"
+    ],
+    "fetched": "2026-12-14T20:22:12.393623+00:00"
+  },
+  "yahoo!": {
+    "domains": [
+      "wikipedia.org",
+      "grokipedia.com"
+    ],
+    "fetched": "2026-12-13T00:56:28.151398+00:00"
+  },
+  "youtube": {
+    "domains": [
+      "wikipedia.org",
+      "grokipedia.com"
+    ],
+    "fetched": "2026-12-13T01:00:03.900274+00:00"
+  },
+  "zoopla": {
+    "domains": [
+      "grokipedia.com",
+      "wikipedia.org",
+      "zoopla.co.uk",
+      "youtube.com",
+      "linkedin.com"
+    ],
+    "fetched": "2026-12-14T20:22:00.973612+00:00"
+  }
+}

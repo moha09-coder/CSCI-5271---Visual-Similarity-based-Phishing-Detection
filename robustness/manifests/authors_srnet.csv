@@ -1,0 +1,42 @@
+scr_path,domain,brand,html_path,folder
+authors_srnet/adobe.png,https://www.adobe-login.com/,Adobe,../../../PhishingEval/data/crawl_benign/adobe/login.html,adobe
+authors_srnet/alibaba.png,https://www.alibaba-login.com/,Alibaba,../../../PhishingEval/data/crawl_benign/alibaba/login.html,alibaba
+authors_srnet/ameli.png,https://www.canadalife-login.com/,ameli_fr,../../../PhishingEval/data/crawl_benign/ameli/login.html,ameli
+authors_srnet/bancoestado.png,https://www.bancoestado-login.cl/,Banco del Estado de Chile,../../../PhishingEval/data/crawl_benign/bancoestado/login.html,bancoestado
+authors_srnet/bankofamerica.png,https://www.bankofamerica-login.com/,Bank of America,../../../PhishingEval/data/crawl_benign/bankofamerica/login.html,bankofamerica
+authors_srnet/barclays.png,https://www.home-login.barclays/,barclays,../../../PhishingEval/data/crawl_benign/barclays/login.html,barclays
+authors_srnet/bing.png,https://www.bing-login.com/,ms_bing,../../../PhishingEval/data/crawl_benign/bing/login.html,bing
+authors_srnet/bmo.png,https://www.bmo-login.com/,Bank of Montreal,../../../PhishingEval/data/crawl_benign/bmo/login.html,bmo
+authors_srnet/BNP.png,https://www.group-login.bnpparibas/,BNP Paribas,../../../PhishingEval/data/crawl_benign/BNP/login.html,BNP
+authors_srnet/caixabank.png,https://www.caixabank-login.com/,CaixaBank,../../../PhishingEval/data/crawl_benign/caixabank/login.html,caixabank
+authors_srnet/CenturyLink.png,https://www.centurylink-login.com/,CenturyLink,../../../PhishingEval/data/crawl_benign/CenturyLink/login.html,CenturyLink
+authors_srnet/chase.png,https://www.chase-login.com/,Chase Personal Banking,../../../PhishingEval/data/crawl_benign/chase/login.html,chase
+authors_srnet/ChronopostInternational.png,https://www.chronopost-login.fr/,Chronopost International,../../../PhishingEval/data/crawl_benign/ChronopostInternational/login.html,ChronopostInternational
+authors_srnet/cibc.png,https://www.cibc-login.com/,Canadian Imperial Bank of Commerce,../../../PhishingEval/data/crawl_benign/cibc/login.html,cibc
+authors_srnet/comcast.png,https://www.comcast-login.com/,Comcast Corporation,../../../PhishingEval/data/crawl_benign/comcast/login.html,comcast
+authors_srnet/CommonwealthBankofAustralia.png,https://www.commbank-login.com.au/,Commonwealth Bank of Australia,../../../PhishingEval/data/crawl_benign/CommonwealthBankofAustralia/login.html,CommonwealthBankofAustralia
+authors_srnet/CreditSuisse.png,https://www.credit-suisse-login.com/,Credit Suisse AG,../../../PhishingEval/data/crawl_benign/CreditSuisse/login.html,CreditSuisse
+authors_srnet/desjardins.png,https://www.desjardins-login.com/,Desjardins,../../../PhishingEval/data/crawl_benign/desjardins/login.html,desjardins
+authors_srnet/docusign.png,https://www.docusign-login.com/,DocuSign,../../../PhishingEval/data/crawl_benign/docusign/login.html,docusign
+authors_srnet/dropbox.png,https://www.dropbox-login.com/,Dropbox,../../../PhishingEval/data/crawl_benign/dropbox/login.html,dropbox
+authors_srnet/fifththirdbank.png,https://www.53-login.com/,Fifth Third Bank,../../../PhishingEval/data/crawl_benign/fifththirdbank/login.html,fifththirdbank
+authors_srnet/godaddy.png,https://www.godaddy-login.com/,GoDaddy,../../../PhishingEval/data/crawl_benign/godaddy/login.html,godaddy
+authors_srnet/hsbc.png,https://www.hsbc-login.com/,HSBC Bank,../../../PhishingEval/data/crawl_benign/hsbc/login.html,hsbc
+authors_srnet/huntington.png,https://www.huntington-login.com/,Huntington Bank,../../../PhishingEval/data/crawl_benign/huntington/login.html,huntington
+authors_srnet/ING.png,https://www.ing-login.com/,ING,../../../PhishingEval/data/crawl_benign/ING/login.html,ING
+authors_srnet/irs.png,https://www.irs-login.gov/,IRS,../../../PhishingEval/data/crawl_benign/irs/login.html,irs
+authors_srnet/linkedin.png,https://www.linkedin-login.com/,LinkedIn Corporation,../../../PhishingEval/data/crawl_benign/linkedin/login.html,linkedin
+authors_srnet/lloydsbank.png,https://www.lloydsbank-login.co.uk/,Lloyds TSB Group,../../../PhishingEval/data/crawl_benign/lloydsbank/login.html,lloydsbank
+authors_srnet/office.png,https://www.office-login.com/,Office365,../../../PhishingEval/data/crawl_benign/office/login.html,office
+authors_srnet/runescape.png,https://www.runescape-login.com/,RuneScape,../../../PhishingEval/data/crawl_benign/runescape/login.html,runescape
+authors_srnet/santander.png,https://www.santanderbank-login.com/,Grupo Santander,../../../PhishingEval/data/crawl_benign/santander/login.html,santander
+authors_srnet/sparkasse.png,https://www.sparkasse-login.de/,Sparkasse Bank,../../../PhishingEval/data/crawl_benign/sparkasse/login.html,sparkasse
+authors_srnet/spark.png,https://www.spark-login.co.nz/,Spark New Zealand,../../../PhishingEval/data/crawl_benign/spark/login.html,spark
+authors_srnet/spotify.png,https://www.spotify-login.com/,Spotify,../../../PhishingEval/data/crawl_benign/spotify/login.html,spotify
+authors_srnet/squarebank.png,https://www.squareup-login.com/,Square,../../../PhishingEval/data/crawl_benign/squarebank/login.html,squarebank
+authors_srnet/steam.png,https://www.steampowered-login.com/,Steam,../../../PhishingEval/data/crawl_benign/steam/login.html,steam
+authors_srnet/SunTrustBank.png,https://www.truist-login.com/,SunTrust Bank,../../../PhishingEval/data/crawl_benign/SunTrustBank/login.html,SunTrustBank
+authors_srnet/UniCredit.png,https://www.unicreditgroup-login.eu/,UniCredit Bank Aktiengesellschaft,../../../PhishingEval/data/crawl_benign/UniCredit/login.html,UniCredit
+authors_srnet/walmart.png,https://www.walmart-login.com/,walmart,../../../PhishingEval/data/crawl_benign/walmart/login.html,walmart
+authors_srnet/whatsapp.png,https://www.whatsapp-login.com/,WhatsApp,../../../PhishingEval/data/crawl_benign/whatsapp/login.html,whatsapp
+authors_srnet/youtube.png,https://www.youtube-login.com/,youtube,../../../PhishingEval/data/crawl_benign/youtube/login.html,youtube
