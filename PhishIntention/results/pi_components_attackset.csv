@@ -1,79 +1,53 @@
-scr_path,brand,attack,phish_orig,phish_new,raw_brand,correct_new,tta_angle
-apwg_sample_4190/2023-07/2023-07-07/2023-07-07-104509.png,Microsoft,url_brand_label_other_tld,0,1,Microsoft,1,
-apwg_sample_4190/2023-07/2023-07-07/2023-07-07-104509.png,Microsoft,url_brand_subdomain,1,1,Microsoft,1,
-apwg_sample_4190/2023-07/2023-07-07/2023-07-07-104509.png,Microsoft,rot_45,0,1,Microsoft,1,-45
-apwg_sample_4190/2022-11/2022-11-17/2022-11-17-18532.png,AT&T,url_brand_label_other_tld,0,1,AT&T,1,
-apwg_sample_4190/2022-11/2022-11-17/2022-11-17-18532.png,AT&T,url_brand_subdomain,1,1,AT&T,1,
-apwg_sample_4190/2022-11/2022-11-17/2022-11-17-18532.png,AT&T,rot_45,0,0,,0,
-apwg_sample_4190/2021-10/2021-10-20/2021-10-20-146094.png,DHL,url_brand_label_other_tld,0,1,DHL Airways,1,
-apwg_sample_4190/2021-10/2021-10-20/2021-10-20-146094.png,DHL,url_brand_subdomain,1,1,DHL Airways,1,
-apwg_sample_4190/2021-10/2021-10-20/2021-10-20-146094.png,DHL,rot_45,0,0,,0,
-apwg_sample_4190/2021-09/2021-09-16/2021-09-16-1113.png,Amazon,url_brand_label_other_tld,0,1,Amazon,1,
-apwg_sample_4190/2021-09/2021-09-16/2021-09-16-1113.png,Amazon,url_brand_subdomain,1,1,Amazon,1,
-apwg_sample_4190/2021-09/2021-09-16/2021-09-16-1113.png,Amazon,rot_45,0,1,Amazon,1,-45
-apwg_sample_4190/2022-11/2022-11-04/2022-11-04-202404.png,Deutsche Bank AG,url_brand_label_other_tld,0,1,Deutsche Bank AG,1,
-apwg_sample_4190/2022-11/2022-11-04/2022-11-04-202404.png,Deutsche Bank AG,url_brand_subdomain,1,1,Deutsche Bank AG,1,
-apwg_sample_4190/2022-11/2022-11-04/2022-11-04-202404.png,Deutsche Bank AG,rot_45,0,0,,0,
-apwg_sample_4190/2022-08/2022-08-30/2022-08-30-214025.png,AOL,url_brand_label_other_tld,0,1,AOL,1,
-apwg_sample_4190/2022-08/2022-08-30/2022-08-30-214025.png,AOL,url_brand_subdomain,1,1,AOL,1,
-apwg_sample_4190/2022-08/2022-08-30/2022-08-30-214025.png,AOL,rot_45,0,0,,0,
-apwg_sample_4190/2022-01/2022-01-13/2022-01-13-6948.png,"Rakuten Group, Inc.",url_brand_label_other_tld,0,1,Rakuten,1,
-apwg_sample_4190/2022-01/2022-01-13/2022-01-13-6948.png,"Rakuten Group, Inc.",url_brand_subdomain,1,1,Rakuten,1,
-apwg_sample_4190/2022-01/2022-01-13/2022-01-13-6948.png,"Rakuten Group, Inc.",rot_45,0,0,,0,
-apwg_sample_4190/2021-07/2021-07-30/2021-07-30-21826.png,ING Group,url_brand_label_other_tld,0,1,ING,1,
-apwg_sample_4190/2021-07/2021-07-30/2021-07-30-21826.png,ING Group,url_brand_subdomain,1,1,ING,1,
-apwg_sample_4190/2021-07/2021-07-30/2021-07-30-21826.png,ING Group,rot_45,0,1,ING,1,-45
-apwg_sample_4190/2021-10/2021-10-23/2021-10-23-143913.png,Instagram,url_brand_label_other_tld,0,1,Instagram,1,
-apwg_sample_4190/2021-10/2021-10-23/2021-10-23-143913.png,Instagram,url_brand_subdomain,1,1,Instagram,1,
-apwg_sample_4190/2021-10/2021-10-23/2021-10-23-143913.png,Instagram,rot_45,0,1,Instagram,1,-45
-apwg_sample_4190/2021-07/2021-07-15/2021-07-15-20732.png,UniCredit,url_brand_label_other_tld,0,1,UniCredit Bank Aktiengesellschaft,1,
-apwg_sample_4190/2021-07/2021-07-15/2021-07-15-20732.png,UniCredit,url_brand_subdomain,1,1,UniCredit Bank Aktiengesellschaft,1,
-apwg_sample_4190/2021-07/2021-07-15/2021-07-15-20732.png,UniCredit,rot_45,0,0,,0,
-apwg_sample_4190/2022-09/2022-09-09/2022-09-09-131680.png,M&T Bank Corporation,url_brand_label_other_tld,0,1,M & T Bank Coporation,1,
-apwg_sample_4190/2022-09/2022-09-09/2022-09-09-131680.png,M&T Bank Corporation,url_brand_subdomain,1,1,M & T Bank Coporation,1,
-apwg_sample_4190/2022-09/2022-09-09/2022-09-09-131680.png,M&T Bank Corporation,rot_45,0,0,,0,
-apwg_sample_4190/2021-07/2021-07-28/2021-07-28-25722.png,PayPal,url_brand_label_other_tld,0,1,PayPal,1,
-apwg_sample_4190/2021-07/2021-07-28/2021-07-28-25722.png,PayPal,url_brand_subdomain,1,1,PayPal,1,
-apwg_sample_4190/2021-07/2021-07-28/2021-07-28-25722.png,PayPal,rot_45,0,1,PayPal,1,-45
-apwg_sample_4190/2021-07/2021-07-20/2021-07-20-882.png,Facebook,url_brand_label_other_tld,0,1,Facebook,1,
-apwg_sample_4190/2021-07/2021-07-20/2021-07-20-882.png,Facebook,url_brand_subdomain,1,1,Facebook,1,
-apwg_sample_4190/2021-07/2021-07-20/2021-07-20-882.png,Facebook,rot_45,0,0,,0,
-apwg_sample_4190/2022-11/2022-11-07/2022-11-07-257991.png,Netflix,url_brand_label_other_tld,0,1,Netflix,1,
-apwg_sample_4190/2022-11/2022-11-07/2022-11-07-257991.png,Netflix,url_brand_subdomain,1,1,Netflix,1,
-apwg_sample_4190/2022-11/2022-11-07/2022-11-07-257991.png,Netflix,rot_45,0,0,,0,
-apwg_sample_4190/2023-05/2023-05-26/2023-05-26-35300.png,LinkedIn,url_brand_label_other_tld,0,1,LinkedIn Corporation,1,
-apwg_sample_4190/2023-05/2023-05-26/2023-05-26-35300.png,LinkedIn,url_brand_subdomain,1,1,LinkedIn Corporation,1,
-apwg_sample_4190/2023-05/2023-05-26/2023-05-26-35300.png,LinkedIn,rot_45,0,1,LinkedIn Corporation,1,-45
-apwg_sample_4190/2021-10/2021-10-15/2021-10-15-211161.png,Outlook,url_brand_label_other_tld,0,1,Microsoft,1,
-apwg_sample_4190/2021-10/2021-10-15/2021-10-15-211161.png,Outlook,url_brand_subdomain,1,1,Microsoft,1,
-apwg_sample_4190/2021-10/2021-10-15/2021-10-15-211161.png,Outlook,rot_45,0,1,Microsoft,1,-45
-apwg_sample_4190/2021-10/2021-10-21/2021-10-21-183688.png,Orange,url_brand_label_other_tld,0,1,Orange,1,
-apwg_sample_4190/2021-10/2021-10-21/2021-10-21-183688.png,Orange,url_brand_subdomain,1,1,Orange,1,
-apwg_sample_4190/2021-10/2021-10-21/2021-10-21-183688.png,Orange,rot_45,0,0,,0,
-apwg_sample_4190/2021-10/2021-10-30/2021-10-30-133943.png,Wells Fargo Bank,url_brand_label_other_tld,0,1,Wells Fargo & Company,1,
-apwg_sample_4190/2021-10/2021-10-30/2021-10-30-133943.png,Wells Fargo Bank,url_brand_subdomain,1,1,Wells Fargo & Company,1,
-apwg_sample_4190/2021-10/2021-10-30/2021-10-30-133943.png,Wells Fargo Bank,rot_45,0,1,Wells Fargo & Company,1,-45
-apwg_sample_4190/2021-10/2021-10-27/2021-10-27-64209.png,Chase Bank,url_brand_label_other_tld,0,1,Chase Personal Banking,1,
-apwg_sample_4190/2021-10/2021-10-27/2021-10-27-64209.png,Chase Bank,url_brand_subdomain,1,1,Chase Personal Banking,1,
-apwg_sample_4190/2021-10/2021-10-27/2021-10-27-64209.png,Chase Bank,rot_45,0,1,Chase Personal Banking,1,-45
-apwg_sample_4190/2021-08/2021-08-29/2021-08-29-53668.png,Credit Agricole,url_brand_label_other_tld,0,1,Credit Agricole S.A,1,
-apwg_sample_4190/2021-08/2021-08-29/2021-08-29-53668.png,Credit Agricole,url_brand_subdomain,1,1,Credit Agricole S.A,1,
-apwg_sample_4190/2021-08/2021-08-29/2021-08-29-53668.png,Credit Agricole,rot_45,0,0,,0,
-apwg_sample_4190/2022-01/2022-01-17/2022-01-17-8620.png,Apple,url_brand_label_other_tld,0,1,Apple,1,
-apwg_sample_4190/2022-01/2022-01-17/2022-01-17-8620.png,Apple,url_brand_subdomain,1,1,Apple,1,
-apwg_sample_4190/2022-01/2022-01-17/2022-01-17-8620.png,Apple,rot_45,0,1,Apple,1,-45
-apwg_sample_4190/2021-10/2021-10-13/2021-10-13-33580.png,"Rackspace Technology, Inc.",url_brand_label_other_tld,0,1,Rackspace,1,
-apwg_sample_4190/2021-10/2021-10-13/2021-10-13-33580.png,"Rackspace Technology, Inc.",url_brand_subdomain,1,1,Rackspace,1,
-apwg_sample_4190/2021-10/2021-10-13/2021-10-13-33580.png,"Rackspace Technology, Inc.",rot_45,0,0,,0,
-apwg_sample_4190/2021-11/2021-11-29/2021-11-29-116113.png,Yahoo,url_brand_label_other_tld,0,1,Yahoo!,1,
-apwg_sample_4190/2021-11/2021-11-29/2021-11-29-116113.png,Yahoo,url_brand_subdomain,1,1,Yahoo!,1,
-apwg_sample_4190/2021-11/2021-11-29/2021-11-29-116113.png,Yahoo,rot_45,0,0,,0,
-apwg_sample_4190/2021-07/2021-07-18/2021-07-18-14771.png,Halifax,url_brand_label_other_tld,0,1,Halifax Bank of Scotland Plc,1,
-apwg_sample_4190/2021-07/2021-07-18/2021-07-18-14771.png,Halifax,url_brand_subdomain,1,1,Halifax Bank of Scotland Plc,1,
-apwg_sample_4190/2021-07/2021-07-18/2021-07-18-14771.png,Halifax,rot_45,0,0,,0,
-apwg_sample_4190/2022-03/2022-03-31/2022-03-31-46954.png,Adobe,url_brand_label_other_tld,0,1,Adobe,1,
-apwg_sample_4190/2022-03/2022-03-31/2022-03-31-46954.png,Adobe,url_brand_subdomain,1,1,Adobe,1,
-apwg_sample_4190/2022-03/2022-03-31/2022-03-31-46954.png,Adobe,rot_45,0,1,Adobe,1,-45
-apwg_sample_4190/2021-08/2021-08-09/2021-08-09-38698.png,International Card Services,url_brand_label_other_tld,0,1,International Card Services B.V,1,
-apwg_sample_4190/2021-08/2021-08-09/2021-08-09-38698.png,International Card Services,url_brand_subdomain,1,1,International Card Services B.V,1,
-apwg_sample_4190/2021-08/2021-08-09/2021-08-09-38698.png,International Card Services,rot_45,0,1,International Card Services B.V,1,-45
+scr_path,brand,attack,phish_orig,phish_new,raw_brand,correct_new
+apwg_sample_4190/2023-07/2023-07-07/2023-07-07-104509.png,Microsoft,url_brand_label_other_tld,0,1,Microsoft,1
+apwg_sample_4190/2023-07/2023-07-07/2023-07-07-104509.png,Microsoft,url_brand_subdomain,1,1,Microsoft,1
+apwg_sample_4190/2022-11/2022-11-17/2022-11-17-18532.png,AT&T,url_brand_label_other_tld,0,1,AT&T,1
+apwg_sample_4190/2022-11/2022-11-17/2022-11-17-18532.png,AT&T,url_brand_subdomain,1,1,AT&T,1
+apwg_sample_4190/2021-10/2021-10-20/2021-10-20-146094.png,DHL,url_brand_label_other_tld,0,1,DHL Airways,1
+apwg_sample_4190/2021-10/2021-10-20/2021-10-20-146094.png,DHL,url_brand_subdomain,1,1,DHL Airways,1
+apwg_sample_4190/2021-09/2021-09-16/2021-09-16-1113.png,Amazon,url_brand_label_other_tld,0,1,Amazon,1
+apwg_sample_4190/2021-09/2021-09-16/2021-09-16-1113.png,Amazon,url_brand_subdomain,1,1,Amazon,1
+apwg_sample_4190/2022-11/2022-11-04/2022-11-04-202404.png,Deutsche Bank AG,url_brand_label_other_tld,0,1,Deutsche Bank AG,1
+apwg_sample_4190/2022-11/2022-11-04/2022-11-04-202404.png,Deutsche Bank AG,url_brand_subdomain,1,1,Deutsche Bank AG,1
+apwg_sample_4190/2022-08/2022-08-30/2022-08-30-214025.png,AOL,url_brand_label_other_tld,0,1,AOL,1
+apwg_sample_4190/2022-08/2022-08-30/2022-08-30-214025.png,AOL,url_brand_subdomain,1,1,AOL,1
+apwg_sample_4190/2022-01/2022-01-13/2022-01-13-6948.png,"Rakuten Group, Inc.",url_brand_label_other_tld,0,1,Rakuten,1
+apwg_sample_4190/2022-01/2022-01-13/2022-01-13-6948.png,"Rakuten Group, Inc.",url_brand_subdomain,1,1,Rakuten,1
+apwg_sample_4190/2021-07/2021-07-30/2021-07-30-21826.png,ING Group,url_brand_label_other_tld,0,1,ING,1
+apwg_sample_4190/2021-07/2021-07-30/2021-07-30-21826.png,ING Group,url_brand_subdomain,1,1,ING,1
+apwg_sample_4190/2021-10/2021-10-23/2021-10-23-143913.png,Instagram,url_brand_label_other_tld,0,1,Instagram,1
+apwg_sample_4190/2021-10/2021-10-23/2021-10-23-143913.png,Instagram,url_brand_subdomain,1,1,Instagram,1
+apwg_sample_4190/2021-07/2021-07-15/2021-07-15-20732.png,UniCredit,url_brand_label_other_tld,0,1,UniCredit Bank Aktiengesellschaft,1
+apwg_sample_4190/2021-07/2021-07-15/2021-07-15-20732.png,UniCredit,url_brand_subdomain,1,1,UniCredit Bank Aktiengesellschaft,1
+apwg_sample_4190/2022-09/2022-09-09/2022-09-09-131680.png,M&T Bank Corporation,url_brand_label_other_tld,0,1,M & T Bank Coporation,1
+apwg_sample_4190/2022-09/2022-09-09/2022-09-09-131680.png,M&T Bank Corporation,url_brand_subdomain,1,1,M & T Bank Coporation,1
+apwg_sample_4190/2021-07/2021-07-28/2021-07-28-25722.png,PayPal,url_brand_label_other_tld,0,1,PayPal,1
+apwg_sample_4190/2021-07/2021-07-28/2021-07-28-25722.png,PayPal,url_brand_subdomain,1,1,PayPal,1
+apwg_sample_4190/2021-07/2021-07-20/2021-07-20-882.png,Facebook,url_brand_label_other_tld,0,1,Facebook,1
+apwg_sample_4190/2021-07/2021-07-20/2021-07-20-882.png,Facebook,url_brand_subdomain,1,1,Facebook,1
+apwg_sample_4190/2022-11/2022-11-07/2022-11-07-257991.png,Netflix,url_brand_label_other_tld,0,1,Netflix,1
+apwg_sample_4190/2022-11/2022-11-07/2022-11-07-257991.png,Netflix,url_brand_subdomain,1,1,Netflix,1
+apwg_sample_4190/2023-05/2023-05-26/2023-05-26-35300.png,LinkedIn,url_brand_label_other_tld,0,1,LinkedIn Corporation,1
+apwg_sample_4190/2023-05/2023-05-26/2023-05-26-35300.png,LinkedIn,url_brand_subdomain,1,1,LinkedIn Corporation,1
+apwg_sample_4190/2021-10/2021-10-15/2021-10-15-211161.png,Outlook,url_brand_label_other_tld,0,1,Microsoft,1
+apwg_sample_4190/2021-10/2021-10-15/2021-10-15-211161.png,Outlook,url_brand_subdomain,1,1,Microsoft,1
+apwg_sample_4190/2021-10/2021-10-21/2021-10-21-183688.png,Orange,url_brand_label_other_tld,0,1,Orange,1
+apwg_sample_4190/2021-10/2021-10-21/2021-10-21-183688.png,Orange,url_brand_subdomain,1,1,Orange,1
+apwg_sample_4190/2021-10/2021-10-30/2021-10-30-133943.png,Wells Fargo Bank,url_brand_label_other_tld,0,1,Wells Fargo & Company,1
+apwg_sample_4190/2021-10/2021-10-30/2021-10-30-133943.png,Wells Fargo Bank,url_brand_subdomain,1,1,Wells Fargo & Company,1
+apwg_sample_4190/2021-10/2021-10-27/2021-10-27-64209.png,Chase Bank,url_brand_label_other_tld,0,1,Chase Personal Banking,1
+apwg_sample_4190/2021-10/2021-10-27/2021-10-27-64209.png,Chase Bank,url_brand_subdomain,1,1,Chase Personal Banking,1
+apwg_sample_4190/2021-08/2021-08-29/2021-08-29-53668.png,Credit Agricole,url_brand_label_other_tld,0,1,Credit Agricole S.A,1
+apwg_sample_4190/2021-08/2021-08-29/2021-08-29-53668.png,Credit Agricole,url_brand_subdomain,1,1,Credit Agricole S.A,1
+apwg_sample_4190/2022-01/2022-01-17/2022-01-17-8620.png,Apple,url_brand_label_other_tld,0,1,Apple,1
+apwg_sample_4190/2022-01/2022-01-17/2022-01-17-8620.png,Apple,url_brand_subdomain,1,1,Apple,1
+apwg_sample_4190/2021-10/2021-10-13/2021-10-13-33580.png,"Rackspace Technology, Inc.",url_brand_label_other_tld,0,1,Rackspace,1
+apwg_sample_4190/2021-10/2021-10-13/2021-10-13-33580.png,"Rackspace Technology, Inc.",url_brand_subdomain,1,1,Rackspace,1
+apwg_sample_4190/2021-11/2021-11-29/2021-11-29-116113.png,Yahoo,url_brand_label_other_tld,0,1,Yahoo!,1
+apwg_sample_4190/2021-11/2021-11-29/2021-11-29-116113.png,Yahoo,url_brand_subdomain,1,1,Yahoo!,1
+apwg_sample_4190/2021-07/2021-07-18/2021-07-18-14771.png,Halifax,url_brand_label_other_tld,0,1,Halifax Bank of Scotland Plc,1
+apwg_sample_4190/2021-07/2021-07-18/2021-07-18-14771.png,Halifax,url_brand_subdomain,1,1,Halifax Bank of Scotland Plc,1
+apwg_sample_4190/2022-03/2022-03-31/2022-03-31-46954.png,Adobe,url_brand_label_other_tld,0,1,Adobe,1
+apwg_sample_4190/2022-03/2022-03-31/2022-03-31-46954.png,Adobe,url_brand_subdomain,1,1,Adobe,1
+apwg_sample_4190/2021-08/2021-08-09/2021-08-09-38698.png,International Card Services,url_brand_label_other_tld,0,1,International Card Services B.V,1
+apwg_sample_4190/2021-08/2021-08-09/2021-08-09-38698.png,International Card Services,url_brand_subdomain,1,1,International Card Services B.V,1

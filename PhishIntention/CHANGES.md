@@ -6,11 +6,12 @@ authors' release. All our code is additive, in `src/`. You do not need to edit a
 ## Our additions (`src/`)
 | File | What it is |
 |---|---|
-| `phishintention.py` | Thin wrapper around the authors' `eval_phishintention.py`: loads the pipeline once, exposes a `PhishIntention` class and a CLI. Same decision logic as the paper (AWL detector → HTML/CRP login check → OCR-Siamese logo match @ 0.83 → domain check). |
+| `phishintention.py` | Thin wrapper around the authors' `eval_phishintention.py`: loads the pipeline once, exposes a `PhishIntention` class and a CLI. Same decision logic as the paper (AWL detector → HTML/CRP login check → OCR-Siamese logo match @ 0.83 → domain check), plus the TLD-aware domain fix (`--domain-check allowlist`). |
+| `domain_allowlist.py` | **The fix.** TLD-aware official-domain check that closes the `brand.top` bypass (see REPORT.md §2). |
+| `eval_components.py` | Before/after evaluation of the fix on the attack set. |
 | `attacks.py` | Runs the detector on perturbed copies of pages it caught (paper-style logo edits + whole-page transforms). |
 | `attacks_novel.py` | Attacks the paper never evaluated (see `datasets/adversarial`). |
 | `perturb.py`, `perturb2.py` | The transform libraries (paper-style / whole-page, and the novel set). |
-| `brandmatch.py` | Brand-name matching with a few aliases (Meta=Facebook, Bing/Outlook=Microsoft). |
 | `awl_boxes.py` | Helper to dump the AWL logo box per page (used to build attack-sample lists). |
 | `analyze.py` | Summarises the result CSVs. |
 
@@ -28,5 +29,5 @@ model code stays untouched:
 The wrapper resolves everything relative to the package (`model/`, `.cache/`, and `data/` via the
 `PE_DATA` env var) so it runs from any directory with no hardcoded paths.
 
-## New components (PhishNet additions)
-See REPORT.md for the new components and full before/after results. Result CSVs are in results/.
+## The TLD-aware domain fix (PhishNet)
+See REPORT.md §2 for the bug we found and fixed and the full before/after results. Result CSVs are in results/.

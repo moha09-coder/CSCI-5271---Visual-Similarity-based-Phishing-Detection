@@ -1,11 +1,9 @@
-import os
-import re, sys
-sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from utils import brand_converter as bc
+import re
+# Self-contained brand-name matching (no external utils dependency): normalise to the first
+# alphanumeric token and fold a few known aliases.
 ALIAS = {'meta': 'facebook', 'outlook': 'microsoft', 'office365': 'microsoft', 'hotmail': 'microsoft', 'bing': 'microsoft'}
 def key(b):
-    b = bc(str(b)).lower()
-    w = re.findall(r'[a-z0-9]+', b)
+    w = re.findall(r'[a-z0-9]+', str(b).lower())
     if not w: return ''
     k = w[0]
     return ALIAS.get(k, k)
