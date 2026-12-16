@@ -285,7 +285,8 @@ def main():
     miss = add_flags(miss, brands)
     miss.to_csv(os.path.join(args.out, "failures.csv"), index=False)
 
-    md.append("## 3. Why Phishpedia missed phishing pages\n")
+    sec = 3 if edits else 2
+    md.append(f"## {sec}. Why Phishpedia missed phishing pages\n")
     tab = miss.groupby(["edit_type", "failure_category"]).size().unstack(fill_value=0)
     md.append(tab.to_markdown() if hasattr(tab, "to_markdown") else tab.to_string())
     md.append("\n*no_logo_detected*: the logo detector found nothing. *near_miss*: a logo was matched to a brand, "
@@ -294,15 +295,18 @@ def main():
               "Open the screenshots for a sample of each to confirm.\n")
 
     # ---- 4. red flags on misses vs benign (the case for combining detectors)
-    md.append("## 4. Non-visual red flags on the pages Phishpedia missed\n")
+    md.append(f"## {sec + 1}. Non-visual red flags on the pages Phishpedia missed\n")
     md.append("If most misses have a URL/HTML red flag, but few benign pages do, a URL/HTML detector could "
               "catch what the visual detector misses. Benign rates are shown so the comparison is fair.\n")
-    md.append("| Red flag | Missed phishing, clean | Missed phishing, all edits | Benign pages |\n|---|---|---|---|")
     mc = miss[miss["edit_type"] == "clean"]
     bfl = flagged[flagged["label"] == "benign"]
+    if edits:
+        md.append("| Red flag | Missed phishing, unedited | Missed phishing, unedited + edited | Benign pages |\n|---|---|---|---|")
+    else:
+        md.append("| Red flag | Missed phishing, unedited | Benign pages |\n|---|---|---|")
     for c in STRONG_FLAGS + ["any_red_flag"]:
-        md.append(f"| {c} | {pct(int(mc[c].sum()), len(mc))} | {pct(int(miss[c].sum()), len(miss))} | "
-                  f"{pct(int(bfl[c].sum()), len(bfl))} |")
+        mid = f" {pct(int(miss[c].sum()), len(miss))} |" if edits else ""
+        md.append(f"| {c} | {pct(int(mc[c].sum()), len(mc))} |{mid} {pct(int(bfl[c].sum()), len(bfl))} |")
     md.append("\nThe `password_field` flag is reported in failures.csv but not counted above, since real login pages have one too.\n")
 
     # ---- near-miss histogram

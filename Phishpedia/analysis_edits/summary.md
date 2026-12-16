@@ -36,7 +36,7 @@ Each row compares the edited pages with the *same* pages unedited, so the differ
 
 If most misses have a URL/HTML red flag, but few benign pages do, a URL/HTML detector could catch what the visual detector misses. Benign rates are shown so the comparison is fair.
 
-| Red flag | Missed phishing, clean | Missed phishing, all edits | Benign pages |
+| Red flag | Missed phishing, unedited | Missed phishing, unedited + edited | Benign pages |
 |---|---|---|---|
 | ip_address_host | 1/21 (4.8%) | 6/215 (2.8%) | 0/36 (0.0%) |
 | at_sign_in_url | 0/21 (0.0%) | 0/215 (0.0%) | 0/36 (0.0%) |

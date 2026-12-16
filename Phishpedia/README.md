@@ -13,6 +13,7 @@ Requires Phishpedia: https://github.com/lindsey98/Phishpedia (not included in th
 | `scripts/capture_benign.py` | Saves screenshots, URLs and HTML of legitimate sites |
 | `scripts/analyze.py` | Builds the tables, figures and red-flag analysis |
 | `scripts/combine.py` | Combines Phishpedia's verdicts with the red flags and compares six rules |
+| `scripts/plot_combined.py` | Plots Phishpedia alone vs Phishpedia OR 1+ red flag (`fig_or_rule.png`) |
 | `data/benign_urls.txt` | The 40 legitimate URLs we tried to capture |
 | `data/phish_sample_ids.txt` | The 100 phishing page folders used, from Phishpedia's benchmark dataset |
 | `results/results.csv` | All results: 100 phishing + 36 benign (clean), plus the 3 logo edits |
@@ -38,7 +39,7 @@ chmod +x setup.sh
 - `export KMP_DUPLICATE_LIB_OK=TRUE` is required on Mac, or detectron2 fails to build with an OpenMP error. Run it in every new terminal, or add it to `~/.zshrc`.
 - The `WARN ... ambiguous version specifier` messages from Pixi are harmless.
 - Don't test with `datasets/test_sites`: the example page in the repo is empty.
-- Copy the five files from `scripts/` and `data/benign_urls.txt` into the `Phishpedia` folder before running them.
+- Copy the six files from `scripts/` and `data/benign_urls.txt` into the `Phishpedia` folder before running them.
 
 ## How we ran it
 
@@ -82,6 +83,10 @@ pixi run python analyze.py --results results.csv --domain_map models/domain_map.
 pixi run python combine.py --results results.csv --domain_map models/domain_map.pkl --out analysis_combined
 ```
 
+**6. Combined figure:**
+
+pixi run python plot_combined.py
+
 ## Main results
 
 | | Result |
@@ -96,6 +101,7 @@ pixi run python combine.py --results results.csv --domain_map models/domain_map.
 | Phishpedia OR 1+ red flag, unedited | 96/100 caught, 6/36 false positives, F1 0.950 (Phishpedia alone: 0.854) |
 | Phishpedia OR 1+ red flag, logo removed | 72.8% (Phishpedia alone: 3.3%) |
 | Phishpedia OR 1+ red flag, logo recolored | 74.7% (Phishpedia alone: 14.1%) |
+| Phishpedia OR 1+ red flag, logo resized | 94.9% (Phishpedia alone: 79.8%) |
 
 ## Known issues
 
