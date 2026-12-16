@@ -1,0 +1,29 @@
+scr_path,brand,domain,logo0_verdict,bl_verdict,bl_rank,static_fp,bl_fp
+CenturyLink/login.png,CenturyLink,centurylink.com,own_domain,legit,1.0,False,False
+ChronopostInternational/login.png,Chronopost International,chronopost.fr,own_domain,legit,2.0,False,False
+NavyFederalCreditUnion/login.png,Navy Federal Credit Union,navyfederal.org,own_domain,legit,3.0,False,False
+WellsFargoBank/login.png,Wells Fargo & Company,wellsfargo.com,own_domain,suspicious,,False,True
+adobe/login.png,Adobe,adobe.com,own_domain,legit,3.0,False,False
+alibaba/login.png,Alibaba,alibaba.com,own_domain,legit,2.0,False,False
+amex/login.png,American Express,americanexpress.com,own_domain,legit,3.0,False,False
+asb/login.png,ASB Bank Limited,asb.co.nz,own_domain,legit,2.0,False,False
+att/login.png,AT&T,att.com,own_domain,legit,3.0,False,False
+bankofamerica/login.png,Bank of America,bankofamerica.com,own_domain,suspicious,,False,True
+bmo/login.png,Bank of Montreal,bmo.com,own_domain,legit,2.0,False,False
+capitalone/login.png,Capital One Financial Corporation,capitalone.com,own_domain,legit,2.0,False,False
+chase/login.png,Chase Personal Banking,chase.com,own_domain,legit,1.0,False,False
+facebook/login.png,Facebook,facebook.com,own_domain,legit,2.0,False,False
+godaddy/login.png,GoDaddy,godaddy.com,own_domain,legit,3.0,False,False
+huntington/login.png,Huntington Bank,huntington.com,own_domain,legit,3.0,False,False
+instagram/login.png,Instagram,instagram.com,own_domain,legit,3.0,False,False
+linkedin/login.png,LinkedIn Corporation,linkedin.com,own_domain,suspicious,,False,True
+lloydsbank/login.png,Lloyds TSB Group,lloydsbank.co.uk,own_domain,suspicious,,False,True
+meridiancredit/login.png,Meridian Credit Union,meridiancu.ca,own_domain,legit,5.0,False,False
+mtb/login.png,M & T Bank Coporation,mtb.com,own_domain,suspicious,,False,True
+onedrive/login.png,Microsoft,live.com,phish,suspicious,,True,True
+postfinance/login.png,PostFinance,postfinance.ch,own_domain,legit,3.0,False,False
+santander/login.png,Grupo Santander,santanderbank.com,phish,suspicious,,True,True
+sella/login.png,Banca Sella,sella.it,own_domain,legit,3.0,False,False
+spotify/login.png,Spotify,spotify.com,own_domain,legit,3.0,False,False
+usaa/login.png,United Services Automobile Association,usaa.com,own_domain,legit,5.0,False,False
+yahoo/login.png,Yahoo!,yahoo.com,own_domain,suspicious,,False,True

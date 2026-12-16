@@ -1,0 +1,111 @@
+folder,ref_brand,match
+AlaskaUSAFederalCreditUnion,Alaska USA Federal Credit Union,exact
+BNP,BNP Paribas,fuzzy
+BancodoBrasil,Banco do Brasil S.A,fuzzy
+CenturyLink,CenturyLink,exact
+ChronopostInternational,Chronopost International,exact
+CommonwealthBankofAustralia,Commonwealth Bank of Australia,exact
+CreditAgricole,Credit Agricole S.A,fuzzy
+CreditSuisse,Credit Suisse AG,fuzzy
+FirstNationalBank,First National Bank SA,fuzzy
+GlobalSources,Global Sources HK,fuzzy
+ING,ING,exact
+InternationalCardServices,International Card Services B.V,fuzzy
+LaBanquePostale,la_banque_postale,exact
+NationalBankofCanada,National Bank of Canada,exact
+NavyFederalCreditUnion,Navy Federal Credit Union,exact
+SMBC,SMBC,exact
+SocieteGenerale,Societe Generale,exact
+SunTrustBank,SunTrust Bank,exact
+TalkTalk,TalkTalk Communications,fuzzy
+UniCredit,UniCredit Bank Aktiengesellschaft,fuzzy
+WellsFargoBank,Wells Fargo & Company,manual
+absabank,Absa Group,manual
+adobe,Adobe,exact
+alibaba,Alibaba,exact
+amazon,Amazon,exact
+ameli,ameli_fr,fuzzy
+amex,American Express,manual
+aol,AOL,exact
+apple,Apple,exact
+aruba,Aruba S.p.A,fuzzy
+asb,ASB Bank Limited,fuzzy
+atb,ATB Financial,fuzzy
+att,AT&T,exact
+bancoestado,Banco del Estado de Chile,manual
+bankofamerica,Bank of America,exact
+barclays,barclays,exact
+bing,ms_bing,fuzzy
+bmo,Bank of Montreal,manual
+bt,BT Group plc,fuzzy
+caixabank,CaixaBank,exact
+capitalone,capital_one,exact
+chase,Chase Personal Banking,fuzzy
+cibc,Canadian Imperial Bank of Commerce,manual
+comcast,Comcast Corporation,fuzzy
+cox,Cox Communications,fuzzy
+desjardins,Desjardins,exact
+deutsche,db,manual
+dhl,DHL,exact
+dkb,dkb,exact
+docusign,DocuSign,exact
+dropbox,Dropbox,exact
+ebay,eBay,exact
+etisalat,Etisalat,exact
+facebook,Facebook,exact
+fifththirdbank,Fifth Third Bank,exact
+godaddy,GoDaddy,exact
+google,Google,exact
+govUK,gov_uk,exact
+halifax,Halifax Bank of Scotland Plc,fuzzy
+hsbc,HSBC Bank,fuzzy
+huntington,Huntington Bank,fuzzy
+instagram,Instagram,exact
+ionos,1&1 Ionos,fuzzy
+irs,IRS,exact
+itau,Itau Unibanco S.A,fuzzy
+lcl,lcl,exact
+linkedin,LinkedIn Corporation,fuzzy
+lloydsbank,Lloyds TSB Group,manual
+magalu,Magalu,exact
+meridiancredit,Meridian Credit Union,fuzzy
+mtb,M & T Bank Coporation,fuzzy
+nab,National Australia Bank Limited,manual
+naver,Naver,exact
+nedbank,NedBank Limited,fuzzy
+netflix,Netflix,exact
+nordea,nordea,exact
+office,Office365,fuzzy
+onedrive,Microsoft OneDrive,fuzzy
+orange,Orange,exact
+outlook,Outlook,exact
+paypal,PayPal,exact
+postfinance,PostFinance,exact
+rabobank,Rabobank Nederland,fuzzy
+rackspace,Rackspace,exact
+raiffeisenbank,Raiffeisen Bank S.A,fuzzy
+rakuten,Rakuten,exact
+rbc,RBC Royal Bank,fuzzy
+runescape,RuneScape,exact
+santander,Grupo Santander,fuzzy
+scotiabank,Scotiabank,exact
+sella,Banca Sella,fuzzy
+spark,Spark New Zealand,fuzzy
+sparkasse,Sparkasse Bank,fuzzy
+spotify,Spotify,exact
+squarebank,Square,fuzzy
+steam,Steam,exact
+stripe,Stripe,exact
+swisscom,Swisscom IT Services AG,fuzzy
+tdbank,TD Bank Group,fuzzy
+telstra,Telstra Corporation Limited,fuzzy
+timeweb,timeweb,exact
+tsb,TSB Bank Plc,fuzzy
+twitter,"Twitter, Inc",fuzzy
+usaa,United Services Automobile Association,manual
+walmart,walmart,exact
+webmail,Webmail Provider,fuzzy
+wetransfer,WeTransfer,exact
+whatsapp,WhatsApp,exact
+yahoo,Yahoo!,exact
+youtube,youtube,exact
