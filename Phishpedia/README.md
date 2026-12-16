@@ -1,6 +1,6 @@
-# Phishpedia baseline and logo-edit experiment
+# Phishpedia baseline, logo-edit and combined-detector experiment
 
-Evaluates **Phishpedia** (Lin et al., USENIX Security 2021) on real phishing and legitimate pages, then tests how much its detection drops when the logo on a phishing page is removed, recolored or resized. It also checks whether simple URL/HTML red flags are present on the pages Phishpedia misses.
+Evaluates **Phishpedia** (Lin et al., USENIX Security 2021) on real phishing and legitimate pages, then tests how much its detection drops when the logo on a phishing page is removed, recolored or resized. It also checks whether simple URL/HTML red flags are present on the pages Phishpedia misses. It then combines Phishpedia with those red flags to test whether a combined detector holds up better against logo manipulation.
 
 Requires Phishpedia: https://github.com/lindsey98/Phishpedia (not included in this repo).
 
@@ -12,12 +12,15 @@ Requires Phishpedia: https://github.com/lindsey98/Phishpedia (not included in th
 | `scripts/edit_logos.py` | Makes logo-edited copies of phishing screenshots (URL and HTML unchanged) |
 | `scripts/capture_benign.py` | Saves screenshots, URLs and HTML of legitimate sites |
 | `scripts/analyze.py` | Builds the tables, figures and red-flag analysis |
+| `scripts/combine.py` | Combines Phishpedia's verdicts with the red flags and compares six rules |
 | `data/benign_urls.txt` | The 40 legitimate URLs we tried to capture |
 | `data/phish_sample_ids.txt` | The 100 phishing page folders used, from Phishpedia's benchmark dataset |
 | `results/results.csv` | All results: 100 phishing + 36 benign (clean), plus the 3 logo edits |
-| `results/results_baseline_backup.csv` | Clean results only, saved before the logo edits |
+| `results/results_baseline_backup.csv` | Clean results only, saved before the logo edits (still includes the excluded Reddit row) |
 | `analysis_baseline/` | Baseline tables, per-brand table, failure list, red flags |
 | `analysis_edits/` | Before/after logo-edit tables and both figures |
+| `analysis_combined/` | Combined-detector tables, per-page verdicts and figure |
+| `Phishpedia_results_notes.md` | Checked methods and results notes for the paper |
 
 The phishing pages themselves are **not** included: they contain live phishing HTML. They come from Phishpedia's public dataset (linked in its README).
 
@@ -35,7 +38,7 @@ chmod +x setup.sh
 - `export KMP_DUPLICATE_LIB_OK=TRUE` is required on Mac, or detectron2 fails to build with an OpenMP error. Run it in every new terminal, or add it to `~/.zshrc`.
 - The `WARN ... ambiguous version specifier` messages from Pixi are harmless.
 - Don't test with `datasets/test_sites`: the example page in the repo is empty.
-- Copy the four files from `scripts/` into the `Phishpedia` folder before running them.
+- Copy the five files from `scripts/` and `data/benign_urls.txt` into the `Phishpedia` folder before running them.
 
 ## How we ran it
 
@@ -73,6 +76,12 @@ pixi run python run_phishpedia.py --pages edited/resize  --label phish --edit re
 pixi run python analyze.py --results results.csv --domain_map models/domain_map.pkl --out analysis_edits
 ```
 
+**5. Combined detector:** Phishpedia combined with the URL/HTML red flags. Needs `analyze.py` in the same folder.
+
+```bash
+pixi run python combine.py --results results.csv --domain_map models/domain_map.pkl --out analysis_combined
+```
+
 ## Main results
 
 | | Result |
@@ -84,10 +93,14 @@ pixi run python analyze.py --results results.csv --domain_map models/domain_map.
 | Logo recolored | 79.8% → 14.1% (n = 99) |
 | Logo resized to 60% | 79.8% → 79.8% (n = 99) |
 | Missed pages with a URL/HTML red flag | 17/21 clean misses (81%) vs 2/36 legitimate pages (5.6%) |
+| Phishpedia OR 1+ red flag, unedited | 96/100 caught, 6/36 false positives, F1 0.950 (Phishpedia alone: 0.854) |
+| Phishpedia OR 1+ red flag, logo removed | 72.8% (Phishpedia alone: 3.3%) |
+| Phishpedia OR 1+ red flag, logo recolored | 74.7% (Phishpedia alone: 14.1%) |
 
 ## Known issues
 
-- **7 removed-logo pages crashed Phishpedia** (`KeyError('Simplii Financial')`): the blank area matched a brand that has reference logos but no entry in `domain_map.pkl`. They are excluded, so removal has n = 92.
+- **7 removed-logo pages crashed Phishpedia** (`KeyError('Simplii Financial')`): Simplii Financial appeared among Phishpedia's top-3 candidate brands; it has reference logos but no entry in `domain_map.pkl`. These pages are excluded, so removal has n = 92.
 - **The 6 false positives** (Microsoft login, U.S. Bank login, Steam login, Bing, Yahoo, YouTube) are caused by legitimate domains missing from Phishpedia's brand-to-domain list.
-- **The red flags are simple rules**, not a trained detector. `lookalike_domain` never fired after tightening the rule.
-- **Some phishing URLs in `results.csv` contain the email addresses of people who were targeted.** Keep this repo private.
+- **The red flags are simple rules**, not a trained detector. After tightening, `lookalike_domain` fired on no legitimate pages and on only a few phishing pages.
+- **The combined results are tested on the same small dataset** the rules describe: evidence that combining helps, not a measured rate for a deployed system.
+- **Some phishing URLs in `results.csv` and `analysis_combined/combined_per_page.csv` contain the email addresses of people who were targeted.** Keep this repo private.
