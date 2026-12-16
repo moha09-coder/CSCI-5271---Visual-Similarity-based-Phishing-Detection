@@ -1,0 +1,3 @@
+logo_path,pred_value,true_brand,pred_brand
+../../../data/my_involution_test/facebook_circle.png,0.9999999,Facebook,Facebook
+../../../data/my_involution_test/facebook_circle_to_square.png,0.67516416,Facebook,Facebook

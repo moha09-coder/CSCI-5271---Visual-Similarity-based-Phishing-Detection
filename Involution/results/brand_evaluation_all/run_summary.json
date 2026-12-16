@@ -1,0 +1,20 @@
+{
+  "evaluation": "Closed-set matching on existing held-out logo images; no generated modifications",
+  "cohort": "all",
+  "seed": 42,
+  "references_per_brand_requested": 1,
+  "max_tests_per_brand": 0,
+  "candidate_brands": 277,
+  "tested_brands": 275,
+  "reference_images": 277,
+  "test_images": 2687,
+  "unreadable_entries": 0,
+  "paired_comparison": {
+    "mean_gray_minus_rgb": 0.014594056044268838,
+    "median_gray_minus_rgb": 0.011031389236450195,
+    "gray_higher_count": 1739,
+    "rgb_higher_count": 906,
+    "approximately_equal_count": 42
+  },
+  "limitations": "No exact decoded-pixel duplicates across split; near-duplicates and prior training overlap are not excluded. No website detection or false positive rates measured. No controlled attribute modifications or fusion validation."
+}

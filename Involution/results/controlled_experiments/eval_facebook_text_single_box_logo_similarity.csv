@@ -1,0 +1,4 @@
+logo_path,pred_value,true_brand,pred_brand
+../../../data/my_involution_test/facebook_wordmark_original.png,1.0,Facebook,Facebook
+../../../data/my_involution_test/facebook_wordmark_newfont.png,0.86031985,Facebook,Facebook
+../../../data/my_involution_test/facebook_wordmark_facedook.png,0.82960284,Facebook,Facebook

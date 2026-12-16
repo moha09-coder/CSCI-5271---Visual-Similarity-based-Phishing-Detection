@@ -1,0 +1,3 @@
+logo_path,pred_value,true_brand,pred_brand
+../../../data/my_involution_test/chase_original.png,0.9999999,Chase Personal Banking,Chase Personal Banking
+../../../data/my_involution_test/chase_font_changed.png,0.6777076,Chase Personal Banking,Chase Personal Banking

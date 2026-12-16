@@ -1,0 +1,61 @@
+{
+  "method": "Nonnegative conditional multinomial logistic regression, L2 regularized, brand-balanced loss",
+  "seed": 42,
+  "selected_regularization": 0.001,
+  "coefficients": {
+    "RGB": 11.732482911057664,
+    "Grayscale": 8.425851154543588,
+    "HOG": 0.0,
+    "HSV": 2.151988494563353
+  },
+  "normalized_weights": {
+    "RGB": 0.5258768840933827,
+    "Grayscale": 0.3776660391987368,
+    "HOG": 0.0,
+    "HSV": 0.09645707670788045
+  },
+  "validation_trials": [
+    {
+      "regularization": 0.01,
+      "macro_top1_accuracy_pct": 69.65722577086214,
+      "weights": {
+        "RGB": 0.4361929731075997,
+        "Grayscale": 0.40985388441182513,
+        "HOG": 0.03704182244986228,
+        "HSV": 0.11691132003071292
+      }
+    },
+    {
+      "regularization": 0.001,
+      "macro_top1_accuracy_pct": 70.14808676172312,
+      "weights": {
+        "RGB": 0.5258768840933827,
+        "Grayscale": 0.3776660391987368,
+        "HOG": 0.0,
+        "HSV": 0.09645707670788045
+      }
+    },
+    {
+      "regularization": 0.0001,
+      "macro_top1_accuracy_pct": 69.62551589824318,
+      "weights": {
+        "RGB": 0.647980983340524,
+        "Grayscale": 0.261787787805251,
+        "HOG": 0.0,
+        "HSV": 0.09023122885422509
+      }
+    }
+  ],
+  "split_brand_counts": {
+    "train": 165,
+    "validation": 55,
+    "test": 55
+  },
+  "split_query_counts": {
+    "train": 1588,
+    "validation": 572,
+    "test": 527
+  },
+  "candidate_brands": 277,
+  "limitations": "Closed-set existing logo matching; not website phishing detection or false positive estimation. No controlled recoloring evaluation. Pretrained model training overlap and near-duplicates not excluded. Original 0.7 cutoff is not transferred to fusion."
+}

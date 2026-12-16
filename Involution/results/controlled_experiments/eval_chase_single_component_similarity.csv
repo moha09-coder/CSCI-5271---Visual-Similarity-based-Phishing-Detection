@@ -1,0 +1,6 @@
+logo_path,true_brand,involution_rgb_score,involution_rgb_brand,involution_gray_score,involution_gray_brand,hog_structure_score,hog_structure_brand,hsv_color_score,hsv_color_brand,structure_agreement,possible_visual_modification
+../../../data/my_involution_test/chase_original.png,Chase Personal Banking,1.0,Chase Personal Banking,1.0,Chase Personal Banking,1.0,Chase Personal Banking,1.0,Chase Personal Banking,True,False
+../../../data/my_involution_test/chase_red.png,Chase Personal Banking,0.6134223,Chase Personal Banking,0.8659636,Chase Personal Banking,0.75165033,Chase Personal Banking,0.00014034414,Chase Personal Banking,False,False
+../../../data/my_involution_test/chase_green.png,Chase Personal Banking,0.7051225,Chase Personal Banking,0.8641689,Chase Personal Banking,0.75203913,Chase Personal Banking,0.00014034413,Chase Personal Banking,False,False
+../../../data/my_involution_test/chase_purple.png,Chase Personal Banking,0.6134114,Chase Personal Banking,0.8658894,Chase Personal Banking,0.7514321,Chase Personal Banking,0.00014034413,Chase Personal Banking,False,False
+../../../data/my_involution_test/chase_black.png,Chase Personal Banking,0.74417746,Chase Personal Banking,0.8326197,Chase Personal Banking,0.7506684,Chase Personal Banking,0.00014034411,Chase Personal Banking,False,False

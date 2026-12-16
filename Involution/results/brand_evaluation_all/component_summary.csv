@@ -1,0 +1,5 @@
+component,queries,tested_brands,mean_true_brand_similarity,std_true_brand_similarity,median_true_brand_similarity,macro_mean_true_brand_similarity,top1_accuracy_pct,macro_top1_accuracy_pct,rgb_cutoff,correct_and_accepted_pct,wrong_and_accepted_pct,rejected_pct
+RGB Involution,2687,275,0.571425,0.201652,0.597607,0.598507,66.207667,70.707442,0.700000,29.475251,0.707108,69.817640
+Grayscale Involution,2687,275,0.586019,0.207605,0.616823,0.612717,65.091180,69.801868,,,,
+HOG,2687,275,0.464894,0.169624,0.444798,0.477066,13.583923,15.379658,,,,
+HSV,2687,275,0.298984,0.364663,0.097769,0.323244,11.871976,14.269719,,,,

@@ -1,0 +1,276 @@
+brand,split
+Bank of Montreal,train
+RBC Royal Bank,train
+WhatsApp,train
+Navy Federal Credit Union,train
+cetelem,train
+hfe,train
+orange_rockland,train
+arnet_tech,train
+postbank,train
+Raiffeisen Bank S.A,train
+First National Bank SA,train
+Yandex,train
+etrade,train
+taxact,train
+sunrise,train
+SF Express Co,train
+ameli_fr,train
+DHL,train
+Global Sources HK,train
+itunes,train
+Canadian Imperial Bank of Commerce,train
+Enel Energia S.p.A,train
+"Twitter, Inc",train
+bestchange,train
+URSSAF,train
+bcp,train
+Suncorp Group,train
+Caixa Economica Federal,train
+Alaska USA Federal Credit Union,train
+Meridian Credit Union,train
+Banca Sella,train
+MBNA Corportation,train
+Banco de Chile,train
+MyEtherWallet,train
+NedBank Limited,train
+Etisalat,train
+fsnb,train
+grupo_bancolombia,train
+Absa Group,train
+Dropbox,train
+Capitec Bank Limited,train
+Naver,train
+Discover,train
+Banco de Cordoba,train
+Mastercard International,train
+Ooredoo QSC,train
+BNP Paribas,train
+smiles,train
+bradesco,train
+LinkedIn Corporation,train
+Google,train
+United Services Automobile Association,train
+Spectrum,train
+Aruba S.p.A,train
+Sparkasse Bank,train
+Alibaba,train
+snapchat,train
+timeweb,train
+Bank of The Bahamas Limited,train
+dkb,train
+SMBC,train
+ICICI Bank Limited,train
+Bethpage Federal Credit Union,train
+cloudconvert,train
+AutoScout24,train
+TSB Bank Plc,train
+knab,train
+DocuSign,train
+strato,train
+Kiwibank Limited,train
+Halifax Bank of Scotland Plc,train
+Westpac Institutional Banking,train
+shoptet,train
+Fifth Third Bank,train
+BH Telecom,train
+Monmouth Telecom,train
+anadolubank,train
+IBC Bank,train
+GMX Mail,train
+Magalu,train
+Cox Communications,train
+Senior People Meet,train
+banco_inter,train
+Blockchain,train
+Spotify,train
+Maersk,train
+Credit Suisse AG,train
+International Card Services B.V,train
+Rakuten,train
+The Vanguard Group,train
+Bank of New Zealand,train
+otrs,train
+First Investment Bank,train
+Universo Online,train
+Mobile.de,train
+sharp,train
+Singtel Optus,train
+azul,train
+Three UK,train
+youtube,train
+smartsheet,train
+EE Limited,train
+ziggo,train
+AOL,train
+Facebook,train
+MWeb,train
+Royal KPN N.V,train
+SNS Bank N.V,train
+Instagram,train
+Match,train
+adidas,train
+TradeKey,train
+cryptobridge,train
+Equa bank,train
+Nationwide Building Society,train
+Bank of America,train
+db,train
+cloudns,train
+la_banque_postale,train
+NBT Bank,train
+test_rite,train
+ATB Financial,train
+Microsoft OneDrive,train
+Credit Agricole S.A,train
+Societe Generale,train
+U.S. Bank,train
+Rabobank Nederland,train
+Digital Federal Credit Union,train
+Swisscom IT Services AG,train
+GoDaddy,train
+Trade Me NZ,train
+Amazon,train
+Belize Bank,train
+Bank Al Habib,train
+netsons,train
+PayPal,train
+Chronopost International,train
+IRS,train
+Telekom Brunei,train
+UniCredit Bank Aktiengesellschaft,train
+Cairo Amman Bank,train
+eBay,train
+UBS AG,train
+POF,train
+Banco del Estado de Chile,train
+typeform,train
+Rackspace,train
+SunTrust Bank,train
+1&1 Ionos,train
+infinisource,train
+Key Bank,train
+capital_one,train
+barclays,train
+Itau Unibanco S.A,train
+Bet365,train
+Daum,train
+Sakura Internet,train
+Wells Fargo & Company,train
+gov_uk,train
+Allegro,train
+xtrix_tv,train
+htb,train
+Banco do Brasil S.A,train
+Uber,train
+AT&T,train
+National Australia Bank Limited,validation
+Bank of Scotland,validation
+TD Bank Group,validation
+Steam,validation
+Telstra Corporation Limited,validation
+blizzard,validation
+PostFinance,validation
+Delta Air Lines,validation
+Outlook,validation
+NetEase,validation
+tech_target,validation
+eharmony,validation
+EMS,validation
+iiNet Limited,validation
+Deutsche Telekom,validation
+CaixaBank,validation
+Webmail Provider,validation
+Spark New Zealand,validation
+Boxberry,validation
+National Bank of Canada,validation
+Simplii Financial,validation
+Banco Safra,validation
+docmagic,validation
+ocn,validation
+Frontier Communications,validation
+Bouygues Telecom,validation
+Yahoo!,validation
+ms_skype,validation
+Cembra Money Bank AG,validation
+ING,validation
+erste,validation
+lcl,validation
+Standard Chartered Bank,validation
+Caixa Geral de Depositos,validation
+RuneScape,validation
+Vodafone,validation
+bahia,validation
+ASB Bank Limited,validation
+Lloyds TSB Group,validation
+Comcast Corporation,validation
+Orange,validation
+ADP,validation
+fnac,validation
+Landesbank Berlin AG,validation
+Charities Aid Foundation,validation
+Stripe,validation
+Free ISP,validation
+banco_de_occidente,validation
+Bankia,validation
+mbank,validation
+Adobe,validation
+TalkTalk Communications,validation
+Zoopla,validation
+nordea,validation
+Made-In-China,validation
+Huntington Bank,test
+Giffgaff,test
+Neteller,test
+Citrix ShareFile,test
+HSBC Bank,test
+"Airbnb, Inc",test
+American Express,test
+DGI (French Tax Authority),test
+qnb,test
+Office365,test
+BB&T Corporation,test
+Swiss Post,test
+Emirates NBD,test
+walmart,test
+OurTime Dating,test
+latam,test
+file_transfer,test
+summit_bank,test
+Desjardins,test
+Commonwealth Bank of Australia,test
+M & T Bank Coporation,test
+Chase Personal Banking,test
+mdpd,test
+Telus,test
+ms_bing,test
+Visa International Service Association,test
+Apple,test
+barclaycard,test
+VKontakte,test
+crate_and_barrel,test
+TPG Telecom,test
+Credit du Nord,test
+cogeco,test
+CenturyLink,test
+Grupo Santander,test
+ieee,test
+paschoalotto,test
+BZSt,test
+Square,test
+WeTransfer,test
+sicil_shop,test
+SOCIETE FRANCAISE DU RADIOTELEPHONE,test
+Netflix,test
+Scotiabank,test
+Juno Online Services,test
+Government of Canada,test
+cathay_bank,test
+NatWest Personal Banking,test
+zoominfo,test
+BT Group plc,test
+Verizon Wireless,test
+EarthLink,test
+Luno,test
+wp60,test
+La Poste,test

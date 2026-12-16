@@ -1,0 +1,6 @@
+logo_path,pred_value,true_brand,pred_brand
+../../../data/my_involution_test/facebook_square.png,1.0000001,Facebook,Facebook
+../../../data/my_involution_test/facebook_square_red.png,0.74903786,Facebook,Facebook
+../../../data/my_involution_test/facebook_square_green.png,0.7542364,Facebook,Facebook
+../../../data/my_involution_test/facebook_square_purple.png,0.811344,Facebook,Facebook
+../../../data/my_involution_test/facebook_square_black.png,0.8358873,Facebook,Facebook
